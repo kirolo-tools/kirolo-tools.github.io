@@ -36,7 +36,7 @@
 {"@context":"https://schema.org","@type":"Organization","@id":"https://kirolo-tools.github.io/#org","name":"Kitolo","url":"https://kirolo-tools.github.io/","logo":"https://kirolo-tools.github.io/assets/img/icon-192.png","description":"An independent publisher of small, privacy-first web tools.","knowsAbout":["image compression","invoicing","margin calculation","browser-based tools"]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","name":"Kitolo tools","itemListElement":[{"@type":"ListItem","position":1,"name":"Image Compressor","url":"https://kirolo-tools.github.io/image-compressor.html"},{"@type":"ListItem","position":2,"name":"Invoice Maker","url":"https://kirolo-tools.github.io/invoice-maker.html"},{"@type":"ListItem","position":3,"name":"Margin & Discount Calculator","url":"https://kirolo-tools.github.io/margin-discount-calculator.html"}]}
+{"@context":"https://schema.org","@type":"ItemList","name":"Kitolo tools","itemListElement":[{"@type":"ListItem","position":1,"name":"Image Compressor","url":"https://kirolo-tools.github.io/image-compressor.html"},{"@type":"ListItem","position":2,"name":"Invoice Maker","url":"https://kirolo-tools.github.io/invoice-maker.html"},{"@type":"ListItem","position":3,"name":"Margin & Discount Calculator","url":"https://kirolo-tools.github.io/margin-discount-calculator.html"},{"@type":"ListItem","position":4,"name":"Daily Grid","url":"https://kirolo-tools.github.io/daily-puzzle.html"}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HowTo","name":"How to use a Kitolo tool","description":"Pick a tool, add your file or numbers, then save the result. Everything runs on your device.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Any modern web browser"}],"step":[{"@type":"HowToStep","position":1,"name":"Pick a tool","text":"Choose image compression, an invoice or the margin calculator from the home page.","url":"https://kirolo-tools.github.io/#tools"},{"@type":"HowToStep","position":2,"name":"Add your file or numbers","text":"Select a photo or type your figures. The tool processes them in the browser tab, with no upload.","url":"https://kirolo-tools.github.io/#tools"},{"@type":"HowToStep","position":3,"name":"Save the result","text":"Download the smaller image, print the invoice as PDF, or read the calculated price.","url":"https://kirolo-tools.github.io/#tools"}]}
@@ -55,6 +55,7 @@
     </a>
     <nav class="nav" aria-label="Main">
       <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="daily-puzzle.html" data-i18n="nav.daily">Daily</a>
       <a href="about.html" data-i18n="nav.about">About</a>
     </nav>
     <div class="lang"><select data-lang-select aria-label="Language"></select></div>
@@ -72,6 +73,18 @@
       <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="badge.trackers">No ads, no trackers</span></li>
       <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="badge.slow">Built for slow phones</span></li>
     </ul>
+  </section>
+
+  <section class="wrap" aria-labelledby="daily-h">
+    <a class="band" href="daily-puzzle.html">
+      <div>
+        <span class="eyebrow" data-i18n="home.daily.eyebrow">New every day</span>
+        <h2 id="daily-h" data-i18n="home.daily.title">Today&rsquo;s Daily Grid</h2>
+        <p data-i18n="home.daily.body">Four numbers, one minute. Pick one from each row and column so they add up to the target &mdash; a fresh grid at midnight UTC, the same for everyone.</p>
+        <span class="go" data-i18n="home.daily.go">Play today&rsquo;s grid &rarr;</span>
+      </div>
+      <div class="band-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span class="on"></span></div>
+    </a>
   </section>
 
   <section class="wrap" id="tools" aria-labelledby="tools-h">
@@ -124,7 +137,7 @@
     <ol class="steps">
       <li>
         <h3 data-i18n="how.1.title">Pick a tool</h3>
-        <p data-i18n="how.1.body">Three tools, one job each. Nothing to install and nothing to sign up for.</p>
+        <p data-i18n="how.1.body">A tool for each job, plus a new puzzle every day. Nothing to install and nothing to sign up for.</p>
       </li>
       <li>
         <h3 data-i18n="how.2.title">Add your file or numbers</h3>
@@ -208,6 +221,7 @@
           <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
           <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
           <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+          <li><a href="daily-puzzle.html" data-i18n="tool.daily">Daily Grid</a></li>
         </ul>
       </div>
       <div>

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Grid — a one-minute number puzzle every day | Kitolo</title>
+<meta name="description" content="A new 4×4 number puzzle at midnight UTC. Pick one number from each row and column so they add up to the target. One minute, free, no sign-up.">
+<link rel="canonical" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Daily Grid — a one-minute number puzzle every day">
+<meta property="og:description" content="Four numbers, one minute, one new grid a day. Pick one from each row and column to hit the target.">
+<meta property="og:url" content="https://kirolo-tools.github.io/daily-puzzle.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daily Grid — a one-minute number puzzle every day">
+<meta name="twitter:description" content="Four numbers, one minute, one new grid a day. Same puzzle for everyone, no sign-up.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/common.js" defer></script>
+<script src="assets/js/lib/grid.js" defer></script>
+<script src="assets/js/daily-grid.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Daily Grid","url":"https://kirolo-tools.github.io/daily-puzzle.html","applicationCategory":"GameApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["One new number grid every day at midnight UTC","Same puzzle for every visitor","Four checks per grid","Emoji result to copy and share"],"description":"A small daily logic puzzle: choose one number from each row and each column of a 4×4 grid so that the four numbers add up to the target. Generated in the browser from the date, with one unique answer.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to play Daily Grid","description":"Pick one number from each row and each column of the 4×4 grid so that the four numbers add up to the target.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Any modern web browser"}],"step":[{"@type":"HowToStep","position":1,"name":"Read the target","text":"The number at the top right is the total your four numbers must reach.","url":"https://kirolo-tools.github.io/daily-puzzle.html"},{"@type":"HowToStep","position":2,"name":"Pick one number in every row","text":"Tap a number to choose it. Tap it again to take it back. One number per row, and no two picks from the same column.","url":"https://kirolo-tools.github.io/daily-puzzle.html"},{"@type":"HowToStep","position":3,"name":"Check your total","text":"Your running total is shown under the grid. When it matches the target, press Check.","url":"https://kirolo-tools.github.io/daily-puzzle.html"},{"@type":"HowToStep","position":4,"name":"Share the result","text":"After the grid is solved or your four checks are gone, copy the emoji result and paste it into a chat or a post.","url":"https://kirolo-tools.github.io/daily-puzzle.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there really only one answer?","acceptedAnswer":{"@type":"Answer","text":"Yes. A grid is only used if exactly one of the 24 possible arrangements of one number per row and column reaches the target. Boards with two answers are thrown away before anyone sees them."}},{"@type":"Question","name":"When does a new puzzle appear?","acceptedAnswer":{"@type":"Answer","text":"Every day at 00:00 UTC, the same moment for every visitor. That is 9 a.m. in Seoul, 8 a.m. in Manila and 1 a.m. in Lagos."}},{"@type":"Question","name":"Do I need an account, and is it free?","acceptedAnswer":{"@type":"Answer","text":"No account, no sign-up and no payment. The grid runs entirely inside the page, so there is nothing to register for and nothing to cancel."}},{"@type":"Question","name":"Can I play an earlier grid?","acceptedAnswer":{"@type":"Answer","text":"Not yet. Keeping one grid live at a time is what keeps the page a few kilobytes. An archive is possible if enough people ask for one through the feedback form on the About page."}},{"@type":"Question","name":"What do the squares in the copied result mean?","acceptedAnswer":{"@type":"Answer","text":"There is one square per check, in the order you played them. A green square means that row was right, a dark square means it was not. The number beside the grid name is how many checks you used, or X if you ran out."}},{"@type":"Question","name":"Does the difficulty change from day to day?","acceptedAnswer":{"@type":"Answer","text":"A little. The rules never change, but each board is built from scratch, so some days fall into place faster than others. Every grid is designed to take about a minute."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/"},{"@type":"ListItem","position":2,"name":"Daily Grid","item":"https://kirolo-tools.github.io/daily-puzzle.html"}]}
+</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kitolo home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span data-i18n="brand">Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="daily-puzzle.html" aria-current="page" data-i18n="nav.daily">Daily</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="lang"><select data-lang-select aria-label="Language"></select></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="index.html" data-i18n="crumb.tools">Tools</a> / <span data-i18n="dg.breadcrumb">Daily Grid</span></p>
+    <h1 data-i18n="dg.h1">Daily Grid</h1>
+    <p data-i18n="dg.lede">Four numbers, one minute, and a new grid every day at midnight UTC. Pick one number from each row and each column so that they add up to the target.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div>
+        <section class="panel" aria-labelledby="today-h">
+          <div class="grid-top">
+            <div>
+              <p class="eyebrow" id="gridDay">Today&rsquo;s grid</p>
+              <h2 class="grid-date" id="today-h"><span id="gridDate">—</span></h2>
+            </div>
+            <p class="target"><span data-i18n="dg.target">Target</span><b id="gridTarget">—</b></p>
+          </div>
+
+          <div class="board-head" aria-hidden="true"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          <div class="board" id="board" role="group" aria-label="Today's grid"></div>
+          <noscript><p class="note">Daily Grid needs JavaScript. Like every Kitolo tool it then runs entirely in this page.</p></noscript>
+
+          <p class="grid-total" id="gridTotal" aria-live="polite"></p>
+          <div class="btn-row">
+            <button type="button" id="checkBtn" class="btn btn-primary" disabled data-i18n="dg.check">Check</button>
+            <button type="button" id="clearBtn" class="btn btn-ghost" data-i18n="dg.clear">Clear picks</button>
+            <span class="tiny" id="gridTries"></span>
+          </div>
+          <p class="grid-msg" id="gridMsg" role="status" aria-live="polite"></p>
+          <p class="tiny grid-stats" id="gridStats" hidden></p>
+        </section>
+
+        <section class="panel result-panel" id="resultPanel" hidden aria-labelledby="result-h">
+          <h2 id="result-h" data-i18n="dg.result">Your result</h2>
+          <p class="grid-msg" id="resultLine"></p>
+          <pre class="share" id="shareBlock" aria-label="Shareable result"></pre>
+          <div class="btn-row">
+            <button type="button" id="copyBtn" class="btn btn-primary" data-i18n="dg.copy">Copy result</button>
+            <span class="tiny" id="copyNote" aria-live="polite"></span>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel">
+        <h2 data-i18n="dg.how">How to play</h2>
+        <ol class="rules">
+          <li data-i18n="dg.rule.1">Pick one number from each row. Tap a number again to take it back.</li>
+          <li data-i18n="dg.rule.2">No two picks may sit in the same column. Choosing a column you have already used moves that pick down to the new row.</li>
+          <li data-i18n="dg.rule.3">Your four numbers must add up to the target shown at the top.</li>
+          <li data-i18n="dg.rule.4">You have four checks. Each one tells you how many rows are right and how far your total is off.</li>
+          <li data-i18n="dg.rule.5">Finish and copy the emoji result — the same grid is waiting for everyone else today.</li>
+        </ol>
+        <p class="note" data-i18n="dg.note">One grid a day, identical for every visitor. A new one opens at 00:00 UTC, which is 9 a.m. in Seoul.</p>
+      </aside>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="about-grid">
+    <h2 id="about-grid" data-i18n="dg.about.h">One grid, one answer, every day</h2>
+    <p data-i18n="dg.about.p1">Each Daily Grid is worked out from the date alone, inside your browser. No server picks the puzzle, no list of problems has to be maintained, and two visitors cannot be shown different grids. The page builds a 4×4 board of two-digit numbers and keeps it only if exactly one arrangement of one-per-row, one-per-column hits the target — so every grid that goes live has a single answer, and the page can show you that without asking anyone.</p>
+    <p data-i18n="dg.about.p2">Because of that, the puzzle works after the page has loaded, even with the connection gone. Your picks, your checks and your streak are kept in this browser's local storage and nowhere else; there is nothing to sign in to and nothing to send.</p>
+
+    <h2 data-i18n="dg.why.h">Why numbers instead of words</h2>
+    <p data-i18n="dg.why.p1">Words need a dictionary and a language, and a five-letter answer in English is a wall for most of the world. Numbers travel: 48 is 48 in Seoul, São Paulo and Nairobi. A four-by-four grid is small enough to finish while the kettle boils, and the row-and-column rule gives it just enough teeth to be a puzzle rather than a sum.</p>
+
+    <h2 data-i18n="dg.tips.h">Two things that help</h2>
+    <ul class="prose-list">
+      <li data-i18n="dg.tips.1">Work with the gaps, not the numbers. Add up your four picks and read how far you are from the target — a small gap usually means one row is wrong, not all four.</li>
+      <li data-i18n="dg.tips.2">After a check, leave the green rows alone. Only the rows you have to move are worth thinking about, which usually leaves two or three candidates in each.</li>
+    </ul>
+
+    <h2 data-i18n="dg.faq.h">Questions people ask</h2>
+    <div class="faq">
+      <details>
+        <summary data-i18n="dg.faq.1.q">Is there really only one answer?</summary>
+        <p data-i18n="dg.faq.1.a">Yes. A grid is only used if exactly one of the 24 possible arrangements of one number per row and column reaches the target. Boards with two answers are thrown away before anyone sees them.</p>
+      </details>
+      <details>
+        <summary data-i18n="dg.faq.2.q">When does a new puzzle appear?</summary>
+        <p data-i18n="dg.faq.2.a">Every day at 00:00 UTC, the same moment for every visitor. That is 9 a.m. in Seoul, 8 a.m. in Manila and 1 a.m. in Lagos.</p>
+      </details>
+      <details>
+        <summary data-i18n="dg.faq.3.q">Do I need an account, and is it free?</summary>
+        <p data-i18n="dg.faq.3.a">No account, no sign-up and no payment. The grid runs entirely inside the page, so there is nothing to register for and nothing to cancel.</p>
+      </details>
+      <details>
+        <summary data-i18n="dg.faq.4.q">Can I play an earlier grid?</summary>
+        <p data-i18n="dg.faq.4.a">Not yet. Keeping one grid live at a time is what keeps the page a few kilobytes. An archive is possible if enough people ask for one through the feedback form on the <a href="about.html">About page</a>.</p>
+      </details>
+      <details>
+        <summary data-i18n="dg.faq.5.q">What do the squares in the copied result mean?</summary>
+        <p data-i18n="dg.faq.5.a">There is one square per check, in the order you played them. A green square means that row was right, a dark square means it was not. The number beside the grid name is how many checks you used, or X if you ran out.</p>
+      </details>
+      <details>
+        <summary data-i18n="dg.faq.6.q">Does the difficulty change from day to day?</summary>
+        <p data-i18n="dg.faq.6.a">A little. The rules never change, but each board is built from scratch, so some days fall into place faster than others. Every grid is designed to take about a minute.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px" data-i18n="footer.tag">Small browser tools. Nothing uploaded, ever.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
+          <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
+          <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+          <li><a href="daily-puzzle.html" data-i18n="tool.daily">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site">Site</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about">About</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span data-i18n="footer.legal">Every file stays on your device. No cookies, no analytics, no accounts.</span></div>
+  </div>
+</footer>
+</body>
+</html>
