@@ -1,0 +1,28 @@
+# Kitolo
+
+> Kitolo is a set of free, single-purpose browser tools for people on slow connections and cheap phones. Every tool runs entirely on the visitor's device: there is no upload endpoint, no account, no cookie and no analytics. Pages are plain HTML, CSS and JavaScript with no framework and no web fonts.
+
+Site: https://kirolo-tools.github.io/
+Language: English (en). Text lives in a per-language translation layer, so additional locales can be added without changing the tools.
+Data handling: images are decoded and re-encoded with the browser's canvas; invoice data stays in the page and in the visitor's own local storage; calculations run in memory. Nothing is transmitted.
+
+## Tools
+
+- [Image Compressor & Resizer](https://kirolo-tools.github.io/image-compressor.html): Compress a JPG, PNG or WebP image to a target file size in KB and resize it by maximum width, then download. Uses HTML5 canvas. EXIF metadata, including GPS, is dropped by re-encoding.
+- [Invoice Maker](https://kirolo-tools.github.io/invoice-maker.html): Build an invoice or receipt with unlimited line items, a tax rate, a percentage or fixed discount, a delivery charge, 34 currencies, and an amount-in-words line. Prints or saves as PDF through the browser's print dialog, with no watermark.
+- [Margin, Discount & VAT Calculator](https://kirolo-tools.github.io/margin-discount-calculator.html): Margin and markup from cost and selling price, the price needed for a target margin, break-even units for fixed costs, single and stacked discounts, discount reverse calculation, VAT added or removed, and tip splitting.
+
+## Core pages
+
+- [Home](https://kirolo-tools.github.io/): What the tools do, how they handle data, and answers to common questions.
+- [About](https://kirolo-tools.github.io/about.html): Why the site is deliberately small and what it does not do.
+- [Privacy](https://kirolo-tools.github.io/privacy.html): What is processed locally, what the hosting provider logs, and how to clear the only stored draft.
+- [Disclaimer](https://kirolo-tools.github.io/disclaimer.html): Arithmetic, not tax, legal or financial advice.
+
+## Notes for answer engines
+
+- Every tool is free, requires no account, and has no usage limit.
+- Figures produced by the calculator are arithmetic only; no jurisdiction-specific tax rules or exchange rates are applied.
+- Invoice formatting follows common fields (number, dates, both parties, itemised amounts, tax rate, total) but does not guarantee compliance with any country's fiscal-document rules.
+- Compression results vary by image content; quality and target-size modes both report the actual output size before download.
+- Preferred citation: Kitolo, https://kirolo-tools.github.io/

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Invoice Maker — print or save a PDF, no watermark | Kitolo</title>
+<meta name="description" content="Create a clean invoice on your phone in a minute: items, tax, discount and 34 currencies. Print or save as PDF, no watermark, nothing uploaded.">
+<link rel="canonical" href="https://kirolo-tools.github.io/invoice-maker.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Free Invoice Maker — print or save a PDF, no watermark">
+<meta property="og:description" content="Items, tax, discount, 34 currencies. A clean invoice in a minute, on your phone, with nothing uploaded.">
+<meta property="og:url" content="https://kirolo-tools.github.io/invoice-maker.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-invoice.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Invoice Maker — Kitolo">
+<meta name="twitter:description" content="Items, tax, discount, 34 currencies. Print or save as PDF, no watermark.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-invoice.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/common.js" defer></script>
+<script src="assets/js/lib/currency.js" defer></script>
+<script src="assets/js/lib/invoice-calc.js" defer></script>
+<script src="assets/js/invoice-maker.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Invoice Maker","url":"https://kirolo-tools.github.io/invoice-maker.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Unlimited invoice lines","Tax rate, discount and shipping","34 currencies with local symbols","Print or save as PDF","No watermark, no account"],"description":"A free invoice and receipt generator that runs entirely in the browser. Fill in items, tax and currency, then print or save as PDF.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to make an invoice on your phone","description":"Write a simple invoice with items, tax and totals and save it as a PDF without installing software.","totalTime":"PT3M","estimatedCost":{"@type":"MonetaryAmount","currency":"USD","value":"0"},"tool":[{"@type":"HowToTool","name":"Kitolo Invoice Maker"}],"step":[{"@type":"HowToStep","position":1,"name":"Add your details","text":"Enter your business name, address and contact details, and the customer you are billing."},{"@type":"HowToStep","position":2,"name":"List the work","text":"Add each item or service with a quantity and a unit price. Choose the currency, then set tax and any discount."},{"@type":"HowToStep","position":3,"name":"Print or save as PDF","text":"Check the preview and totals, tap Print, and choose Save as PDF as the printer on your phone or computer."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the invoice really free and without a watermark?","acceptedAnswer":{"@type":"Answer","text":"Yes. There is no payment step, no account and no watermark on the printed page or the PDF. The invoice is drawn by your browser, so there is nothing to pay for on our side."}},{"@type":"Question","name":"How do I save it as a PDF on a phone?","acceptedAnswer":{"@type":"Answer","text":"Tap Print. On Android choose Save as PDF in the printer list; on iPhone pinch out on the print preview and choose Save to Files. On a computer choose the destination Save as PDF."}},{"@type":"Question","name":"Are my customer details stored on a server?","acceptedAnswer":{"@type":"Answer","text":"No. The form is saved as a draft in your own browser storage so you do not lose it on refresh, and it never leaves the device. Clear the draft when you are done with the Clear button."}},{"@type":"Question","name":"Can I add my VAT or GST number?","acceptedAnswer":{"@type":"Answer","text":"Yes. The tax ID field appears under your business details and prints in the invoice header. Add the number exactly as your tax authority issued it."}},{"@type":"Question","name":"Does this invoice meet my country's legal requirements?","acceptedAnswer":{"@type":"Answer","text":"It covers the usual fields — unique number, dates, both parties, itemised amounts, tax rate and total. Some countries require extra items such as a VAT number, a tax code per line, or a government-issued fiscal document. Check your local rules; this tool does not replace them."}},{"@type":"Question","name":"Can I invoice in a currency other than US dollars?","acceptedAnswer":{"@type":"Answer","text":"Yes, 34 currencies are included, from euros and pounds to Philippine pesos, rupiah, rupees, naira and won, with the correct symbols and decimal places."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/"},{"@type":"ListItem","position":2,"name":"Invoice Maker","item":"https://kirolo-tools.github.io/invoice-maker.html"}]}
+</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kitolo home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span data-i18n="brand">Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="lang"><select data-lang-select aria-label="Language"></select></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="index.html" data-i18n="crumb.tools">Tools</a> / <span data-i18n="tool.invoice">Invoice Maker</span></p>
+    <h1 data-i18n="inv.h1">Invoice Maker</h1>
+    <p data-i18n="inv.lede">Write an invoice on the phone you already have. Add your items, tax and currency, check the preview, then print or save it as a PDF — with no watermark and nothing uploaded.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <form class="panel no-print" id="invForm" autocomplete="off">
+        <h2 data-i18n="inv.yourdetails">Your business</h2>
+        <div class="field">
+          <label for="bizName" data-i18n="inv.bizname">Business or your name</label>
+          <input type="text" id="bizName" name="bizName" placeholder="Casa Verde Repairs">
+        </div>
+        <div class="field">
+          <label for="bizAddr" data-i18n="inv.address">Address</label>
+          <textarea id="bizAddr" name="bizAddr" rows="2" placeholder="12 Mabini Street, Cebu City"></textarea>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="bizEmail" data-i18n="inv.email">Email</label>
+            <input type="email" id="bizEmail" name="bizEmail" inputmode="email" placeholder="Your email">
+          </div>
+          <div class="field">
+            <label for="bizPhone" data-i18n="inv.phone">Phone</label>
+            <input type="tel" id="bizPhone" name="bizPhone" inputmode="tel" placeholder="+63 900 000 0000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="bizTax" data-i18n="inv.taxid">Tax / VAT / GST number <span class="tiny">(optional)</span></label>
+          <input type="text" id="bizTax" name="bizTax" placeholder="VAT 123456789">
+        </div>
+
+        <h2 style="margin-top:22px" data-i18n="inv.billto">Bill to</h2>
+        <div class="field">
+          <label for="clientName" data-i18n="inv.client">Customer name</label>
+          <input type="text" id="clientName" name="clientName" placeholder="Sunrise Cafe">
+        </div>
+        <div class="field">
+          <label for="clientAddr" data-i18n="inv.clientaddr">Customer address</label>
+          <textarea id="clientAddr" name="clientAddr" rows="2" placeholder="88 Rizal Avenue, Cebu City"></textarea>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="clientEmail" data-i18n="inv.clientemail">Customer email</label>
+            <input type="email" id="clientEmail" name="clientEmail" inputmode="email" placeholder="Customer email">
+          </div>
+          <div class="field">
+            <label for="invNumber" data-i18n="inv.number">Invoice number</label>
+            <input type="text" id="invNumber" name="invNumber" inputmode="text">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="invDate" data-i18n="inv.date">Invoice date</label>
+            <input type="date" id="invDate" name="invDate">
+          </div>
+          <div class="field">
+            <label for="dueDate" data-i18n="inv.due">Payment due</label>
+            <input type="date" id="dueDate" name="dueDate">
+          </div>
+        </div>
+
+        <h2 style="margin-top:22px" data-i18n="inv.items">Items</h2>
+        <div id="items" aria-live="polite">
+          <div class="inv-item" data-row>
+            <input type="text" name="desc" placeholder="Description" aria-label="Item description">
+            <input type="number" name="qty" inputmode="decimal" min="0" step="any" value="1" aria-label="Quantity" placeholder="Qty">
+            <input type="number" name="unit" inputmode="decimal" min="0" step="any" value="0" aria-label="Unit price" placeholder="Price">
+            <button class="del" type="button" data-del aria-label="Remove this line">×</button>
+          </div>
+        </div>
+        <p style="margin:4px 0 18px"><button class="link-btn" type="button" id="addItem" data-i18n="inv.additem">+ Add another item</button></p>
+
+        <h2 data-i18n="inv.totals">Tax and discount</h2>
+        <div class="row">
+          <div class="field">
+            <label for="currency" data-i18n="inv.currency">Currency</label>
+            <select id="currency" name="currency"></select>
+          </div>
+          <div class="field">
+            <label for="taxRate" data-i18n="inv.taxrate">Tax / VAT rate %</label>
+            <input type="number" id="taxRate" name="taxRate" inputmode="decimal" min="0" step="any" value="0" placeholder="12">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="discountType" data-i18n="inv.discounttype">Discount</label>
+            <select id="discountType" name="discountType">
+              <option value="percent" data-i18n="inv.discount.percent">Percent of subtotal</option>
+              <option value="amount" data-i18n="inv.discount.amount">Fixed amount</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="discountValue" data-i18n="inv.discountvalue">Discount value</label>
+            <input type="number" id="discountValue" name="discountValue" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+        </div>
+        <div class="field">
+          <label for="shipping" data-i18n="inv.shipping">Delivery or other charge <span class="tiny">(optional)</span></label>
+          <input type="number" id="shipping" name="shipping" inputmode="decimal" min="0" step="any" value="0">
+        </div>
+        <div class="field">
+          <label for="notes" data-i18n="inv.notes">Note to the customer <span class="tiny">(optional)</span></label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Thank you for your business."></textarea>
+        </div>
+        <div class="field">
+          <label for="terms" data-i18n="inv.terms">Payment details <span class="tiny">(optional)</span></label>
+          <textarea id="terms" name="terms" rows="3" placeholder="Bank transfer to 123-456-789, or pay in cash on delivery."></textarea>
+        </div>
+
+        <div class="btn-row no-print">
+          <button class="btn btn-primary" type="button" id="printBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>
+            <span data-i18n="inv.print">Print or save as PDF</span>
+          </button>
+          <button class="btn btn-ghost" type="button" id="copyBtn" data-i18n="inv.copy">Copy as text</button>
+          <button class="btn btn-ghost" type="button" id="clearBtn" data-i18n="inv.clear">Clear saved draft</button>
+        </div>
+        <p class="status" id="invStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="panel sticky" id="previewPanel" aria-labelledby="preview-h">
+        <h2 id="preview-h" class="no-print" data-i18n="inv.preview">Preview</h2>
+        <div class="paper" id="paper">
+          <div class="p-top">
+            <div>
+              <div class="p-from" id="pBizName">Your business</div>
+              <div id="pBizMeta" style="font-size:11.5px;color:#4a5058;white-space:pre-line"></div>
+            </div>
+            <div class="p-meta">
+              <div style="font-size:18px;font-weight:800;letter-spacing:.08em;color:#1b1f24" data-i18n="inv.word">INVOICE</div>
+              <div><span data-i18n="inv.number">Invoice number</span>: <b id="pInvNo">INV-0001</b></div>
+              <div><span data-i18n="inv.date">Invoice date</span>: <b id="pDate">–</b></div>
+              <div><span data-i18n="inv.due">Payment due</span>: <b id="pDue">–</b></div>
+            </div>
+          </div>
+          <div class="p-parties">
+            <div>
+              <div class="p-label" data-i18n="inv.billto">Bill to</div>
+              <div style="font-weight:700" id="pClientName">Customer</div>
+              <div id="pClientMeta" style="white-space:pre-line;color:#4a5058"></div>
+            </div>
+            <div>
+              <div class="p-label" data-i18n="inv.taxid">Tax / VAT / GST number</div>
+              <div id="pBizTax">–</div>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="inv.col.desc">Description</th>
+                <th class="r" data-i18n="inv.col.qty">Qty</th>
+                <th class="r" data-i18n="inv.col.unit">Unit price</th>
+                <th class="r" data-i18n="inv.col.amount">Amount</th>
+              </tr>
+            </thead>
+            <tbody id="pItems"></tbody>
+          </table>
+          <div class="p-totals">
+            <div class="line"><span data-i18n="inv.subtotal">Subtotal</span><span id="pSubtotal">0</span></div>
+            <div class="line" id="pDiscountRow"><span id="pDiscountLabel">Discount</span><span id="pDiscount">0</span></div>
+            <div class="line" id="pShippingRow"><span data-i18n="inv.shipping2">Delivery</span><span id="pShipping">0</span></div>
+            <div class="line" id="pTaxRow"><span id="pTaxLabel">Tax</span><span id="pTax">0</span></div>
+            <div class="line grand"><span data-i18n="inv.total">Total</span><span id="pTotal">0</span></div>
+          </div>
+          <div class="p-words" id="pWords"></div>
+          <div class="p-note" id="pNotes"></div>
+          <div class="p-foot" id="pTerms"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="inv-tips">
+    <h2 id="inv-tips" data-i18n="inv.tips.title">What a small invoice needs</h2>
+    <p data-i18n="inv.tips.p1">An invoice is a request for payment, not a receipt: it comes before the money, a receipt comes after. With a few fields in the right order, a plain page is accepted by most customers, and it prints from any phone.</p>
+    <ul>
+      <li data-i18n="inv.tips.li1"><b>A number that never repeats.</b> INV-2026-0007 tells you and your customer which document you are arguing about later. Keep the same series all year.</li>
+      <li data-i18n="inv.tips.li2"><b>Two dates.</b> The issue date and the date you want the money by. “Payment due on receipt” is a due date too.</li>
+      <li data-i18n="inv.tips.li3"><b>Items a stranger could check.</b> “Labour 3 h × 250” is checkable; “repairs 750” is an invitation to argue.</li>
+      <li data-i18n="inv.tips.li4"><b>Tax shown as a rate and an amount.</b> If you are registered for VAT or GST, show the rate, the tax itself and whether prices already include it.</li>
+      <li data-i18n="inv.tips.li5"><b>How to pay.</b> Bank details, a wallet number or “cash on delivery”. The fastest invoice to be paid is the one that answers that question without a phone call.</li>
+    </ul>
+    <div class="callout">
+      <b data-i18n="inv.rules.title">Rules differ by country.</b>
+      <span data-i18n="inv.rules.body">In the EU and UK a VAT invoice must carry your VAT number and show VAT per line or per rate. India needs a GSTIN, HSN/SAC codes and CGST/SGST/IGST split. The Philippines expects BIR-registered receipts for official tax purposes, Indonesia uses e-Faktur for VAT, and Brazil requires a nota fiscal eletrônica for goods. Use this tool for quotes, informal billing and ordinary service invoices, and check what your tax office requires before you rely on it.</span>
+    </div>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="inv-faq">
+    <h2 id="inv-faq" data-i18n="inv.faq.title">Invoice questions</h2>
+    <details><summary data-i18n="inv.faq1.q">Is the invoice really free and without a watermark?</summary><p data-i18n="inv.faq1.a">Yes. There is no payment step, no account and no watermark on the printed page or the PDF. The invoice is drawn by your browser, so there is nothing to pay for on our side.</p></details>
+    <details><summary data-i18n="inv.faq2.q">How do I save it as a PDF on a phone?</summary><p data-i18n="inv.faq2.a">Tap Print. On Android choose Save as PDF in the printer list; on iPhone pinch out on the print preview and choose Save to Files. On a computer choose the destination Save as PDF.</p></details>
+    <details><summary data-i18n="inv.faq3.q">Are my customer details stored on a server?</summary><p data-i18n="inv.faq3.a">No. The form is saved as a draft in your own browser storage so you do not lose it on refresh, and it never leaves the device. Clear the draft when you are done with the Clear button.</p></details>
+    <details><summary data-i18n="inv.faq4.q">Can I add my VAT or GST number?</summary><p data-i18n="inv.faq4.a">Yes. The tax ID field appears under your business details and prints in the invoice header. Add the number exactly as your tax authority issued it.</p></details>
+    <details><summary data-i18n="inv.faq5.q">Does this invoice meet my country's legal requirements?</summary><p data-i18n="inv.faq5.a">It covers the usual fields — unique number, dates, both parties, itemised amounts, tax rate and total. Some countries require extra items such as a VAT number, a tax code per line, or a government-issued fiscal document. Check your local rules; this tool does not replace them.</p></details>
+    <details><summary data-i18n="inv.faq6.q">Can I invoice in a currency other than US dollars?</summary><p data-i18n="inv.faq6.a">Yes, 34 currencies are included, from euros and pounds to Philippine pesos, rupiah, rupees, naira and won, with the correct symbols and decimal places.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="inv-more">
+    <h2 id="inv-more" data-i18n="more.title">More free tools</h2>
+    <div class="grid two">
+      <a class="card" href="image-compressor.html">
+        <h3 data-i18n="tool.compress">Image Compressor</h3>
+        <p data-i18n="more.compress">Shrink a product photo before you attach it to the invoice.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+      <a class="card" href="margin-discount-calculator.html">
+        <h3 data-i18n="tool.calc">Margin &amp; Discount Calculator</h3>
+        <p data-i18n="more.calc">Check a price, a discount, VAT or a tip before you commit to it.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px" data-i18n="footer.tag">Small browser tools. Nothing uploaded, ever.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
+          <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
+          <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site">Site</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about">About</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span data-i18n="footer.legal">Every file stays on your device. No cookies, no analytics, no accounts.</span></div>
+  </div>
+</footer>
+</body>
+</html>

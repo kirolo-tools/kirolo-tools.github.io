@@ -1,0 +1,8 @@
+# Kitolo — https://kirolo-tools.github.io/
+# Free browser tools. Nothing is uploaded; the site is static and has no accounts.
+
+User-agent: *
+Allow: /
+
+# No crawl-delay is needed: every page is a static file.
+Sitemap: https://kirolo-tools.github.io/sitemap.xml

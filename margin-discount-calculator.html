@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Margin, Markup, Discount, VAT &amp; Tip Calculator | Kitolo</title>
+<meta name="description" content="Work out margin and markup from cost and price, a price after a discount, VAT both ways, or a bill split with a tip. Free and instant in your browser.">
+<link rel="canonical" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Margin, Markup, Discount, VAT &amp; Tip Calculator">
+<meta property="og:description" content="Cost and price in, margin and markup out. Discounts, VAT both ways, tips split. Instant and free.">
+<meta property="og:url" content="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Margin, Markup, Discount, VAT &amp; Tip Calculator">
+<meta name="twitter:description" content="Margin, markup, discounts, VAT and tips — instant, in the browser.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/common.js" defer></script>
+<script src="assets/js/lib/margin.js" defer></script>
+<script src="assets/js/margin-calculator.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Margin, Discount, VAT & Tip Calculator","url":"https://kirolo-tools.github.io/margin-discount-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Margin and markup from cost and price","Price needed for a target margin","Single and double discounts","VAT added or removed","Tip and bill splitting"],"description":"A shop calculator for margin, markup, discount, VAT and tips. Works in the browser with no account.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between margin and markup?","acceptedAnswer":{"@type":"Answer","text":"Margin compares profit with the selling price: (price − cost) ÷ price. Markup compares the same profit with the cost: (price − cost) ÷ cost. Buying at 80 and selling at 100 is a 20% margin but a 25% markup, which is why the two numbers never match."}},{"@type":"Question","name":"If I want a 30% margin, what should I charge?","acceptedAnswer":{"@type":"Answer","text":"Divide the cost by 1 minus the margin, so cost ÷ 0.7. A 70 cost needs a 100 price for a 30% margin. Adding 30% to the cost would only give a 23% margin."}},{"@type":"Question","name":"How do I take VAT out of a price that already includes it?","acceptedAnswer":{"@type":"Answer","text":"Divide by 1 plus the rate. At 20% VAT, 120 ÷ 1.2 = 100 net and 20 VAT. Subtracting 20% from 120 would wrongly give 96."}},{"@type":"Question","name":"Do two 20% discounts equal 40% off?","acceptedAnswer":{"@type":"Answer","text":"No. The second discount applies to the already discounted price, so two 20% discounts come to 36% off in total (0.8 × 0.8 = 0.64), not 40%."}},{"@type":"Question","name":"Should a tip be calculated before or after tax?","acceptedAnswer":{"@type":"Answer","text":"Either is accepted, but tipping on the pre-tax amount is the fairer custom where tax is high. This calculator tips on the bill you enter, so enter the pre-tax figure if that is what you prefer."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/"},{"@type":"ListItem","position":2,"name":"Margin & Discount Calculator","item":"https://kirolo-tools.github.io/margin-discount-calculator.html"}]}
+</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kitolo home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span data-i18n="brand">Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="lang"><select data-lang-select aria-label="Language"></select></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="index.html" data-i18n="crumb.tools">Tools</a> / <span data-i18n="mc.breadcrumb">Margin &amp; Discount Calculator</span></p>
+    <h1 data-i18n="mc.h1">Margin, Discount &amp; VAT Calculator</h1>
+    <p data-i18n="mc.lede">The four sums a shop does every day: what a price earns you, what a sale really costs, what tax does to it, and what each person owes at the table.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Calculator type">
+          <button role="tab" id="tab-margin" aria-controls="panel-margin" aria-selected="true" data-i18n="mc.tab.margin">Margin</button>
+          <button role="tab" id="tab-discount" aria-controls="panel-discount" aria-selected="false" tabindex="-1" data-i18n="mc.tab.discount">Discount</button>
+          <button role="tab" id="tab-vat" aria-controls="panel-vat" aria-selected="false" tabindex="-1" data-i18n="mc.tab.vat">VAT / tax</button>
+          <button role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1" data-i18n="mc.tab.tip">Tip</button>
+        </div>
+
+        <section id="panel-margin" class="tabpanel" role="tabpanel" aria-labelledby="tab-margin">
+          <h2 data-i18n="mc.margin.title">What does this price earn?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="mCost" data-i18n="mc.cost">Your cost per unit</label>
+              <input type="number" id="mCost" inputmode="decimal" min="0" step="any" value="80">
+            </div>
+            <div class="field">
+              <label for="mPrice" data-i18n="mc.price">Your selling price</label>
+              <input type="number" id="mPrice" inputmode="decimal" min="0" step="any" value="100">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.profit">Profit per unit</span><b id="mProfit">20</b></div>
+            <div class="line"><span data-i18n="mc.marginpct">Margin</span><b id="mMargin">20.00%</b></div>
+            <div class="line"><span data-i18n="mc.markuppct">Markup</span><b id="mMarkup">25.00%</b></div>
+            <div class="line total"><span data-i18n="mc.per10">Profit on 10 units</span><b id="mTen">200</b></div>
+          </div>
+          <p class="tiny" data-i18n="mc.margin.note">Margin is profit over the selling price; markup is the same profit over the cost. They never match, which is where pricing mistakes start.</p>
+
+          <h3 style="margin-top:20px" data-i18n="mc.target.title">Price for a target margin</h3>
+          <div class="row">
+            <div class="field">
+              <label for="mTarget" data-i18n="mc.target.pct">Wanted margin %</label>
+              <input type="number" id="mTarget" inputmode="decimal" min="0" max="99" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="mFixed" data-i18n="mc.fixed">Monthly fixed costs <span class="tiny">(optional)</span></label>
+              <input type="number" id="mFixed" inputmode="decimal" min="0" step="any" value="0" placeholder="rent, power, wages">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.target.price">Sell at</span><b id="mTargetPrice">–</b></div>
+            <div class="line"><span data-i18n="mc.target.profit">Profit per unit</span><b id="mTargetProfit">–</b></div>
+            <div class="line" id="mBreakRow" style="display:none"><span data-i18n="mc.breakeven">Units to cover fixed costs</span><b id="mBreak">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-discount" class="tabpanel" role="tabpanel" aria-labelledby="tab-discount" hidden>
+          <h2 data-i18n="mc.discount.title">What does a discount leave?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="dPrice" data-i18n="mc.dprice">Original price</label>
+              <input type="number" id="dPrice" inputmode="decimal" min="0" step="any" value="250">
+            </div>
+            <div class="field">
+              <label for="dPct" data-i18n="mc.dpct">Discount %</label>
+              <input type="number" id="dPct" inputmode="decimal" min="0" max="100" step="any" value="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dPct2" data-i18n="mc.dpct2">Second discount % <span class="tiny">(optional, applied after the first)</span></label>
+            <input type="number" id="dPct2" inputmode="decimal" min="0" max="100" step="any" value="0">
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.savings">You save</span><b id="dSave">37.50</b></div>
+            <div class="line"><span data-i18n="mc.totaloff">Total discount</span><b id="dOff">15.00%</b></div>
+            <div class="line total"><span data-i18n="mc.final">Customer pays</span><b id="dFinal">212.50</b></div>
+          </div>
+          <p class="tiny" data-i18n="mc.discount.note">Two 20% discounts are 36% off, not 40%: the second one lands on the already reduced price.</p>
+
+          <h3 style="margin-top:20px" data-i18n="mc.reverse.title">Work backwards</h3>
+          <div class="row">
+            <div class="field">
+              <label for="rFinal" data-i18n="mc.rfinal">Price paid</label>
+              <input type="number" id="rFinal" inputmode="decimal" min="0" step="any" value="85">
+            </div>
+            <div class="field">
+              <label for="rPct" data-i18n="mc.rpct">Discount that was applied %</label>
+              <input type="number" id="rPct" inputmode="decimal" min="0" max="99" step="any" value="15">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.roriginal">Original price was</span><b id="rOrig">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-vat" class="tabpanel" role="tabpanel" aria-labelledby="tab-vat" hidden>
+          <h2 data-i18n="mc.vat.title">Add or remove VAT</h2>
+          <div class="field">
+            <label for="vMode" data-i18n="mc.vmode">Which way?</label>
+            <select id="vMode">
+              <option value="add" data-i18n="mc.vmode.add">Add tax to a price before tax (net → gross)</option>
+              <option value="remove" data-i18n="mc.vmode.remove">Take tax out of a price that includes it (gross → net)</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="vAmount" id="vAmountLabel" data-i18n="mc.vamount.net">Amount before tax</label>
+              <input type="number" id="vAmount" inputmode="decimal" min="0" step="any" value="1000">
+            </div>
+            <div class="field">
+              <label for="vRate" data-i18n="mc.vrate">Tax rate %</label>
+              <input type="number" id="vRate" inputmode="decimal" min="0" step="any" value="12">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.vnet">Price before tax</span><b id="vNet">–</b></div>
+            <div class="line"><span data-i18n="mc.vtax">Tax</span><b id="vTax">–</b></div>
+            <div class="line total"><span data-i18n="mc.vgross">Price with tax</span><b id="vGross">–</b></div>
+          </div>
+          <p class="tiny" data-i18n="mc.vat.note">To remove tax, divide by 1 + rate. At 20% VAT, 120 becomes 100 net — not 96.</p>
+        </section>
+
+        <section id="panel-tip" class="tabpanel" role="tabpanel" aria-labelledby="tab-tip" hidden>
+          <h2 id="tip" data-i18n="mc.tip.title">Split the bill</h2>
+          <div class="row">
+            <div class="field">
+              <label for="tBill" data-i18n="mc.tbill">Bill amount</label>
+              <input type="number" id="tBill" inputmode="decimal" min="0" step="any" value="1200">
+            </div>
+            <div class="field">
+              <label for="tPct" data-i18n="mc.tpct">Tip %</label>
+              <input type="number" id="tPct" inputmode="decimal" min="0" step="any" value="10">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tPeople" data-i18n="mc.people">How many people?</label>
+            <input type="number" id="tPeople" inputmode="numeric" min="1" step="1" value="4">
+          </div>
+          <div class="result">
+            <div class="line"><span data-i18n="mc.tipamount">Tip</span><b id="tTip">–</b></div>
+            <div class="line"><span data-i18n="mc.ttotal">Total to pay</span><b id="tTotal">–</b></div>
+            <div class="line total"><span data-i18n="mc.perperson">Each person</span><b id="tEach">–</b></div>
+          </div>
+          <p class="tiny" data-i18n="mc.tip.note">Enter the bill before tax if you prefer to tip on the food rather than on the tax.</p>
+        </section>
+      </div>
+
+      <section class="panel sticky prose" aria-labelledby="formula-h">
+        <h2 id="formula-h" data-i18n="mc.formula.title">The formulas, plainly</h2>
+        <ul style="font-size:.92rem">
+          <li data-i18n="mc.formula.1"><b>Margin %</b> = (price − cost) ÷ price × 100</li>
+          <li data-i18n="mc.formula.2"><b>Markup %</b> = (price − cost) ÷ cost × 100</li>
+          <li data-i18n="mc.formula.3"><b>Price for a margin</b> = cost ÷ (1 − margin)</li>
+          <li data-i18n="mc.formula.4"><b>After a discount</b> = price × (1 − discount)</li>
+          <li data-i18n="mc.formula.5"><b>Tax to remove</b> = gross ÷ (1 + rate)</li>
+        </ul>
+        <div class="callout" style="font-size:.88rem">
+          <b data-i18n="mc.callout.title">A quick sanity check</b><br>
+          <span data-i18n="mc.callout.body">A 50% markup is a 33% margin. A 100% markup is a 50% margin. If someone promises “50% profit” and means markup, you are being told about 33% of the price.</span>
+        </div>
+        <p class="tiny" data-i18n="mc.disclaimer">Figures are arithmetic only — no tax rules, fees or currency conversion are applied.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="mc-tips">
+    <h2 id="mc-tips" data-i18n="mc.tips.title">Pricing a small shop without a spreadsheet</h2>
+    <p data-i18n="mc.tips.p1">Three numbers decide whether a shop survives: what an item costs you landed, what you sell it for, and how many you sell. The calculator answers the first two in a second; the third is your job at the counter.</p>
+    <ul>
+      <li data-i18n="mc.tips.li1"><b>Cost is landed cost.</b> Purchase price plus delivery, customs and any wrapping you add. A 10% delivery charge on top of a 20% margin eats half of it.</li>
+      <li data-i18n="mc.tips.li2"><b>Decide the margin, not the markup.</b> Margins compare with the money coming in, so they add up: 30% + 10% + 5% of overhead leaves 55% of the price for everything else.</li>
+      <li data-i18n="mc.tips.li3"><b>Discounts come out of profit, not revenue.</b> A 15% discount on a 30% margin halves your profit. Check the margin before you print the sale sign.</li>
+      <li data-i18n="mc.tips.li4"><b>Know your VAT position.</b> If prices already include VAT, the gross is not your revenue; the net is. Removing 12% from 1,120 gives 1,000, not 985.60.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="mc-faq">
+    <h2 id="mc-faq" data-i18n="mc.faq.title">Calculator questions</h2>
+    <details><summary data-i18n="mc.faq1.q">What is the difference between margin and markup?</summary><p data-i18n="mc.faq1.a">Margin compares profit with the selling price: (price − cost) ÷ price. Markup compares the same profit with the cost: (price − cost) ÷ cost. Buying at 80 and selling at 100 is a 20% margin but a 25% markup, which is why the two numbers never match.</p></details>
+    <details><summary data-i18n="mc.faq2.q">If I want a 30% margin, what should I charge?</summary><p data-i18n="mc.faq2.a">Divide the cost by 1 minus the margin, so cost ÷ 0.7. A 70 cost needs a 100 price for a 30% margin. Adding 30% to the cost would only give a 23% margin.</p></details>
+    <details><summary data-i18n="mc.faq3.q">How do I take VAT out of a price that already includes it?</summary><p data-i18n="mc.faq3.a">Divide by 1 plus the rate. At 20% VAT, 120 ÷ 1.2 = 100 net and 20 VAT. Subtracting 20% from 120 would wrongly give 96.</p></details>
+    <details><summary data-i18n="mc.faq4.q">Do two 20% discounts equal 40% off?</summary><p data-i18n="mc.faq4.a">No. The second discount applies to the already discounted price, so two 20% discounts come to 36% off in total (0.8 × 0.8 = 0.64), not 40%.</p></details>
+    <details><summary data-i18n="mc.faq5.q">Should a tip be calculated before or after tax?</summary><p data-i18n="mc.faq5.a">Either is accepted, but tipping on the pre-tax amount is the fairer custom where tax is high. This calculator tips on the bill you enter, so enter the pre-tax figure if that is what you prefer.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="mc-more">
+    <h2 id="mc-more" data-i18n="more.title">More free tools</h2>
+    <div class="grid two">
+      <a class="card" href="invoice-maker.html">
+        <h3 data-i18n="tool.invoice">Invoice Maker</h3>
+        <p data-i18n="more.invoice">Turn the price you just worked out into an invoice you can print.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+      <a class="card" href="image-compressor.html">
+        <h3 data-i18n="tool.compress">Image Compressor</h3>
+        <p data-i18n="more.compress">Shrink a product photo before you put it online.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px" data-i18n="footer.tag">Small browser tools. Nothing uploaded, ever.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
+          <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
+          <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site">Site</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about">About</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span data-i18n="footer.legal">Every file stays on your device. No cookies, no analytics, no accounts.</span></div>
+  </div>
+</footer>
+</body>
+</html>
