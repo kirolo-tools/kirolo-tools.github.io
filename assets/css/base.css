@@ -277,8 +277,8 @@ legend{font-size:.95rem;font-weight:700;padding:0;margin-bottom:10px}
 .rowlab{display:flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700;color:var(--ink-3)}
 .cell{font:inherit;font-size:1.02rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink);background:var(--surface-2);border:2px solid transparent;border-radius:12px;aspect-ratio:1/1;min-height:50px;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .12s,border-color .12s,color .12s}
 .cell:hover{background:var(--accent-soft)}
-.cell.on{background:var(--accent);border-color:var(--accent);color:#fff}
-.cell.hit{background:var(--good);border-color:var(--good);color:#fff}
+.cell.on{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.cell.hit{background:var(--good);border-color:var(--good);color:var(--surface)}
 .cell.miss{border-color:var(--warn);color:var(--warn);background:var(--warn-soft)}
 .cell.answer{background:var(--good-soft);color:var(--good);border-color:var(--good);border-style:dashed}
 .cell:disabled{cursor:default;opacity:1}
