@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kitolo — Free tools that open in a second, on any phone</title>
-<meta name="description" content="Compress photos, create invoices and work out margins right in your browser. No uploads, no sign-up, no bloat — pages that load fast on slow phones.">
+<meta name="description" content="Compress photos, make invoices, work out margins and build QR codes right in your browser. No uploads, no sign-up — pages that load fast on slow phones.">
 <link rel="canonical" href="https://kirolo-tools.github.io/">
 <link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/">
@@ -17,14 +17,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kitolo">
 <meta property="og:title" content="Kitolo — Free tools that open in a second">
-<meta property="og:description" content="Compress photos, create invoices and work out margins in your browser. Nothing uploaded, nothing to install.">
+<meta property="og:description" content="Compress photos, make invoices, work out margins and create QR codes in your browser. Nothing uploaded, nothing to install.">
 <meta property="og:url" content="https://kirolo-tools.github.io/">
 <meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kitolo — Free tools that open in a second">
-<meta name="twitter:description" content="Compress photos, create invoices and work out margins in your browser. Nothing uploaded, nothing to install.">
+<meta name="twitter:description" content="Compress photos, make invoices, work out margins and create QR codes in your browser. Nothing uploaded, nothing to install.">
 <meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
 <link rel="stylesheet" href="assets/css/base.css">
 <script src="assets/js/i18n.js" defer></script>
@@ -36,7 +36,7 @@
 {"@context":"https://schema.org","@type":"Organization","@id":"https://kirolo-tools.github.io/#org","name":"Kitolo","url":"https://kirolo-tools.github.io/","logo":"https://kirolo-tools.github.io/assets/img/icon-192.png","description":"An independent publisher of small, privacy-first web tools.","knowsAbout":["image compression","invoicing","margin calculation","browser-based tools"]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","name":"Kitolo tools","itemListElement":[{"@type":"ListItem","position":1,"name":"Image Compressor","url":"https://kirolo-tools.github.io/image-compressor.html"},{"@type":"ListItem","position":2,"name":"Invoice Maker","url":"https://kirolo-tools.github.io/invoice-maker.html"},{"@type":"ListItem","position":3,"name":"Margin & Discount Calculator","url":"https://kirolo-tools.github.io/margin-discount-calculator.html"},{"@type":"ListItem","position":4,"name":"Daily Grid","url":"https://kirolo-tools.github.io/daily-puzzle.html"}]}
+{"@context":"https://schema.org","@type":"ItemList","name":"Kitolo tools","itemListElement":[{"@type":"ListItem","position":1,"name":"Image Compressor","url":"https://kirolo-tools.github.io/image-compressor.html"},{"@type":"ListItem","position":2,"name":"Invoice Maker","url":"https://kirolo-tools.github.io/invoice-maker.html"},{"@type":"ListItem","position":3,"name":"Margin & Discount Calculator","url":"https://kirolo-tools.github.io/margin-discount-calculator.html"},{"@type":"ListItem","position":4,"name":"QR Code Generator","url":"https://kirolo-tools.github.io/qr-code-generator.html"},{"@type":"ListItem","position":5,"name":"Daily Grid","url":"https://kirolo-tools.github.io/daily-puzzle.html"}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HowTo","name":"How to use a Kitolo tool","description":"Pick a tool, add your file or numbers, then save the result. Everything runs on your device.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Any modern web browser"}],"step":[{"@type":"HowToStep","position":1,"name":"Pick a tool","text":"Choose image compression, an invoice or the margin calculator from the home page.","url":"https://kirolo-tools.github.io/#tools"},{"@type":"HowToStep","position":2,"name":"Add your file or numbers","text":"Select a photo or type your figures. The tool processes them in the browser tab, with no upload.","url":"https://kirolo-tools.github.io/#tools"},{"@type":"HowToStep","position":3,"name":"Save the result","text":"Download the smaller image, print the invoice as PDF, or read the calculated price.","url":"https://kirolo-tools.github.io/#tools"}]}
@@ -109,6 +109,13 @@
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h.01M8 16h2M12 16h2M16 16h.01"/></svg></span>
         <h3 data-i18n="card.calc.title">Margin, Discount &amp; VAT Calculator</h3>
         <p data-i18n="card.calc.body">Cost and selling price in, margin and markup out. Discounts, VAT both ways, and splitting a bill with a tip — the sums shop owners do every day.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+      <a class="card" href="qr-code-generator.html">
+        <span class="tag" data-i18n="card.qr.tag">For shops</span>
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM21 14v1M21 19h-3M18 21h3"/></svg></span>
+        <h3 data-i18n="card.qr.title">QR Code Generator</h3>
+        <p data-i18n="card.qr.body">A code for a link, a guest Wi-Fi network or your contact details. Download a PNG for a sign, or an SVG that stays sharp when the printer scales it.</p>
         <span class="go" data-i18n="card.open">Open tool →</span>
       </a>
     </div>
@@ -221,6 +228,7 @@
           <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
           <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
           <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+          <li><a href="qr-code-generator.html" data-i18n="tool.qr">QR Code Generator</a></li>
           <li><a href="daily-puzzle.html" data-i18n="tool.daily">Daily Grid</a></li>
         </ul>
       </div>
