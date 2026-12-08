@@ -172,7 +172,7 @@ legend{font-size:.95rem;font-weight:700;padding:0;margin-bottom:10px}
 .link-btn{background:none;border:0;padding:0;font:inherit;font-size:.85rem;color:var(--accent);cursor:pointer;text-decoration:underline}
 
 /* tool layout */
-.tool-head{padding:26px 0 4px}
+.tool-head{padding-top:26px;padding-bottom:4px}
 .tool-head h1{font-size:1.6rem;margin-bottom:.3em}
 .tool-head p{color:var(--ink-2);font-size:.96rem;margin:0}
 .tool-shell{display:grid;gap:16px;margin-top:20px}

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loan Payment Calculator — Monthly Installment &amp; Real Rate | Kitolo</title>
+<meta name="description" content="See what a loan really costs: the monthly payment, the total interest, the full schedule, and the real yearly rate once fees or a flat rate are counted.">
+<link rel="canonical" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Loan &amp; Installment Calculator">
+<meta property="og:description" content="The monthly payment, the total interest and the real yearly rate after fees — for any fixed-rate loan or installment plan.">
+<meta property="og:url" content="https://kirolo-tools.github.io/loan-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Loan &amp; Installment Calculator">
+<meta name="twitter:description" content="Monthly payment, total interest and the real yearly rate, worked out in your browser.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<style>
+.sched{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+.sched caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.sched th{text-align:right;font-size:.71rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:6px 5px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.sched td{text-align:right;padding:6px 5px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.sched th:first-child,.sched td:first-child{text-align:left}
+.sched tr:last-child td{border-bottom:0}
+.sched td b{color:var(--ink);font-weight:600}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap.scroll{max-height:360px;overflow-y:auto}
+.tool-shell>.panel{min-width:0}
+@media(max-width:430px){.tabs button{font-size:.79rem;padding:8px 9px}}
+</style>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/common.js" defer></script>
+<script src="assets/js/lib/currency.js" defer></script>
+<script src="assets/js/lib/loan.js" defer></script>
+<script src="assets/js/loan-calculator.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Loan and Installment Calculator","url":"https://kirolo-tools.github.io/loan-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Monthly payment for a reducing-balance or a flat-rate loan","Total interest, fees and the total repaid","Year-by-year and payment-by-payment schedules","Real yearly rate once fees are included","Extra monthly payment and the interest it saves"],"description":"Work out the monthly payment and total interest on a loan or installment plan, and see what fees or a flat rate do to the real yearly cost.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the monthly payment worked out?","acceptedAnswer":{"@type":"Answer","text":"On a reducing-balance loan the payment is fixed so that the balance reaches zero in the last month. Each month the lender charges interest on what is still owed and the rest of the payment reduces the balance, which is why early payments are mostly interest and later ones mostly principal. The formula is amount × monthly rate ÷ (1 − (1 + monthly rate) to the power of minus the number of months)."}},{"@type":"Question","name":"What is the difference between a flat rate and a reducing balance?","acceptedAnswer":{"@type":"Answer","text":"A flat-rate loan charges interest on the full amount for the whole term, even as you repay it, then spreads the total evenly over the payments. A reducing-balance loan charges interest only on what is still owed. At the same headline rate the flat-rate loan costs far more: 12% a year flat over two years works out near 24% a year in real terms."}},{"@type":"Question","name":"Why is the real yearly rate higher than the rate I was quoted?","acceptedAnswer":{"@type":"Answer","text":"Two reasons. A fee taken at the start means you receive less than the amount you are charged interest on, and a flat rate charges interest on money you have already handed back. The figure on this page includes both and compounds the monthly cost over a year, so it can be compared with any other offer."}},{"@type":"Question","name":"Does a longer term make a loan cheaper?","acceptedAnswer":{"@type":"Answer","text":"No — it makes the payment smaller and the loan dearer. 100,000 at 12% a year costs 4,707 a month over two years and 12,976 in interest. Over five years the payment falls to 2,224, but the interest rises to 33,467. Choose the shortest term whose payment you can still meet comfortably."}},{"@type":"Question","name":"What happens if I pay a little extra each month?","acceptedAnswer":{"@type":"Answer","text":"Every extra amount comes off the balance, so the interest charged next month is smaller too. On a three-year loan, adding 10% to the payment usually clears it a few months early. Check the early-repayment terms first: some lenders charge a fee, or keep interest that has already been billed."}},{"@type":"Question","name":"Does this work for a mortgage, a car loan or a salary loan?","acceptedAnswer":{"@type":"Answer","text":"Yes, for any loan with a fixed rate and a fixed term that you repay in equal installments. It does not model variable rates, interest-only periods, balloon payments or payment holidays; those need the lender's own schedule."}},{"@type":"Question","name":"Is my loan information sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator runs entirely in your browser tab, and nothing you type is stored. Close the tab and it is gone."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to work out a loan payment","description":"Enter the amount, the rate and the term to see the monthly payment and what the borrowing costs in total.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Any modern web browser"}],"step":[{"@type":"HowToStep","position":1,"name":"Enter the offer","text":"Type the amount borrowed, the yearly interest rate and the term, and say whether the rate is charged on the reducing balance or flat.","url":"https://kirolo-tools.github.io/loan-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Add the fees","text":"Include the arrangement or processing fee and any monthly charge, so the real yearly rate reflects what you actually receive and repay.","url":"https://kirolo-tools.github.io/loan-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Read the schedule","text":"Check the payment-by-payment schedule, then try an extra monthly amount to see how many months and how much interest it saves.","url":"https://kirolo-tools.github.io/loan-calculator.html#main"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/"},{"@type":"ListItem","position":2,"name":"Loan & Installment Calculator","item":"https://kirolo-tools.github.io/loan-calculator.html"}]}
+</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kitolo home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span data-i18n="brand">Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="daily-puzzle.html" data-i18n="nav.daily">Daily</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="lang"><select data-lang-select aria-label="Language"></select></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="index.html" data-i18n="crumb.tools">Tools</a> / <span data-i18n="lc.breadcrumb">Loan Calculator</span></p>
+    <h1 data-i18n="lc.h1">Loan &amp; Installment Calculator</h1>
+    <p data-i18n="lc.lede">Whether it is called a bank loan, a salary loan or a motorbike installment, three figures decide whether it is a good deal: what you hand over each month, how much interest you pay in total, and what the loan really costs over a year.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="lc-form-h">
+        <h2 id="lc-form-h" data-i18n="lc.form.title">Your loan</h2>
+        <div class="row">
+          <div class="field">
+            <label for="lcAmount" data-i18n="lc.amount">Amount borrowed</label>
+            <input type="number" id="lcAmount" inputmode="decimal" min="0" step="any" value="100000">
+          </div>
+          <div class="field">
+            <label for="lcCurrency" data-i18n="lc.currency">Currency</label>
+            <select id="lcCurrency"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcRate" data-i18n="lc.rate">Interest rate (% a year)</label>
+            <input type="number" id="lcRate" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div class="field">
+            <span class="label" data-i18n="lc.term">Term</span>
+            <div class="row" style="grid-template-columns:1fr 1.6fr;gap:8px">
+              <input type="number" id="lcTerm" inputmode="numeric" min="1" step="1" value="2" aria-label="Term length">
+              <select id="lcUnit" aria-label="Term unit">
+                <option value="y" data-i18n="lc.term.years">Years</option>
+                <option value="m" data-i18n="lc.term.months">Months</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="lcType" data-i18n="lc.type">How interest is charged</label>
+          <select id="lcType">
+            <option value="reducing" data-i18n="lc.type.reducing">Reducing balance (most loans)</option>
+            <option value="flat" data-i18n="lc.type.flat">Flat rate (car and salary loans)</option>
+          </select>
+          <div class="hint" id="lcTypeHint" data-i18n="lc.type.hint.r">Interest is charged on the unpaid balance, so the interest portion of each payment falls as you repay.</div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcFee" data-i18n="lc.fee">Upfront fee <span class="tiny">(optional)</span></label>
+            <input type="number" id="lcFee" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint" data-i18n="lc.fee.hint">Arrangement, processing or insurance, taken before the money reaches you.</div>
+          </div>
+          <div class="field">
+            <label for="lcFeeM" data-i18n="lc.feem">Monthly fee <span class="tiny">(optional)</span></label>
+            <input type="number" id="lcFeeM" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint" data-i18n="lc.feem.hint">A service or admin charge added to every payment.</div>
+          </div>
+        </div>
+
+        <div class="result">
+          <span class="tiny" data-i18n="lc.pay">You pay each month</span>
+          <div class="bignum" id="lcPay">—</div>
+          <div class="line"><span data-i18n="lc.pay.term">Over</span><b id="lcPayTerm">—</b></div>
+          <div class="line"><span data-i18n="lc.pay.all">Each month with fees</span><b id="lcPayAll">—</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k" data-i18n="lc.interest">Total interest</div><div class="v" id="lcInterest">—</div></div>
+          <div class="stat"><div class="k" data-i18n="lc.fees">Fees</div><div class="v" id="lcFees">—</div></div>
+          <div class="stat"><div class="k" data-i18n="lc.total">Total you pay</div><div class="v" id="lcTotal">—</div></div>
+          <div class="stat good"><div class="k" data-i18n="lc.real">Real yearly rate</div><div class="v" id="lcReal">—</div></div>
+        </div>
+        <p class="tiny" data-i18n="lc.note">The real yearly rate includes the interest, all fees and the way the balance is repaid, expressed as one yearly figure. On a reducing-balance loan it is slightly above the quoted rate; on a flat-rate loan it is often twice as high.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="lc-view-h">
+        <h2 id="lc-view-h" class="sr-only" data-i18n="lc.view.title">Payment schedule</h2>
+        <div class="tabs" role="tablist" aria-label="Schedule view">
+          <button role="tab" id="tab-lc-year" aria-controls="panel-lc-year" aria-selected="true" data-i18n="lc.tab.year">By year</button>
+          <button role="tab" id="tab-lc-all" aria-controls="panel-lc-all" aria-selected="false" tabindex="-1" data-i18n="lc.tab.all">Every payment</button>
+          <button role="tab" id="tab-lc-early" aria-controls="panel-lc-early" aria-selected="false" tabindex="-1" data-i18n="lc.tab.early">Pay early</button>
+        </div>
+
+        <section id="panel-lc-year" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-year">
+          <div class="tablewrap">
+            <table class="sched" id="lcYearTable">
+              <caption data-i18n="lc.year.caption">Payments, interest and the balance left after each year of the loan</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="lc.th.year">Year</th>
+                  <th scope="col" data-i18n="lc.th.paid">Paid</th>
+                  <th scope="col" data-i18n="lc.th.interest">Interest</th>
+                  <th scope="col" data-i18n="lc.th.balance">Balance</th>
+                </tr>
+              </thead>
+              <tbody id="lcYearBody"></tbody>
+            </table>
+          </div>
+          <p class="tiny" id="lcYearNote"></p>
+          <p class="note" id="lcInsight" style="margin-top:12px"></p>
+        </section>
+
+        <section id="panel-lc-all" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-all" hidden>
+          <p class="tiny" data-i18n="lc.all.note">Every payment in order, with the interest it carries and the balance left after it.</p>
+          <div class="tablewrap scroll">
+            <table class="sched">
+              <caption class="sr-only" data-i18n="lc.all.caption">Every payment of the loan</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="lc.th.no">No.</th>
+                  <th scope="col" data-i18n="lc.th.payment">Payment</th>
+                  <th scope="col" data-i18n="lc.th.interest">Interest</th>
+                  <th scope="col" data-i18n="lc.th.balance">Balance</th>
+                </tr>
+              </thead>
+              <tbody id="lcAllBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panel-lc-early" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-early" hidden>
+          <p class="tiny" data-i18n="lc.early.lede">Anything extra goes straight off the balance, which also cuts the interest charged from then on. See how much sooner the loan ends.</p>
+          <div class="field">
+            <label for="lcExtra" data-i18n="lc.early.extra">Extra each month</label>
+            <input type="number" id="lcExtra" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k" data-i18n="lc.early.paid">Paid off in</div><div class="v" id="lcEarlyTerm">—</div></div>
+            <div class="stat"><div class="k" data-i18n="lc.early.months">Months sooner</div><div class="v" id="lcEarlyMonths">—</div></div>
+            <div class="stat good"><div class="k" data-i18n="lc.early.save">Interest saved</div><div class="v" id="lcEarlySave">—</div></div>
+          </div>
+          <p class="tiny" data-i18n="lc.early.note">Keep an eye on the early-repayment rule: some lenders charge a fee, or keep interest that has already been billed, which can cancel the saving.</p>
+          <p class="tiny" id="lcEarlyFlat" hidden data-i18n="lc.early.flat">A flat-rate loan charges interest on the full amount for the whole term, so paying faster only helps if your contract gives back the interest you have not used yet.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="lc-how">
+    <h2 id="lc-how" data-i18n="lc.how.title">How the payment is worked out</h2>
+    <p data-i18n="lc.how.p1">On a reducing-balance loan, the payment is fixed at an amount that brings the balance to zero in the last month. The lender charges interest on the balance at the monthly rate; everything left over reduces the principal. Early payments are mostly interest, later ones mostly principal — a split you can watch in the payment schedule above.</p>
+    <ul style="font-size:.92rem">
+      <li data-i18n="lc.how.f1"><b>Monthly rate</b> = yearly rate ÷ 12</li>
+      <li data-i18n="lc.how.f2"><b>Payment</b> = amount × monthly rate ÷ (1 − (1 + monthly rate)<sup>−n</sup>), where n is the number of months</li>
+      <li data-i18n="lc.how.f3"><b>Interest this month</b> = balance at the start of the month × monthly rate</li>
+    </ul>
+    <p data-i18n="lc.how.p2">A flat-rate loan is simpler and dearer. The lender takes the yearly rate, applies it to the full amount for the whole term, adds it to the principal and divides by the number of payments. You keep paying interest on money you have already handed back, which is why 12% a year flat over two years comes out close to 24% a year in real terms.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b data-i18n="lc.how.ex.title">Worked example</b><br>
+      <span data-i18n="lc.how.ex.body">100,000 at 12% a year over two years: 4,707 a month, 12,976 in interest, 112,976 repaid in all. The same loan over five years: 2,224 a month, but 33,467 in interest and 133,466 repaid.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="lc-check">
+    <h2 id="lc-check" data-i18n="lc.check.title">Five things to check before you sign</h2>
+    <ul>
+      <li data-i18n="lc.check.1"><b>Which rate is quoted?</b> “1.2% a month” on a reducing balance, “12% a year flat” and “15% APR” can describe the same loan in three different ways. Ask for the real yearly rate.</li>
+      <li data-i18n="lc.check.2"><b>Add up every charge.</b> Processing, insurance, notary, stamp and a monthly admin fee all push the cost above the headline rate. Put them in above and watch the real rate move.</li>
+      <li data-i18n="lc.check.3"><b>Compare the cost, not the payment.</b> A longer term always lowers the monthly figure and raises the total. If the payment fits only because the term is long, the loan is bigger than the budget.</li>
+      <li data-i18n="lc.check.4"><b>Ask about repaying early.</b> Some contracts charge a penalty or refuse to rebate interest. That decides whether overpaying later is worth it.</li>
+      <li data-i18n="lc.check.5"><b>Note the due date and the late charge.</b> One missed installment often costs more than a month of interest, and some lenders add it to the balance.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="lc-faq">
+    <h2 id="lc-faq" data-i18n="lc.faq.title">Loan questions</h2>
+    <details><summary data-i18n="lc.faq1.q">How is the monthly payment worked out?</summary><p data-i18n="lc.faq1.a">On a reducing-balance loan the payment is fixed so that the balance reaches zero in the last month. Each month the lender charges interest on what is still owed and the rest of the payment reduces the balance, which is why early payments are mostly interest and later ones mostly principal. The formula is amount × monthly rate ÷ (1 − (1 + monthly rate) to the power of minus the number of months).</p></details>
+    <details><summary data-i18n="lc.faq2.q">What is the difference between a flat rate and a reducing balance?</summary><p data-i18n="lc.faq2.a">A flat-rate loan charges interest on the full amount for the whole term, even as you repay it, then spreads the total evenly over the payments. A reducing-balance loan charges interest only on what is still owed. At the same headline rate the flat-rate loan costs far more: 12% a year flat over two years works out near 24% a year in real terms.</p></details>
+    <details><summary data-i18n="lc.faq3.q">Why is the real yearly rate higher than the rate I was quoted?</summary><p data-i18n="lc.faq3.a">Two reasons. A fee taken at the start means you receive less than the amount you are charged interest on, and a flat rate charges interest on money you have already handed back. The figure on this page includes both and compounds the monthly cost over a year, so it can be compared with any other offer.</p></details>
+    <details><summary data-i18n="lc.faq4.q">Does a longer term make a loan cheaper?</summary><p data-i18n="lc.faq4.a">No — it makes the payment smaller and the loan dearer. 100,000 at 12% a year costs 4,707 a month over two years and 12,976 in interest. Over five years the payment falls to 2,224, but the interest rises to 33,467. Choose the shortest term whose payment you can still meet comfortably.</p></details>
+    <details><summary data-i18n="lc.faq5.q">What happens if I pay a little extra each month?</summary><p data-i18n="lc.faq5.a">Every extra amount comes off the balance, so the interest charged next month is smaller too. On a three-year loan, adding 10% to the payment usually clears it a few months early. Check the early-repayment terms first: some lenders charge a fee, or keep interest that has already been billed.</p></details>
+    <details><summary data-i18n="lc.faq6.q">Does this work for a mortgage, a car loan or a salary loan?</summary><p data-i18n="lc.faq6.a">Yes, for any loan with a fixed rate and a fixed term that you repay in equal installments. It does not model variable rates, interest-only periods, balloon payments or payment holidays; those need the lender's own schedule.</p></details>
+    <details><summary data-i18n="lc.faq7.q">Is my loan information sent anywhere?</summary><p data-i18n="lc.faq7.a">No. The calculator runs entirely in your browser tab, and nothing you type is stored. Close the tab and it is gone.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="lc-more">
+    <h2 id="lc-more" data-i18n="more.title">More free tools</h2>
+    <div class="grid two">
+      <a class="card" href="margin-discount-calculator.html">
+        <h3 data-i18n="tool.calc">Margin &amp; Discount Calculator</h3>
+        <p data-i18n="more.calc">Work out the margin on a price, what a discount leaves, and what tax adds.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+      <a class="card" href="invoice-maker.html">
+        <h3 data-i18n="tool.invoice">Invoice Maker</h3>
+        <p data-i18n="more.invoice">Put the agreed payment date on an invoice the customer can print.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px" data-i18n="footer.tag">Small browser tools. Nothing uploaded, ever.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
+          <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
+          <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+          <li><a href="loan-calculator.html" data-i18n="tool.loan">Loan Calculator</a></li>
+          <li><a href="qr-code-generator.html" data-i18n="tool.qr">QR Code Generator</a></li>
+          <li><a href="daily-puzzle.html" data-i18n="tool.daily">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site">Site</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about">About</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span data-i18n="footer.legal">Every file stays on your device. No cookies, no analytics, no accounts.</span></div>
+  </div>
+</footer>
+</body>
+</html>
