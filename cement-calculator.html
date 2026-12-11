@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cement, Sand &amp; Gravel Calculator — Bags per m³ | Kitolo</title>
+<meta name="description" content="Work out how many bags of cement a slab, column or plaster coat needs, plus the sand, gravel and water. Six nominal mixes, 50, 40 or 25 kg bags.">
+<link rel="canonical" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Cement, Sand &amp; Gravel Calculator">
+<meta property="og:description" content="Bags of cement, cubic metres of sand and gravel, litres of water — worked out from the size of the job and the mix on site.">
+<meta property="og:url" content="https://kirolo-tools.github.io/cement-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cement, Sand &amp; Gravel Calculator">
+<meta name="twitter:description" content="How many bags for this pour? Bags, sand, gravel and water, worked out on your phone.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="assets/css/base.css">
+<style>
+.qty{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.qty caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.qty th{text-align:right;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-3);font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line-2);line-height:1.25;vertical-align:bottom}
+.qty td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.qty th:first-child,.qty td:first-child{text-align:left;color:var(--ink);font-weight:600}
+.qty tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tool-shell>.panel{min-width:0}
+.unitsec{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.unitsec label{font-size:.8rem;color:var(--ink-3)}
+.unitsec select{width:auto;min-width:120px}
+[data-unit]{color:var(--ink-3);font-weight:500}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 7px}.qty{font-size:.79rem}.qty th,.qty td{padding-left:3px;padding-right:3px}}
+</style>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/common.js" defer></script>
+<script src="assets/js/lib/cement.js" defer></script>
+<script src="assets/js/cement-calculator.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Cement, Sand and Gravel Calculator","url":"https://kirolo-tools.github.io/cement-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","inLanguage":"en","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Bags of cement for a slab, footing, column, plaster or a known volume","Sand, gravel and water for the same job","Six nominal mixes from M5 to M25 plus a custom ratio","50 kg, 40 kg and 25 kg bags","Feet, inches and square feet accepted","An order list to copy to the shop"],"description":"How many bags of cement a job needs, with the sand, gravel and water to order, from the volume of the work and the mix ratio.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many 50 kg bags of cement are in one cubic metre of concrete?","acceptedAnswer":{"@type":"Answer","text":"It depends on the mix. At 1 : 1.5 : 3 (M20) one cubic metre of finished concrete takes 403 kg of cement, which is 8.06 bags of 50 kg, so buy 9. A leaner mix uses less: 1 : 3 : 6 (M10) takes 222 kg, about 5 bags. One cubic metre of mortar for plaster or blockwork uses far less cement than a cubic metre of concrete."}},{"@type":"Question","name":"Why does one cubic metre need 1.54 cubic metres of dry material?","acceptedAnswer":{"@type":"Answer","text":"Loose cement, sand and gravel are full of air. Mixing with water and compacting closes those voids, so the finished concrete takes up less room than the separate dry piles did. Site practice uses 1.54 for concrete and 1.33 for cement-sand mortar; the calculator shows and uses whichever factor fits the job."}},{"@type":"Question","name":"Do 40 kg bags change the answer?","acceptedAnswer":{"@type":"Answer","text":"The weight of cement stays the same; only the number of bags changes. 403 kg is 9 bags of 50 kg, 11 bags of 40 kg or 17 bags of 25 kg. Change the bag size on the page and the count follows, because bags are bought whole."}},{"@type":"Question","name":"How much water goes into the mix?","acceptedAnswer":{"@type":"Answer","text":"A water to cement ratio of about 0.5 by weight is the usual starting point: 403 kg of cement with roughly 200 litres. IS 456 caps M20 at 30 litres per 50 kg bag, which is a ratio of 0.6. Extra water makes the mix easier to spread and noticeably weaker, so add it to the mixer, not to the pile."}},{"@type":"Question","name":"How many bags for a 10 ft by 10 ft slab, 4 inches thick?","acceptedAnswer":{"@type":"Answer","text":"That slab is 0.94 cubic metres of concrete. At M20 it needs 381 kg of cement, so 8 bags of 50 kg, with about 0.40 cubic metres of sand and 0.79 cubic metres of gravel before any spare is added."}},{"@type":"Question","name":"Should I order extra for waste?","acceptedAnswer":{"@type":"Answer","text":"Yes. Five per cent covers spillage, an uneven sub-base and the mortar left in the mixer; ten per cent is safer for hand mixing, rough ground or a large slab poured in several batches. Bags are sold whole, so the bag count already rounds up to the next bag."}},{"@type":"Question","name":"Is a nominal mix good enough for a structural slab?","acceptedAnswer":{"@type":"Answer","text":"Nominal mixes up to M20 are accepted for ordinary work in many codes, including IS 456. Beams, columns and anything an engineer has designed should follow the design mix on the drawing, which is set by testing rather than by a volume ratio. This page does the arithmetic, not the engineering: check the drawing before you pour."}},{"@type":"Question","name":"Are my measurements sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator runs inside this browser tab, makes no network request and stores nothing. Close the tab and the figures are gone."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to work out how much cement a job needs","description":"Enter the size of the work and the mix, then read the bags, sand and gravel to order.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Any modern web browser"}],"step":[{"@type":"HowToStep","position":1,"name":"Pick the job","text":"Choose a slab, a column, plaster or a volume you already know, and enter its size in metres or feet.","url":"https://kirolo-tools.github.io/cement-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Set the mix and the bag size","text":"Choose the mix ratio the work calls for and the bag your supplier sells, then add a spare percentage for waste.","url":"https://kirolo-tools.github.io/cement-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Copy the order","text":"Read the bags of cement, the sand and the gravel, then copy the list and send it to the shop or the mason.","url":"https://kirolo-tools.github.io/cement-calculator.html#main"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/"},{"@type":"ListItem","position":2,"name":"Cement, Sand & Gravel Calculator","item":"https://kirolo-tools.github.io/cement-calculator.html"}]}
+</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Kitolo home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span data-i18n="brand">Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#tools" data-i18n="nav.tools">Tools</a>
+      <a href="daily-puzzle.html" data-i18n="nav.daily">Daily</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+    </nav>
+    <div class="lang"><select data-lang-select aria-label="Language"></select></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="index.html" data-i18n="crumb.tools">Tools</a> / <span data-i18n="cc.breadcrumb">Cement Calculator</span></p>
+    <h1 data-i18n="cc.h1">Cement, Sand &amp; Gravel Calculator</h1>
+    <p data-i18n="cc.lede">A slab, a column and a plaster coat are all volumes, and the mix decides how much cement, sand and gravel each cubic metre takes. Enter the size of the work and the ratio used on your site, and you get the bags to order before the truck leaves the yard.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="cc-job-h">
+        <h2 id="cc-job-h" data-i18n="cc.job.title">The job</h2>
+        <div class="unitsec">
+          <label for="ccUnit" data-i18n="cc.unit">Lengths in</label>
+          <select id="ccUnit">
+            <option value="m" data-i18n="cc.unit.metric">Metres, millimetres</option>
+            <option value="ft" data-i18n="cc.unit.imperial">Feet, inches</option>
+          </select>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Job type">
+          <button role="tab" id="tab-cc-slab" aria-controls="panel-cc-slab" aria-selected="true" data-i18n="cc.tab.slab">Slab</button>
+          <button role="tab" id="tab-cc-column" aria-controls="panel-cc-column" aria-selected="false" tabindex="-1" data-i18n="cc.tab.column">Column</button>
+          <button role="tab" id="tab-cc-plaster" aria-controls="panel-cc-plaster" aria-selected="false" tabindex="-1" data-i18n="cc.tab.plaster">Plaster</button>
+          <button role="tab" id="tab-cc-volume" aria-controls="panel-cc-volume" aria-selected="false" tabindex="-1" data-i18n="cc.tab.volume">Volume</button>
+        </div>
+
+        <section id="panel-cc-slab" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-slab">
+          <div class="row">
+            <div class="field">
+              <label for="ccLen" data-i18n="cc.len">Length <span data-unit="len">m</span></label>
+              <input type="number" id="ccLen" inputmode="decimal" min="0" step="any" value="4">
+            </div>
+            <div class="field">
+              <label for="ccWid" data-i18n="cc.wid">Width <span data-unit="len">m</span></label>
+              <input type="number" id="ccWid" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ccDepth" data-i18n="cc.thick">Thickness <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccDepth" inputmode="decimal" min="0" step="any" value="100">
+            <div class="hint" data-i18n="cc.slab.hint">A house floor slab is usually 100 to 150 mm. A footing is thicker and wider than the wall it carries.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-column" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-column" hidden>
+          <div class="field">
+            <label for="ccShape" data-i18n="cc.shape">Shape</label>
+            <select id="ccShape">
+              <option value="square" data-i18n="cc.shape.square">Square or rectangular</option>
+              <option value="round" data-i18n="cc.shape.round">Round</option>
+            </select>
+          </div>
+          <div id="ccRoundWrap" hidden>
+            <div class="field">
+              <label for="ccDia" data-i18n="cc.dia">Diameter <span data-unit="len">m</span></label>
+              <input type="number" id="ccDia" inputmode="decimal" min="0" step="any" value="0.3">
+            </div>
+          </div>
+          <div id="ccSquareWrap">
+            <div class="row">
+              <div class="field">
+                <label for="ccWidth" data-i18n="cc.colw">Width <span data-unit="len">m</span></label>
+                <input type="number" id="ccWidth" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+              <div class="field">
+                <label for="ccDepth2" data-i18n="cc.cold">Depth <span data-unit="len">m</span></label>
+                <input type="number" id="ccDepth2" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ccHeight" data-i18n="cc.height">Height <span data-unit="len">m</span></label>
+              <input type="number" id="ccHeight" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+            <div class="field">
+              <label for="ccCount" data-i18n="cc.count">How many</label>
+              <input type="number" id="ccCount" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+          <p class="tiny" data-i18n="cc.column.hint">Measure the finished size of the column, not the formwork. Count every column of that size and run the page again for a different size.</p>
+        </section>
+
+        <section id="panel-cc-plaster" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-plaster" hidden>
+          <div class="field">
+            <label for="ccArea" data-i18n="cc.area">Wall or ceiling area <span data-unit="area">m²</span></label>
+            <input type="number" id="ccArea" inputmode="decimal" min="0" step="any" value="20">
+            <div class="hint" data-i18n="cc.area.hint">Length × height. A room 4 m by 3 m with 2.7 m walls has about 38 m² of wall, before doors and windows come off.</div>
+          </div>
+          <div class="field">
+            <label for="ccPlasterThick" data-i18n="cc.pthick">Plaster thickness <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccPlasterThick" inputmode="decimal" min="0" step="any" value="12">
+            <div class="hint" data-i18n="cc.pthick.hint">12 mm is the usual coat on blockwork. Ceilings and uneven walls take more, and a two-coat job is thicker than either coat alone.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-volume" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-volume" hidden>
+          <div class="field">
+            <label for="ccVol" data-i18n="cc.vol">Volume of concrete <span data-unit="vol">m³</span></label>
+            <input type="number" id="ccVol" inputmode="decimal" min="0" step="any" value="1">
+            <div class="hint" data-i18n="cc.vol.hint">Use this when the drawing already gives a volume, or when you have added up several pours and want one order.</div>
+          </div>
+        </section>
+
+        <div class="field">
+          <label for="ccMix" data-i18n="cc.mix">Mix</label>
+          <select id="ccMix"></select>
+          <div class="hint" id="ccMixHint"></div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ccBag" data-i18n="cc.bag">Bag size</label>
+            <select id="ccBag">
+              <option value="50">50 kg</option>
+              <option value="40">40 kg</option>
+              <option value="25">25 kg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ccWaste" data-i18n="cc.waste">Spare for waste (%)</label>
+            <input type="number" id="ccWaste" inputmode="numeric" min="0" max="30" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="field" id="ccCustomWrap" hidden>
+          <span class="label" data-i18n="cc.custom">Your ratio, by volume</span>
+          <div class="row" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <input type="number" id="ccR1" inputmode="decimal" min="0" step="any" value="1" aria-label="Cement parts">
+            <input type="number" id="ccR2" inputmode="decimal" min="0" step="any" value="2" aria-label="Sand parts">
+            <input type="number" id="ccR3" inputmode="decimal" min="0" step="any" value="4" aria-label="Gravel parts">
+          </div>
+        </div>
+
+        <details>
+          <summary data-i18n="cc.adv">Dry factor and water</summary>
+          <div class="row" style="margin-top:10px">
+            <div class="field">
+              <label for="ccDry" data-i18n="cc.dry">Dry factor</label>
+              <input type="number" id="ccDry" inputmode="decimal" min="1" max="2" step="any" value="1.54">
+              <div class="hint" data-i18n="cc.dry.hint">1.54 for concrete, 1.33 for mortar. Some sites use 1.52 or 1.57; change it if your supplier quotes another figure.</div>
+            </div>
+          </div>
+          <p class="tiny" data-i18n="cc.adv.note">Water is shown at a ratio of 0.5 kg per kg of cement. A drier mix is stronger and harder to place; a wetter one is weaker and shrinks more.</p>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="cc-res-h">
+        <h2 id="cc-res-h" data-i18n="cc.res.title">The order</h2>
+        <div class="result">
+          <span class="tiny" data-i18n="cc.bags">Bags of cement to buy</span>
+          <div class="bignum" id="ccBags">—</div>
+          <div class="line"><span data-i18n="cc.bags.upto">Rounded up, waste included</span><b id="ccBagKgNote">50 kg</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k" data-i18n="cc.cement">Cement</div><div class="v" id="ccCement">—</div></div>
+          <div class="stat"><div class="k" data-i18n="cc.sand">Sand</div><div class="v" id="ccSand">—</div></div>
+          <div class="stat" id="ccAggStat"><div class="k" data-i18n="cc.gravel">Gravel</div><div class="v" id="ccAgg">—</div></div>
+          <div class="stat"><div class="k" data-i18n="cc.water">Water</div><div class="v" id="ccWater">—</div></div>
+        </div>
+        <p class="tiny" id="ccVolNote" style="margin-top:12px"></p>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="ccCopy" type="button" data-i18n="cc.copy">Copy the order</button>
+        </div>
+        <p class="tiny" id="ccStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+        <p class="tiny" data-i18n="cc.res.note" style="margin-top:14px">Sand and gravel are loose volumes, so a supplier who sells by the tonne needs the density from his own yard: dry sand is roughly 1,600 kg per m³, gravel 1,500 kg per m³.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="cc-how">
+    <h2 id="cc-how" data-i18n="cc.how.title">How the figures are worked out</h2>
+    <p data-i18n="cc.how.p1">The calculation takes three steps, all shown here so you can check them against your supplier's figures. The volume of the work is the finished concrete in place. Dry material is that volume multiplied by 1.54, because loose sand, cement and gravel carry air that water and compaction squeeze out. The cement share of the dry material is one part out of the total, and cement weighs about 1,440 kg per cubic metre loose.</p>
+    <ul style="font-size:.92rem">
+      <li data-i18n="cc.how.f1"><b>Dry volume</b> = finished volume × 1.54 for concrete, × 1.33 for mortar</li>
+      <li data-i18n="cc.how.f2"><b>Cement</b> = dry volume × 1 ÷ (cement + sand + gravel parts) × 1,440 kg</li>
+      <li data-i18n="cc.how.f3"><b>Bags</b> = cement weight ÷ bag size, rounded up to the next whole bag</li>
+    </ul>
+    <p data-i18n="cc.how.p2">Take a 4 m by 3 m slab at 100 mm thick. That is 1.2 m³ of concrete. At M20, which is 1 : 1.5 : 3, the dry volume is 1.85 m³, the cement part is 0.34 m³, and that weighs 484 kg: ten bags of 50 kg. The same pour needs 0.50 m³ of sand and 1.01 m³ of gravel, which is why a slab is mostly a sand and gravel order with a few bags on top.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b data-i18n="cc.how.ex.title">Where the numbers come from</b><br>
+      <span data-i18n="cc.how.ex.body">1.54 and 1.33 are site factors, not constants of nature: they follow the voids in the loose material, which vary a little with grading and moisture. 1,440 kg/m³ is the usual loose bulk density of Portland cement, so a 50 kg bag is about 0.0347 m³. Published figures for one cubic metre of M20 range from 7.3 to 8.1 bags of 50 kg depending on the method, which is why this page lets you change the dry factor and shows the cement weight next to the bag count.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-tables">
+    <h2 id="cc-tables" data-i18n="cc.table.title">Bags of cement per cubic metre</h2>
+    <p data-i18n="cc.table.lede">One cubic metre of finished concrete, before any spare is added. The bag counts are rounded up, because a bag is bought whole.</p>
+    <div class="tablewrap">
+      <table class="qty" id="ccTable">
+        <caption data-i18n="cc.table.caption">Cement and bags for one cubic metre of each nominal mix</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="cc.th.grade">Grade</th>
+            <th scope="col" data-i18n="cc.th.ratio">Mix</th>
+            <th scope="col" data-i18n="cc.th.cement">Cement</th>
+            <th scope="col" data-i18n="cc.th.b50">50 kg bags</th>
+            <th scope="col" data-i18n="cc.th.b40">40 kg bags</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>1 : 5 : 10</td><td>139 kg</td><td>3</td><td>4</td></tr>
+          <tr><td>M7.5</td><td>1 : 4 : 8</td><td>171 kg</td><td>4</td><td>5</td></tr>
+          <tr><td>M10</td><td>1 : 3 : 6</td><td>222 kg</td><td>5</td><td>6</td></tr>
+          <tr><td>M15</td><td>1 : 2 : 4</td><td>317 kg</td><td>7</td><td>8</td></tr>
+          <tr><td>M20</td><td>1 : 1.5 : 3</td><td>403 kg</td><td>9</td><td>11</td></tr>
+          <tr><td>M25</td><td>1 : 1 : 2</td><td>554 kg</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tablewrap" style="margin-top:14px">
+      <table class="qty" id="ccSandTable">
+        <caption data-i18n="cc.table.sandcaption">Sand and gravel for one cubic metre of the same mixes</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="cc.th.grade">Grade</th>
+            <th scope="col" data-i18n="cc.th.sand">Sand (m³)</th>
+            <th scope="col" data-i18n="cc.th.gravel">Gravel (m³)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>0.48</td><td>0.96</td></tr>
+          <tr><td>M7.5</td><td>0.47</td><td>0.95</td></tr>
+          <tr><td>M10</td><td>0.46</td><td>0.92</td></tr>
+          <tr><td>M15</td><td>0.44</td><td>0.88</td></tr>
+          <tr><td>M20</td><td>0.42</td><td>0.84</td></tr>
+          <tr><td>M25</td><td>0.39</td><td>0.77</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" data-i18n="cc.table.note">Working at 1,440 kg per cubic metre of loose cement and a dry factor of 1.54. For plaster and blockwork the same table does not apply: use the Plaster tab, where the mortar mix has no gravel and the dry factor is 1.33.</p>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-order">
+    <h2 id="cc-order" data-i18n="cc.check.title">Before you order</h2>
+    <ul>
+      <li data-i18n="cc.check.1"><b>Measure the formwork, not the drawing.</b> Formwork that ends up 4.2 m long instead of 4.0 m takes 5% more concrete.</li>
+      <li data-i18n="cc.check.2"><b>Order bags as whole bags.</b> The count on this page already rounds up, so do not round again at the shop and end up with a pallet you cannot use.</li>
+      <li data-i18n="cc.check.3"><b>Check the bag weight where you buy.</b> 50 kg is standard in most of Asia and Africa, 40 kg in the Philippines, 25 kg in many small hardware shops. The cement weight is the same either way.</li>
+      <li data-i18n="cc.check.4"><b>Sand and gravel are sold by volume or by weight.</b> A tipper load is rarely the cubic metres the driver claims, so agree the measure before it is tipped.</li>
+      <li data-i18n="cc.check.5"><b>Cement is fresh for about three months.</b> Stored off the ground and out of the rain it keeps; in a damp corner it goes hard and loses strength. Buy for this pour, not for the whole house.</li>
+      <li data-i18n="cc.check.6"><b>Do not add water to stretch the mix.</b> A wetter mix spreads more easily and comes out weaker. If the mix is stiff, add water in small amounts and count it against the water in the table.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="cc-faq">
+    <h2 id="cc-faq" data-i18n="cc.faq.title">Cement questions</h2>
+    <details><summary data-i18n="cc.faq1.q">How many 50 kg bags of cement are in one cubic metre of concrete?</summary><p data-i18n="cc.faq1.a">It depends on the mix. At 1 : 1.5 : 3 (M20) one cubic metre of finished concrete takes 403 kg of cement, which is 8.06 bags of 50 kg, so buy 9. A leaner mix uses less: 1 : 3 : 6 (M10) takes 222 kg, about 5 bags. One cubic metre of mortar for plaster or blockwork uses far less cement than a cubic metre of concrete.</p></details>
+    <details><summary data-i18n="cc.faq2.q">Why does one cubic metre need 1.54 cubic metres of dry material?</summary><p data-i18n="cc.faq2.a">Loose cement, sand and gravel are full of air. Mixing with water and compacting closes those voids, so the finished concrete takes up less room than the separate dry piles did. Site practice uses 1.54 for concrete and 1.33 for cement-sand mortar; the calculator shows and uses whichever factor fits the job.</p></details>
+    <details><summary data-i18n="cc.faq3.q">Do 40 kg bags change the answer?</summary><p data-i18n="cc.faq3.a">The weight of cement stays the same; only the number of bags changes. 403 kg is 9 bags of 50 kg, 11 bags of 40 kg or 17 bags of 25 kg. Change the bag size on the page and the count follows, because bags are bought whole.</p></details>
+    <details><summary data-i18n="cc.faq4.q">How much water goes into the mix?</summary><p data-i18n="cc.faq4.a">A water to cement ratio of about 0.5 by weight is the usual starting point: 403 kg of cement with roughly 200 litres. IS 456 caps M20 at 30 litres per 50 kg bag, which is a ratio of 0.6. Extra water makes the mix easier to spread and noticeably weaker, so add it to the mixer, not to the pile.</p></details>
+    <details><summary data-i18n="cc.faq5.q">How many bags for a 10 ft by 10 ft slab, 4 inches thick?</summary><p data-i18n="cc.faq5.a">That slab is 0.94 cubic metres of concrete. At M20 it needs 381 kg of cement, so 8 bags of 50 kg, with about 0.40 cubic metres of sand and 0.79 cubic metres of gravel before any spare is added.</p></details>
+    <details><summary data-i18n="cc.faq6.q">Should I order extra for waste?</summary><p data-i18n="cc.faq6.a">Yes. Five per cent covers spillage, an uneven sub-base and the mortar left in the mixer; ten per cent is safer for hand mixing, rough ground or a large slab poured in several batches. Bags are sold whole, so the bag count already rounds up to the next bag.</p></details>
+    <details><summary data-i18n="cc.faq7.q">Is a nominal mix good enough for a structural slab?</summary><p data-i18n="cc.faq7.a">Nominal mixes up to M20 are accepted for ordinary work in many codes, including IS 456. Beams, columns and anything an engineer has designed should follow the design mix on the drawing, which is set by testing rather than by a volume ratio. This page does the arithmetic, not the engineering: check the drawing before you pour.</p></details>
+    <details><summary data-i18n="cc.faq8.q">Are my measurements sent anywhere?</summary><p data-i18n="cc.faq8.a">No. The calculator runs inside this browser tab, makes no network request and stores nothing. Close the tab and the figures are gone.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="cc-more">
+    <h2 id="cc-more" data-i18n="more.title">More free tools</h2>
+    <div class="grid two">
+      <a class="card" href="margin-discount-calculator.html">
+        <h3 data-i18n="tool.calc">Margin &amp; Discount Calculator</h3>
+        <p data-i18n="more.calc">Check what the materials cost you and what a 10% discount leaves behind.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+      <a class="card" href="invoice-maker.html">
+        <h3 data-i18n="tool.invoice">Invoice Maker</h3>
+        <p data-i18n="more.invoice">Put the bags, sand and labour on one invoice the customer can print.</p>
+        <span class="go" data-i18n="card.open">Open tool →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px" data-i18n="footer.tag">Small browser tools. Nothing uploaded, ever.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.tools">Tools</h4>
+        <ul>
+          <li><a href="image-compressor.html" data-i18n="tool.compress">Image Compressor</a></li>
+          <li><a href="invoice-maker.html" data-i18n="tool.invoice">Invoice Maker</a></li>
+          <li><a href="margin-discount-calculator.html" data-i18n="tool.calc">Margin &amp; Discount Calculator</a></li>
+          <li><a href="loan-calculator.html" data-i18n="tool.loan">Loan Calculator</a></li>
+          <li><a href="qr-code-generator.html" data-i18n="tool.qr">QR Code Generator</a></li>
+          <li><a href="cement-calculator.html" data-i18n="tool.cement">Cement Calculator</a></li>
+          <li><a href="daily-puzzle.html" data-i18n="tool.daily">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.site">Site</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="footer.about">About</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span data-i18n="footer.legal">Every file stays on your device. No cookies, no analytics, no accounts.</span></div>
+  </div>
+</footer>
+</body>
+</html>

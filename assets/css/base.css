@@ -120,7 +120,7 @@ a.card:active{transform:none}
 .card .tag{font-size:.72rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);float:right}
 
 /* section */
-.section{padding:34px 0 0}
+.section{padding-top:34px}
 .section h2{margin-bottom:.6em}
 .steps{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;gap:12px}
 @media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
