@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de margen, margen sobre el costo, descuento, IVA y propina | Kitolo</title>
+<meta name="description" content="Calcula margen, margen sobre el costo, precio objetivo, descuentos e IVA a partir de tus cifras, al instante y sin registro.">
+<link rel="canonical" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de margen, margen sobre el costo, descuento, IVA y propina">
+<meta property="og:description" content="Costo y precio dentro; margen y margen sobre el costo fuera. Descuentos, IVA en ambos sentidos y división de propinas. Instantáneo y gratis.">
+<meta property="og:url" content="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de margen, margen sobre el costo, descuento, IVA y propina">
+<meta name="twitter:description" content="Margen, margen sobre el costo, descuentos, IVA y propinas: al instante y en el navegador.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="es";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/es.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/margin.js" defer></script>
+<script src="../assets/js/margin-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de margen, descuento, IVA y propina","url":"https://kirolo-tools.github.io/es/margin-discount-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Oferta","price":"0","priceCurrency":"USD"},"featureList":["Margen y margen sobre el costo a partir del costo y el precio","Precio necesario para un margen objetivo","Descuentos simples y dobles","IVA añadido o descontado","Propina y división de la cuenta"],"description":"Una calculadora comercial para margen, margen sobre el costo, descuento, IVA y propinas. Funciona en el navegador sin cuenta.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuál es la diferencia entre margen y margen sobre el costo?","acceptedAnswer":{"@type":"Answer","text":"El margen compara el beneficio con el precio de venta: (precio − costo) ÷ precio. El margen sobre el costo compara el mismo beneficio con el costo: (precio − costo) ÷ costo. Comprar a 80 y vender a 100 es un margen del 20%, pero un margen sobre el costo del 25%, por lo que ambos números nunca coinciden."}},{"@type":"Question","name":"Si quiero un margen del 30%, ¿cuánto debo cobrar?","acceptedAnswer":{"@type":"Answer","text":"Divide el costo entre 1 menos el margen, es decir, costo ÷ 0.7. Un costo de 70 necesita un precio de 100 para un margen del 30%. Añadir un 30% al costo solo daría un margen del 23%."}},{"@type":"Question","name":"¿Cómo quito el IVA de un precio que ya lo incluye?","acceptedAnswer":{"@type":"Answer","text":"Divide entre 1 más la tasa. Con un 20% de IVA, 120 ÷ 1,2 = 100 neto y 20 de IVA. Restar el 20% a 120 daría erróneamente 96."}},{"@type":"Question","name":"¿Dos descuentos del 20% equivalen a un 40% de descuento?","acceptedAnswer":{"@type":"Answer","text":"No. El segundo descuento se aplica al precio ya con descuento, por lo que dos descuentos del 20% suman un 36% de descuento en total (0,8 × 0,8 = 0,64), no un 40%."}},{"@type":"Question","name":"¿La propina debe calcularse antes o después de impuestos?","acceptedAnswer":{"@type":"Answer","text":"Se acepta cualquiera de las dos opciones, pero dejar propina sobre el monto antes de impuestos es la costumbre más justa cuando los impuestos son altos. Esta calculadora calcula la propina sobre la cuenta que introduzcas, así que introduce la cifra sin impuestos si es lo que prefieres."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Calculadora de márgenes y descuentos","item":"https://kirolo-tools.github.io/es/margin-discount-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Inicio de Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html#tools">Herramientas</a>
+      <a href="../daily-puzzle.html">Diario</a>
+      <a href="../about.html">Acerca de</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../margin-discount-calculator.html" hreflang="en" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Herramientas</a> / <span>Calculadora de márgenes y descuentos</span></p>
+    <h1>Calculadora de margen, descuento e IVA</h1>
+    <p>Las cuatro operaciones que un comercio hace todos los días: cuánto te da un precio, cuánto cuesta realmente una venta, qué hace el impuesto con ella y cuánto debe cada persona en la mesa.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Tipo de calculadora">
+          <button role="tab" id="tab-margin" aria-controls="panel-margin" aria-selected="true">Margen</button>
+          <button role="tab" id="tab-discount" aria-controls="panel-discount" aria-selected="false" tabindex="-1">Descuento</button>
+          <button role="tab" id="tab-vat" aria-controls="panel-vat" aria-selected="false" tabindex="-1">IVA</button>
+          <button role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1">Propina</button>
+        </div>
+
+        <section id="panel-margin" class="tabpanel" role="tabpanel" aria-labelledby="tab-margin">
+          <h2>¿Cuánto rinde este precio?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="mCost">Tu costo por unidad</label>
+              <input type="number" id="mCost" inputmode="decimal" min="0" step="any" value="80">
+            </div>
+            <div class="field">
+              <label for="mPrice">Tu precio de venta</label>
+              <input type="number" id="mPrice" inputmode="decimal" min="0" step="any" value="100">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Beneficio por unidad</span><b id="mProfit">20</b></div>
+            <div class="line"><span>Margen</span><b id="mMargin">20.00%</b></div>
+            <div class="line"><span>Margen sobre el costo</span><b id="mMarkup">25.00%</b></div>
+            <div class="line total"><span>Beneficio en 10 unidades</span><b id="mTen">200</b></div>
+          </div>
+          <p class="tiny">El margen es el beneficio sobre el precio de venta; el margen sobre el costo es el mismo beneficio sobre el costo. Nunca coinciden, y ahí es donde empiezan los errores de precios.</p>
+
+          <h3 style="margin-top:20px">Precio para un margen objetivo</h3>
+          <div class="row">
+            <div class="field">
+              <label for="mTarget">% de margen deseado</label>
+              <input type="number" id="mTarget" inputmode="decimal" min="0" max="99" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="mFixed">Costos fijos mensuales <span class="tiny">(opcional)</span></label>
+              <input type="number" id="mFixed" inputmode="decimal" min="0" step="any" value="0" placeholder="alquiler, luz, salarios">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Vender a</span><b id="mTargetPrice">–</b></div>
+            <div class="line"><span>Beneficio por unidad</span><b id="mTargetProfit">–</b></div>
+            <div class="line" id="mBreakRow" style="display:none"><span>Unidades para cubrir costos fijos</span><b id="mBreak">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-discount" class="tabpanel" role="tabpanel" aria-labelledby="tab-discount" hidden>
+          <h2>¿Qué deja un descuento?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="dPrice">Precio original</label>
+              <input type="number" id="dPrice" inputmode="decimal" min="0" step="any" value="250">
+            </div>
+            <div class="field">
+              <label for="dPct">% de descuento</label>
+              <input type="number" id="dPct" inputmode="decimal" min="0" max="100" step="any" value="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dPct2">% de segundo descuento <span class="tiny">(opcional, aplicado después del primero)</span></label>
+            <input type="number" id="dPct2" inputmode="decimal" min="0" max="100" step="any" value="0">
+          </div>
+          <div class="result">
+            <div class="line"><span>Ahorras</span><b id="dSave">37.50</b></div>
+            <div class="line"><span>Descuento total</span><b id="dOff">15.00%</b></div>
+            <div class="line total"><span>El cliente paga</span><b id="dFinal">212.50</b></div>
+          </div>
+          <p class="tiny">Dos descuentos del 20% son un 36% de descuento, no un 40%: el segundo se aplica sobre el precio ya reducido.</p>
+
+          <h3 style="margin-top:20px">Calcular a la inversa</h3>
+          <div class="row">
+            <div class="field">
+              <label for="rFinal">Precio pagado</label>
+              <input type="number" id="rFinal" inputmode="decimal" min="0" step="any" value="85">
+            </div>
+            <div class="field">
+              <label for="rPct">% de descuento aplicado</label>
+              <input type="number" id="rPct" inputmode="decimal" min="0" max="99" step="any" value="15">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>El precio original era</span><b id="rOrig">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-vat" class="tabpanel" role="tabpanel" aria-labelledby="tab-vat" hidden>
+          <h2>Añadir o quitar IVA</h2>
+          <div class="field">
+            <label for="vMode">¿Qué sentido?</label>
+            <select id="vMode">
+              <option value="add">Añadir impuesto a un precio sin impuesto (neto → bruto)</option>
+              <option value="remove">Quitar impuesto a un precio que lo incluye (bruto → neto)</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="vAmount" id="vAmountLabel">Importe sin impuesto</label>
+              <input type="number" id="vAmount" inputmode="decimal" min="0" step="any" value="1000">
+            </div>
+            <div class="field">
+              <label for="vRate">% de tasa de impuesto</label>
+              <input type="number" id="vRate" inputmode="decimal" min="0" step="any" value="12">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Precio sin impuesto</span><b id="vNet">–</b></div>
+            <div class="line"><span>Impuesto</span><b id="vTax">–</b></div>
+            <div class="line total"><span>Precio con impuesto</span><b id="vGross">–</b></div>
+          </div>
+          <p class="tiny">Para quitar el impuesto, divide entre 1 + tasa. Con un 20% de IVA, 120 pasa a ser 100 neto, no 96.</p>
+        </section>
+
+        <section id="panel-tip" class="tabpanel" role="tabpanel" aria-labelledby="tab-tip" hidden>
+          <h2 id="tip">Dividir la cuenta</h2>
+          <div class="row">
+            <div class="field">
+              <label for="tBill">Importe de la cuenta</label>
+              <input type="number" id="tBill" inputmode="decimal" min="0" step="any" value="1200">
+            </div>
+            <div class="field">
+              <label for="tPct">% de propina</label>
+              <input type="number" id="tPct" inputmode="decimal" min="0" step="any" value="10">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tPeople">¿Cuántas personas?</label>
+            <input type="number" id="tPeople" inputmode="numeric" min="1" step="1" value="4">
+          </div>
+          <div class="result">
+            <div class="line"><span>Propina</span><b id="tTip">–</b></div>
+            <div class="line"><span>Total a pagar</span><b id="tTotal">–</b></div>
+            <div class="line total"><span>Cada persona</span><b id="tEach">–</b></div>
+          </div>
+          <p class="tiny">Introduce la cuenta sin impuesto si prefieres calcular la propina sobre la comida en lugar de sobre el impuesto.</p>
+        </section>
+      </div>
+
+      <section class="panel sticky prose" aria-labelledby="formula-h">
+        <h2 id="formula-h">Las fórmulas, claramente</h2>
+        <ul style="font-size:.92rem">
+          <li><b>% de margen</b> = (precio − costo) ÷ precio × 100</li>
+          <li><b>% de margen sobre el costo</b> = (precio − costo) ÷ costo × 100</li>
+          <li><b>Precio para un margen</b> = costo ÷ (1 − margen)</li>
+          <li><b>Tras un descuento</b> = precio × (1 − descuento)</li>
+          <li><b>Impuesto a quitar</b> = bruto ÷ (1 + tasa)</li>
+        </ul>
+        <div class="callout" style="font-size:.88rem">
+          <b>Una comprobación rápida</b><br>
+          <span>Un margen sobre el costo del 50% es un margen del 33%. Un margen sobre el costo del 100% es un margen del 50%. Si alguien promete "50% de beneficio" y se refiere al margen sobre el costo, te está hablando del 33% del precio.</span>
+        </div>
+        <p class="tiny">Las cifras son solo aritméticas: no se aplican normas fiscales, comisiones ni conversión de moneda.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="mc-tips">
+    <h2 id="mc-tips">Fijar precios en una pequeña tienda sin una hoja de cálculo</h2>
+    <p>Tres números deciden si una tienda sobrevive: lo que te cuesta un artículo puesto en tu local, por cuánto lo vendes y cuántos vendes. La calculadora responde a los dos primeros en un segundo; el tercero es tu trabajo en el mostrador.</p>
+    <ul>
+      <li><b>El costo es el costo de adquisición.</b> Precio de compra más envío, aduanas y cualquier envoltorio que añadas. Un cargo de envío del 10% sobre un margen del 20% se come la mitad de este.</li>
+      <li><b>Decide el margen, no el margen sobre el costo.</b> Los márgenes se comparan con el dinero que entra, por lo que se suman: 30% + 10% + 5% de gastos generales dejan el 55% del precio para todo lo demás.</li>
+      <li><b>Los descuentos salen del beneficio, no de los ingresos.</b> Un descuento del 15% sobre un margen del 30% reduce tu beneficio a la mitad. Comprueba el margen antes de imprimir el cartel de rebajas.</li>
+      <li><b>Conoce tu posición respecto al IVA.</b> Si los precios ya incluyen el IVA, el bruto no son tus ingresos; el neto sí. Quitar el 12% a 1,120 da 1,000, no 985.60.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="mc-faq">
+    <h2 id="mc-faq">Preguntas sobre la calculadora</h2>
+    <details><summary>¿Cuál es la diferencia entre margen y margen sobre el costo?</summary><p>El margen compara el beneficio con el precio de venta: (precio − costo) ÷ precio. El margen sobre el costo compara el mismo beneficio con el costo: (precio − costo) ÷ costo. Comprar a 80 y vender a 100 es un margen del 20%, pero un margen sobre el costo del 25%, por lo que ambos números nunca coinciden.</p></details>
+    <details><summary>Si quiero un margen del 30%, ¿cuánto debo cobrar?</summary><p>Divide el costo entre 1 menos el margen, es decir, costo ÷ 0.7. Un costo de 70 necesita un precio de 100 para un margen del 30%. Añadir un 30% al costo solo daría un margen del 23%.</p></details>
+    <details><summary>¿Cómo quito el IVA de un precio que ya lo incluye?</summary><p>Divide entre 1 más la tasa. Con un 20% de IVA, 120 ÷ 1,2 = 100 neto y 20 de IVA. Restar el 20% a 120 daría erróneamente 96.</p></details>
+    <details><summary>¿Dos descuentos del 20% equivalen a un 40% de descuento?</summary><p>No. El segundo descuento se aplica al precio ya con descuento, por lo que dos descuentos del 20% suman un 36% de descuento en total (0,8 × 0,8 = 0,64), no un 40%.</p></details>
+    <details><summary>¿La propina debe calcularse antes o después de impuestos?</summary><p>Se acepta cualquiera de las dos opciones, pero dejar propina sobre el monto antes de impuestos es la costumbre más justa cuando los impuestos son altos. Esta calculadora calcula la propina sobre la cuenta que introduzcas, así que introduce la cifra sin impuestos si es lo que prefieres.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="mc-more">
+    <h2 id="mc-more">Más herramientas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Creador de facturas</h3>
+        <p>Convierte el precio que acabas de calcular en una factura que puedas imprimir.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Compresor de imágenes</h3>
+        <p>Reduce la foto de un producto antes de subirla a internet.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequeñas herramientas de navegador. Sin subidas, nunca.</p>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compresor de imágenes</a></li>
+          <li><a href="../invoice-maker.html">Creador de facturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de márgenes y descuentos</a></li>
+          <li><a href="../qr-code-generator.html">Generador de códigos QR</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de préstamos</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de cemento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../about.html">Acerca de</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="../disclaimer.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

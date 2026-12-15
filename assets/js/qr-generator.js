@@ -98,7 +98,7 @@ var KLqrui = (function () {
     var note = $("#qrNote");
     if (note) {
       note.textContent = left > 0
-        ? t("qr.note.room", "Room for about {n} more characters at this error level.").replace("{n}", left.toLocaleString("en"))
+        ? t("qr.note.room", "Room for about {n} more characters at this error level.").replace("{n}", left.toLocaleString(KL.locale ? KL.locale() : "en"))
         : t("qr.note.full", "This text fills the largest code at this error level.");
     }
   }

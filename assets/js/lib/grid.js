@@ -210,7 +210,17 @@
 
   KLgrid.dateLabel = function (day) {
     var d = KLgrid.dateFor(day);
-    return DAYS[d.getUTCDay()] + ", " + d.getUTCDate() + " " + MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear();
+    var loc = (typeof window !== "undefined" && window.KL && window.KL.locale) ? window.KL.locale() : "en";
+    if (loc === "en") {
+      return DAYS[d.getUTCDay()] + ", " + d.getUTCDate() + " " + MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear();
+    }
+    try {
+      return new Intl.DateTimeFormat(loc, {
+        weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+      }).format(d);
+    } catch (e) {
+      return DAYS[d.getUTCDay()] + ", " + d.getUTCDate() + " " + MONTHS[d.getUTCMonth()] + " " + d.getUTCFullYear();
+    }
   };
 
   w.KLgrid = KLgrid;

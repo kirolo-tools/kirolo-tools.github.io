@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compresor y redimensionador de fotos — gratis en tu navegador | Kitolo</title>
+<meta name="description" content="Comprime una foto JPG, PNG o WebP hasta el tamaño que pida un formulario y cámbiale el ancho, sin subirla a ningún servidor.">
+<link rel="canonical" href="https://kirolo-tools.github.io/es/image-compressor.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Compresor y redimensionador de imágenes — gratis, en tu navegador">
+<meta property="og:description" content="Establece un tamaño objetivo en KB, elige un ancho máximo, descarga. Tu foto nunca sale del teléfono.">
+<meta property="og:url" content="https://kirolo-tools.github.io/es/image-compressor.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-compressor.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Compresor y redimensionador de imágenes — Kitolo">
+<meta name="twitter:description" content="Comprime una foto a un tamaño objetivo en KB dentro de tu navegador. Sin subidas.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-compressor.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="es";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/es.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/imagefit.js" defer></script>
+<script src="../assets/js/image-compressor.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Compresor y redimensionador de imágenes","url":"https://kirolo-tools.github.io/es/image-compressor.html","applicationCategory":"MultimediaApplication","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript y lienzo HTML5","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Oferta","price":"0","priceCurrency":"USD"},"featureList":["Comprimir a un tamaño de archivo objetivo en KB","Cambiar el tamaño por ancho máximo","Exportar como JPG o WebP","Archivo único sin lotes ni subidas","Funciona sin conexión una vez cargado"],"description":"Comprime y cambia el tamaño de imágenes JPG, PNG y WebP en el navegador con un lienzo HTML5. No se sube nada.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo comprimir una foto a un tamaño objetivo","description":"Reduce una foto por debajo de un límite de tamaño como 200 KB sin subirla a ninguna parte.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Compresor de imágenes Kitolo"}],"step":[{"@type":"HowToStep","position":1,"name":"Abre la foto","text":"Toca el área de soltado y elige un archivo JPG, PNG o WebP desde tu teléfono u ordenador."},{"@type":"HowToStep","position":2,"name":"Establece el tamaño objetivo","text":"Introduce el límite que pide tu formulario, por ejemplo 200 KB, y elige un ancho máximo como 1280 px."},{"@type":"HowToStep","position":3,"name":"Descargar","text":"La herramienta encuentra la calidad más alta que cabe bajo el límite. Toca Descargar y usa el archivo más pequeño."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Se sube la foto a algún servidor?","acceptedAnswer":{"@type":"Answer","text":"No. El archivo es leído por tu navegador, dibujado en un lienzo y recodificado en tu dispositivo. No hay ningún punto de destino de subida en este sitio."}},{"@type":"Question","name":"¿Por qué mi foto de 4 MB pasa a ser de 200 KB?","acceptedAnswer":{"@type":"Answer","text":"Las cámaras almacenan mucho más detalle del que un formulario o la pantalla de un teléfono necesitan. Recodificar a una calidad menor y un ancho razonable elimina detalles que nadie ve al tamaño en que se muestra la imagen, que es donde se van la mayoría de los bytes."}},{"@type":"Question","name":"¿Qué tamaño objetivo debo elegir?","acceptedAnswer":{"@type":"Answer","text":"Usa el límite que indica el formulario. Los topes comunes son 100 KB para fotos de ID, 200–500 KB para visados y portales de empleo, y 1 MB para anuncios en plataformas de venta. Si un sitio también limita los píxeles, configura el ancho máximo al tamaño que pide."}},{"@type":"Question","name":"¿Comprimir arruina la foto?","acceptedAnswer":{"@type":"Answer","text":"A una calidad de 70–85 la diferencia es invisible al tamaño de visualización normal. Por debajo de 50 es posible que veas bandas en cielos uniformes o borrosidad alrededor del texto. La vista previa muestra el resultado antes de que la descargues."}},{"@type":"Question","name":"¿Puede comprimir fotos HEIC de iPhone?","acceptedAnswer":{"@type":"Answer","text":"Solo si tu navegador puede decodificar HEIC, lo cual la mayoría no hace. En los ajustes de la cámara del iPhone, elige Formatos → Más compatible para que las nuevas fotos se guarden como JPG, o comparte la foto primero como JPG."}},{"@type":"Question","name":"¿Elimina los datos de ubicación?","acceptedAnswer":{"@type":"Answer","text":"Sí. Al recodificar a través del lienzo se eliminan los metadatos EXIF, incluidas las coordenadas GPS, el modelo de la cámara y la hora de captura. El archivo descargado no incluye ninguno de ellos."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Compresor de imágenes","item":"https://kirolo-tools.github.io/es/image-compressor.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Inicio de Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html#tools">Herramientas</a>
+      <a href="../daily-puzzle.html">Diario</a>
+      <a href="../about.html">Acerca de</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../image-compressor.html" hreflang="en" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Herramientas</a> / <span>Compresor de imágenes</span></p>
+    <h1>Compresor y redimensionador de imágenes</h1>
+    <p>Reduce una foto lo suficiente para un formulario, un anuncio o una conexión lenta, sin subirla a ningún sitio. Establece el tamaño que necesitas; la herramienta busca la mejor calidad compatible.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div>
+        <section class="panel" aria-labelledby="step1">
+          <h2 id="step1">1 · Elige una foto</h2>
+          <div class="drop" id="drop" role="button" tabindex="0" aria-describedby="dropHint">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            <strong>Toca para elegir una foto</strong>
+            <span id="dropHint">JPG, PNG o WebP · hasta 40 MB · se queda en este dispositivo</span>
+          </div>
+          <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/*" class="sr-only" aria-label="Elige un archivo de imagen">
+          <p class="status" id="status" role="status" aria-live="polite" style="margin-top:10px"></p>
+          <div id="editor" hidden>
+            <img id="preview" class="preview-img" alt="Vista previa de la foto seleccionada" style="margin-top:14px">
+            <div class="stats">
+              <div class="stat"><div class="k">Original</div><div class="v" id="origSize">–</div></div>
+              <div class="stat"><div class="k">Píxeles</div><div class="v" id="origDims">–</div></div>
+            </div>
+            <p class="tiny" id="fileName" style="margin:0 0 4px"></p>
+          </div>
+        </section>
+
+        <section class="panel" id="controls" aria-labelledby="step2" hidden>
+          <h2 id="step2">2 · Establece el tamaño</h2>
+          <div class="field">
+            <label for="mode">¿Cómo se debe comprimir?</label>
+            <select id="mode">
+              <option value="target">Ajustar a un tamaño de archivo objetivo (KB)</option>
+              <option value="quality">Usar calidad fija</option>
+            </select>
+          </div>
+          <div id="targetField">
+            <div class="field">
+              <label for="targetKb">Tamaño objetivo en KB</label>
+              <div class="row">
+                <input type="number" id="targetKb" inputmode="numeric" min="5" max="40000" step="5" value="200">
+                <select id="preset" aria-label="Límites de tamaño comunes">
+                  <option value="50">50 KB · foto de ID</option>
+                  <option value="100">100 KB · formulario</option>
+                  <option value="200" selected>200 KB · común</option>
+                  <option value="500">500 KB · portal</option>
+                  <option value="1024">1 MB · anuncio</option>
+                </select>
+              </div>
+              <p class="hint">Usa el límite que indica el formulario. Deja margen: apunta un 10–20% por debajo.</p>
+            </div>
+          </div>
+          <div id="qualityField" hidden>
+            <div class="field">
+              <label for="quality">Calidad</label>
+              <input type="range" id="quality" min="20" max="95" step="1" value="80">
+              <p class="hint"><span>Un valor más alto conserva más detalle, uno más bajo ahorra más bytes.</span> <b id="qualityVal">80</b></p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="maxWidth">Ancho máximo</label>
+              <select id="maxWidth">
+                <option value="0">Mantener ancho original</option>
+                <option value="1920">1920 px</option>
+                <option value="1280" selected>1280 px</option>
+                <option value="1024">1024 px</option>
+                <option value="800">800 px</option>
+                <option value="640">640 px</option>
+                <option value="480">480 px</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="format">Guardar como</label>
+              <select id="format">
+                <option value="image/jpeg">JPG · se abre en todas partes</option>
+                <option value="image/webp">WebP · más pequeño</option>
+              </select>
+            </div>
+          </div>
+          <p style="margin:4px 0 0"><button class="link-btn" id="resetBtn" type="button">Elegir otra foto</button></p>
+        </section>
+      </div>
+
+      <section class="panel sticky" id="resultPanel" aria-labelledby="step3" hidden>
+        <h2 id="step3">3 · Descargar</h2>
+        <img id="outImg" class="preview-img" alt="Vista previa del resultado comprimido">
+        <div class="stats">
+          <div class="stat"><div class="k">Antes</div><div class="v" id="outBefore">–</div></div>
+          <div class="stat good"><div class="k">Después</div><div class="v big" id="outAfter">–</div></div>
+        </div>
+        <div class="bar" aria-hidden="true"><i id="savedBar"></i></div>
+        <p class="tiny" id="savedText" style="margin:0 0 12px"></p>
+        <div class="kv"><span>Píxeles de salida</span><b id="outDims">–</b></div>
+        <div class="kv"><span>Formato</span><b id="outFormat">–</b></div>
+        <div class="kv"><span>Calidad utilizada</span><b id="outQuality">–</b></div>
+        <div class="btn-row">
+          <button class="btn btn-primary btn-block" id="downloadBtn" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12m0 0l-4.5-4.5M12 16l4.5-4.5"/><path d="M5 20h14"/></svg>
+            <span>Descargar la foto más pequeña</span>
+          </button>
+        </div>
+        <p class="note" style="margin-top:12px">El archivo descargado no tiene datos EXIF; los detalles de ubicación y cámara se eliminan junto con los bytes adicionales.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="tips-h">
+    <h2 id="tips-h">Superar un límite de subida con una foto</h2>
+    <p>La mayoría de los límites de subida se refieren al archivo, no a la imagen. La cámara de un teléfono escribe 3–6 MB porque está diseñada para imprimir y recortar más tarde. Un portal de visados que muestra la foto a 400 píxeles de ancho no puede usar ese detalle, por lo que descartarlo no te cuesta nada visible.</p>
+    <ul>
+      <li><b>Lee la regla dos veces.</b> Los formularios suelen indicar un tamaño máximo de archivo en KB y a veces un rango de píxeles, como «al menos 600 × 800 px». Configura el ancho en el límite inferior, no por debajo de él.</li>
+      <li><b>Deja un margen del 10 al 20 %.</b> Un portal que indique 200 KB puede medir tu archivo de otra manera. Apunta a 180 KB.</li>
+      <li><b>Mantén la relación de aspecto.</b> Esta herramienta solo escala el ancho y deja que el alto siga su proporción, para que las caras no se estiren.</li>
+      <li><b>El texto y las capturas de pantalla prefieren PNG o alta calidad.</b> Las fotos se comprimen mucho mejor que las capturas de pantalla; una captura convertida a JPG con baja calidad difumina sus letras.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="ic-faq">
+    <h2 id="ic-faq">Preguntas sobre la compresión</h2>
+    <details><summary>¿Se sube la foto a algún servidor?</summary><p>No. El archivo es leído por tu navegador, dibujado en un lienzo y recodificado en tu dispositivo. No hay ningún punto de destino de subida en este sitio.</p></details>
+    <details><summary>¿Por qué mi foto de 4 MB pasa a ser de 200 KB?</summary><p>Las cámaras almacenan mucho más detalle del que un formulario o la pantalla de un teléfono necesitan. Recodificar a una calidad menor y un ancho razonable elimina detalles que nadie ve al tamaño en que se muestra la imagen, que es donde se van la mayoría de los bytes.</p></details>
+    <details><summary>¿Qué tamaño objetivo debo elegir?</summary><p>Usa el límite que indica el formulario. Los topes comunes son 100 KB para fotos de ID, 200–500 KB para visados y portales de empleo, y 1 MB para anuncios en plataformas de venta. Si un sitio también limita los píxeles, configura el ancho máximo al tamaño que pide.</p></details>
+    <details><summary>¿Comprimir arruina la foto?</summary><p>A una calidad de 70–85 la diferencia es invisible al tamaño de visualización normal. Por debajo de 50 es posible que veas bandas en cielos uniformes o borrosidad alrededor del texto. La vista previa muestra el resultado antes de que la descargues.</p></details>
+    <details><summary>¿Puede comprimir fotos HEIC de iPhone?</summary><p>Solo si tu navegador puede decodificar HEIC, lo cual la mayoría no hace. En los ajustes de la cámara del iPhone, elige Formatos → Más compatible para que las nuevas fotos se guarden como JPG, o comparte la foto primero como JPG.</p></details>
+    <details><summary>¿Elimina los datos de ubicación?</summary><p>Sí. Al recodificar a través del lienzo se eliminan los metadatos EXIF, incluidas las coordenadas GPS, el modelo de la cámara y la hora de captura. El archivo descargado no incluye ninguno de ellos.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="more-h">
+    <h2 id="more-h">Más herramientas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Creador de facturas</h3>
+        <p>Escribe una factura en el teléfono, imprímela o guárdala como PDF, sin marca de agua.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de márgenes y descuentos</h3>
+        <p>Comprueba un precio, un descuento, el IVA o una propina antes de comprometerte.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequeñas herramientas de navegador. Sin subidas, nunca.</p>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compresor de imágenes</a></li>
+          <li><a href="../invoice-maker.html">Creador de facturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de márgenes y descuentos</a></li>
+          <li><a href="../qr-code-generator.html">Generador de códigos QR</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de préstamos</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de cemento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../about.html">Acerca de</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="../disclaimer.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

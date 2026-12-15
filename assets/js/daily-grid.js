@@ -8,6 +8,8 @@
 
   var $ = KLui.$, $$ = KLui.$$, on = KLui.on;
   var G = window.KLgrid;
+
+  function t(key, fallback) { return (window.KL && KL.t) ? KL.t(key, fallback) : fallback; }
   var N = 4;
   var DAY_STORE = KLui.storage("kl.grid.v1");
   var STATS_STORE = KLui.storage("kl.grid.stats.v1");
@@ -65,14 +67,19 @@
     var sum = G.picksSum(puzzle, state.picks);
     var el = $("#gridTotal");
     if (!picked) {
-      el.textContent = "Pick one number in each row.";
+      el.textContent = t("dg.one", "Pick one number in each row.");
     } else if (picked < N) {
-      el.textContent = picked + " of 4 rows picked \u00b7 running total " + sum;
+      el.textContent = t("dg.picked", "{p} of 4 rows picked \u00b7 running total {s}")
+        .replace("{p}", picked).replace("{s}", sum);
     } else {
       var gap = Math.abs(sum - puzzle.target);
-      el.textContent = "Your total: " + sum + " \u2014 " +
-        (gap === 0 ? "that is the target."
-          : gap + (sum < puzzle.target ? " short of " : " over ") + puzzle.target + ".");
+      el.textContent = gap === 0
+        ? t("dg.total.exact", "Your total: {s} \u2014 that is the target.").replace("{s}", sum)
+        : (sum < puzzle.target
+          ? t("dg.total.short", "Your total: {s} \u2014 {g} short of {t}.")
+            .replace("{s}", sum).replace("{g}", gap).replace("{t}", puzzle.target)
+          : t("dg.total.over", "Your total: {s} \u2014 {g} over {t}.")
+            .replace("{s}", sum).replace("{g}", gap).replace("{t}", puzzle.target));
     }
   }
 
@@ -82,9 +89,11 @@
     $("#checkBtn").disabled = pickedCount() < N || left <= 0 || over;
     $("#clearBtn").disabled = over;
     var label = $("#gridTries");
-    if (state.solved) label.textContent = "Solved";
-    else if (state.revealed || left <= 0) label.textContent = "No checks left";
-    else label.textContent = left + (left === 1 ? " check left" : " checks left");
+    if (state.solved) label.textContent = t("dg.solved", "Solved");
+    else if (state.revealed || left <= 0) label.textContent = t("dg.nochecks", "No checks left");
+    else label.textContent = left === 1
+      ? t("dg.check1", "{n} check left").replace("{n}", left)
+      : t("dg.checks", "{n} checks left").replace("{n}", left);
   }
 
   function say(text, kind) {
@@ -140,8 +149,9 @@
     var el = $("#gridStats");
     if (!st || !st.played) { el.hidden = true; return; }
     var pct = Math.round((st.won / st.played) * 100);
-    el.textContent = "Played " + st.played + " \u00b7 won " + st.won + " (" + pct + "%) \u00b7 streak " +
-      st.streak + " \u00b7 best " + st.best;
+    el.textContent = t("dg.stats", "Played {p} \u00b7 won {w} ({pct}%) \u00b7 streak {s} \u00b7 best {b}")
+      .replace("{p}", st.played).replace("{w}", st.won).replace("{pct}", pct)
+      .replace("{s}", st.streak).replace("{b}", st.best);
     el.hidden = false;
   }
 

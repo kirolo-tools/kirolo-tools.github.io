@@ -23,6 +23,7 @@
     try { localStorage.setItem(STORE, code); } catch (e) {}
   }
   function detect() {
+    if (w.KL_LOCALE && (w.KL_LOCALE === "en" || dicts[w.KL_LOCALE])) return w.KL_LOCALE;
     var s = stored();
     if (s && (s === "en" || dicts[s])) return s;
     var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "";
@@ -121,7 +122,7 @@
     current = detect();
     buildSelector();
     if (current !== DEFAULT) apply();
-    else d.documentElement.lang = DEFAULT;
+    else if (!w.KL_LOCALE) d.documentElement.lang = DEFAULT;
   }
   if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", boot);
   else boot();

@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de cemento, arena y grava — Sacos por m³ | Kitolo</title>
+<meta name="description" content="Calcula los sacos de cemento, la arena, la grava y el agua de una losa, columna o revoque; sacos de 50, 40 o 25 kg.">
+<link rel="canonical" href="https://kirolo-tools.github.io/es/cement-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de cemento, arena y grava">
+<meta property="og:description" content="Sacos de cemento, metros cúbicos de arena y grava, y litros de agua, calculados a partir del tamaño del trabajo y la mezcla en obra.">
+<meta property="og:url" content="https://kirolo-tools.github.io/es/cement-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de cemento, arena y grava">
+<meta name="twitter:description" content="¿Cuántos sacos para este vaciado? Sacos, arena, grava y agua calculados en tu teléfono.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.qty{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.qty caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.qty th{text-align:right;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-3);font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line-2);line-height:1.25;vertical-align:bottom}
+.qty td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.qty th:first-child,.qty td:first-child{text-align:left;color:var(--ink);font-weight:600}
+.qty tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tool-shell>.panel{min-width:0}
+.unitsec{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.unitsec label{font-size:.8rem;color:var(--ink-3)}
+.unitsec select{width:auto;min-width:120px}
+[data-unit]{color:var(--ink-3);font-weight:500}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 7px}.qty{font-size:.79rem}.qty th,.qty td{padding-left:3px;padding-right:3px}}
+</style>
+<script>window.KL_LOCALE="es";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/es.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/cement.js" defer></script>
+<script src="../assets/js/cement-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de cemento, arena y grava","url":"https://kirolo-tools.github.io/es/cement-calculator.html","applicationCategory":"Aplicación de utilidades","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Oferta","price":"0","priceCurrency":"USD"},"featureList":["Sacos de cemento para una losa, zapata, columna, revoque o un volumen conocido","Arena, grava y agua para el mismo trabajo","Seis mezclas nominales de M5 a M25 más una proporción personalizada","Sacos de 50 kg, 40 kg y 25 kg","Se aceptan pies, pulgadas y pies cuadrados","Una lista de pedido para copiar a la ferretería"],"description":"Cuántos sacos de cemento necesita un trabajo, con la arena, la grava y el agua que se deben pedir, a partir del volumen de la obra y la proporción de la mezcla.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuántos sacos de 50 kg de cemento hay en un metro cúbico de concreto?","acceptedAnswer":{"@type":"Answer","text":"Depende de la mezcla. A 1 : 1.5 : 3 (M20) un metro cúbico de concreto acabado requiere 403 kg de cemento, lo que equivale a 8.06 sacos de 50 kg, así que compra 9. Una mezcla más pobre usa menos: 1 : 3 : 6 (M10) requiere 222 kg, unos 5 sacos. Un metro cúbico de mortero para revoque o bloques usa mucho menos cemento que un metro cúbico de concreto."}},{"@type":"Question","name":"¿Por qué un metro cúbico necesita 1,54 metros cúbicos de material seco?","acceptedAnswer":{"@type":"Answer","text":"El cemento, la arena y la grava sueltas tienen aire. Al mezclarlas con agua y compactarlas, esos vacíos se cierran, por lo que el concreto terminado ocupa menos espacio que las pilas secas por separado. La práctica en obra usa 1,54 para el concreto y 1,33 para el mortero de cemento y arena; la calculadora muestra y usa el factor que corresponda al trabajo."}},{"@type":"Question","name":"¿Los sacos de 40 kg cambian el resultado?","acceptedAnswer":{"@type":"Answer","text":"El peso del cemento sigue siendo el mismo; solo cambia el número de sacos. 403 kg son 9 sacos de 50 kg, 11 sacos de 40 kg o 17 sacos de 25 kg. Cambia el tamaño del saco en la página y el recuento se ajusta, porque los sacos se compran enteros."}},{"@type":"Question","name":"¿Cuánta agua entra en la mezcla?","acceptedAnswer":{"@type":"Answer","text":"Una relación de agua a cemento de aproximadamente 0,5 en peso es el punto de partida habitual: 403 kg de cemento con unos 200 litros. Muchas normativas fijan un tope de unos 30 litros por saco de 50 kg para el M20, lo que equivale a una relación de 0.6. El exceso de agua hace que la mezcla sea más fácil de extender y notablemente más débil, así que añádela a la mezcladora, no sobre el montón."}},{"@type":"Question","name":"¿Cuántos sacos se necesitan para una losa de 10 pies por 10 pies y 4 pulgadas de espesor?","acceptedAnswer":{"@type":"Answer","text":"Esa losa equivale a 0,94 metros cúbicos de concreto. Para un M20 se necesitan 381 kg de cemento, es decir, 8 sacos de 50 kg, con unos 0,40 metros cúbicos de arena y 0,79 metros cúbicos de grava antes de añadir la merma."}},{"@type":"Question","name":"¿Debo pedir material adicional por la merma?","acceptedAnswer":{"@type":"Answer","text":"Sí. Un cinco por ciento cubre el desperdicio, una subbase irregular y el mortero que queda en la mezcladora; un diez por ciento es más seguro para el mezclado a mano, terrenos difíciles o una losa grande vertida en varias tandas. Los sacos se venden enteros, por lo que el recuento de sacos ya se redondea al siguiente."}},{"@type":"Question","name":"¿Es suficiente una mezcla nominal para una losa estructural?","acceptedAnswer":{"@type":"Answer","text":"Las mezclas nominales de hasta M20 se aceptan para trabajos corrientes en muchas normativas. Las vigas, las columnas y todo lo que haya diseñado un ingeniero deben seguir la mezcla de diseño del plano, que se fija por ensayos y no por una proporción en volumen. Esta página hace la aritmética, no la ingeniería: revisa el plano antes de hormigonar."}},{"@type":"Question","name":"¿Se envían mis mediciones a algún sitio?","acceptedAnswer":{"@type":"Answer","text":"No. La calculadora se ejecuta dentro de esta pestaña del navegador, no realiza ninguna solicitud de red y no almacena nada. Cierra la pestaña y los datos desaparecen."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo calcular cuánto cemento necesita un trabajo","description":"Introduce el tamaño de la obra y la mezcla, y consulta los sacos, la arena y la grava que debes pedir.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Cualquier navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Elige el trabajo","text":"Elige una losa, una columna, un revoque o un volumen que ya conozcas, e introduce su tamaño en metros o pies.","url":"https://kirolo-tools.github.io/es/cement-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Establece la mezcla y el tamaño del saco","text":"Elige la proporción de mezcla que requiere el trabajo y el saco que vende tu proveedor, y añade un porcentaje de merma.","url":"https://kirolo-tools.github.io/es/cement-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Copiar el pedido","text":"Lee los sacos de cemento, la arena y la grava, y luego copia la lista para enviarla a la ferretería o al albañil.","url":"https://kirolo-tools.github.io/es/cement-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Calculadora de cemento, arena y grava","item":"https://kirolo-tools.github.io/es/cement-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Inicio de Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html#tools">Herramientas</a>
+      <a href="../daily-puzzle.html">Diario</a>
+      <a href="../about.html">Acerca de</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../cement-calculator.html" hreflang="en" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Herramientas</a> / <span>Calculadora de cemento</span></p>
+    <h1>Calculadora de cemento, arena y grava</h1>
+    <p>Una losa, una columna y una capa de revoque son volúmenes, y la mezcla decide cuánto cemento, arena y grava lleva cada metro cúbico. Escribe las medidas y la proporción que usas en tu obra y verás cuántos sacos, metros de arena y de grava comprar antes de ir al proveedor.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="cc-job-h">
+        <h2 id="cc-job-h">La obra</h2>
+        <div class="unitsec">
+          <label for="ccUnit">Medidas en</label>
+          <select id="ccUnit">
+            <option value="m">Metros, milímetros</option>
+            <option value="ft">Pies, pulgadas</option>
+          </select>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Tipo de trabajo">
+          <button role="tab" id="tab-cc-slab" aria-controls="panel-cc-slab" aria-selected="true">Losa</button>
+          <button role="tab" id="tab-cc-column" aria-controls="panel-cc-column" aria-selected="false" tabindex="-1">Columna</button>
+          <button role="tab" id="tab-cc-plaster" aria-controls="panel-cc-plaster" aria-selected="false" tabindex="-1">Revoque</button>
+          <button role="tab" id="tab-cc-volume" aria-controls="panel-cc-volume" aria-selected="false" tabindex="-1">Volumen</button>
+        </div>
+
+        <section id="panel-cc-slab" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-slab">
+          <div class="row">
+            <div class="field">
+              <label for="ccLen">Largo <span data-unit="len">m</span></label>
+              <input type="number" id="ccLen" inputmode="decimal" min="0" step="any" value="4">
+            </div>
+            <div class="field">
+              <label for="ccWid">Ancho <span data-unit="len">m</span></label>
+              <input type="number" id="ccWid" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ccDepth">Grosor <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccDepth" inputmode="decimal" min="0" step="any" value="100">
+            <div class="hint">Una losa de suelo para vivienda suele tener de 100 a 150 mm. Una zapata es más gruesa y ancha que la pared que sostiene.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-column" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-column" hidden>
+          <div class="field">
+            <label for="ccShape">Forma</label>
+            <select id="ccShape">
+              <option value="square">Cuadrada o rectangular</option>
+              <option value="round">Redonda</option>
+            </select>
+          </div>
+          <div id="ccRoundWrap" hidden>
+            <div class="field">
+              <label for="ccDia">Diámetro <span data-unit="len">m</span></label>
+              <input type="number" id="ccDia" inputmode="decimal" min="0" step="any" value="0.3">
+            </div>
+          </div>
+          <div id="ccSquareWrap">
+            <div class="row">
+              <div class="field">
+                <label for="ccWidth">Ancho <span data-unit="len">m</span></label>
+                <input type="number" id="ccWidth" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+              <div class="field">
+                <label for="ccDepth2">Profundidad <span data-unit="len">m</span></label>
+                <input type="number" id="ccDepth2" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ccHeight">Altura <span data-unit="len">m</span></label>
+              <input type="number" id="ccHeight" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+            <div class="field">
+              <label for="ccCount">Cantidad</label>
+              <input type="number" id="ccCount" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+          <p class="tiny">Mide el tamaño final de la columna, no el encofrado. Cuenta cada columna de ese tamaño y repite la página para otro tamaño.</p>
+        </section>
+
+        <section id="panel-cc-plaster" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-plaster" hidden>
+          <div class="field">
+            <label for="ccArea">Área de pared o techo <span data-unit="area">m²</span></label>
+            <input type="number" id="ccArea" inputmode="decimal" min="0" step="any" value="20">
+            <div class="hint">Largo × altura. Una habitación de 4 m por 3 m con paredes de 2,7 m tiene unos 38 m² de pared, antes de descontar puertas y ventanas.</div>
+          </div>
+          <div class="field">
+            <label for="ccPlasterThick">Grosor del revoque <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccPlasterThick" inputmode="decimal" min="0" step="any" value="12">
+            <div class="hint">12 mm es la capa habitual sobre bloques. Los techos y las paredes irregulares requieren más, y un trabajo de dos capas es más grueso que cualquiera de ellas por separado.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-volume" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-volume" hidden>
+          <div class="field">
+            <label for="ccVol">Volumen de concreto <span data-unit="vol">m³</span></label>
+            <input type="number" id="ccVol" inputmode="decimal" min="0" step="any" value="1">
+            <div class="hint">Usa esto cuando el plano ya indique un volumen o cuando hayas sumado varios vaciados y quieras un solo pedido.</div>
+          </div>
+        </section>
+
+        <div class="field">
+          <label for="ccMix">Mezcla</label>
+          <select id="ccMix"></select>
+          <div class="hint" id="ccMixHint"></div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ccBag">Tamaño del saco</label>
+            <select id="ccBag">
+              <option value="50">50 kg</option>
+              <option value="40">40 kg</option>
+              <option value="25">25 kg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ccWaste">Merma (%)</label>
+            <input type="number" id="ccWaste" inputmode="numeric" min="0" max="30" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="field" id="ccCustomWrap" hidden>
+          <span class="label">Tu proporción, por volumen</span>
+          <div class="row" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <input type="number" id="ccR1" inputmode="decimal" min="0" step="any" value="1" aria-label="Partes de cemento">
+            <input type="number" id="ccR2" inputmode="decimal" min="0" step="any" value="2" aria-label="Partes de arena">
+            <input type="number" id="ccR3" inputmode="decimal" min="0" step="any" value="4" aria-label="Partes de grava">
+          </div>
+        </div>
+
+        <details>
+          <summary>Factor de merma en seco y agua</summary>
+          <div class="row" style="margin-top:10px">
+            <div class="field">
+              <label for="ccDry">Factor de merma en seco</label>
+              <input type="number" id="ccDry" inputmode="decimal" min="1" max="2" step="any" value="1.54">
+              <div class="hint">1,54 para concreto, 1,33 para mortero. Algunas obras usan 1,52 o 1,57; cámbialo si tu proveedor te da otra cifra.</div>
+            </div>
+          </div>
+          <p class="tiny">El agua se muestra en una proporción de 0,5 kg por kg de cemento. Una mezcla más seca es más resistente y difícil de colocar; una más húmeda es más débil y contrae más.</p>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="cc-res-h">
+        <h2 id="cc-res-h">El pedido</h2>
+        <div class="result">
+          <span class="tiny">Sacos de cemento a comprar</span>
+          <div class="bignum" id="ccBags">—</div>
+          <div class="line"><span>Redondeado hacia arriba, merma incluida</span><b id="ccBagKgNote">50 kg</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Cemento</div><div class="v" id="ccCement">—</div></div>
+          <div class="stat"><div class="k">Arena</div><div class="v" id="ccSand">—</div></div>
+          <div class="stat" id="ccAggStat"><div class="k">Grava</div><div class="v" id="ccAgg">—</div></div>
+          <div class="stat"><div class="k">Agua</div><div class="v" id="ccWater">—</div></div>
+        </div>
+        <p class="tiny" id="ccVolNote" style="margin-top:12px"></p>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="ccCopy" type="button">Copiar el pedido</button>
+        </div>
+        <p class="tiny" id="ccStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+        <p class="tiny" style="margin-top:14px">La arena y la grava son volúmenes sueltos, por lo que un proveedor que vende por tonelada necesita la densidad en su propio patio de materiales: la arena seca pesa aproximadamente 1,600 kg por m³, y la grava 1,500 kg por m³.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="cc-how">
+    <h2 id="cc-how">Cómo se calculan las cifras</h2>
+    <p>El cálculo consta de tres pasos, todos mostrados aquí para que puedas contrastarlos con los datos de tu proveedor. El volumen de la obra es el concreto ya colocado. El material seco es ese volumen multiplicado por 1,54, ya que la arena, el cemento y la grava sueltos contienen aire que el agua y el compactado eliminan. La parte de cemento del material seco es una fracción del total, y el cemento pesa unos 1,440 kg por metro cúbico suelto.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Volumen en seco</b> = volumen acabado × 1,54 para concreto, × 1,33 para mortero</li>
+      <li><b>Cemento</b> = volumen seco × 1 ÷ (partes de cemento + arena + grava) × 1440 kg</li>
+      <li><b>Sacos</b> = peso del cemento ÷ tamaño del saco, redondeado al siguiente saco entero</li>
+    </ul>
+    <p>Toma una losa de 4 m por 3 m con un espesor de 100 mm. Eso son 1.2 m³ de concreto. En M20, que es 1 : 1.5 : 3, el volumen seco es 1.85 m³, la parte de cemento es 0.34 m³, y eso pesa 484 kg: diez sacos de 50 kg. El mismo vaciado necesita 0.50 m³ de arena y 1.01 m³ de grava, por lo que una losa es principalmente un pedido de arena y grava con unos pocos sacos encima.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>De dónde vienen los números</b><br>
+      <span>1,54 y 1,33 son factores de obra, no constantes de la naturaleza: siguen los huecos en el material suelto, que varían un poco con la granulometría y la humedad. 1440 kg/m³ es la densidad aparente suelta habitual del cemento Pórtland, por lo que un saco de 50 kg es de unos 0,0347 m³. Las cifras publicadas para un metro cúbico de M20 van de 7,3 a 8,1 sacos de 50 kg según el método, razón por la cual esta página te permite cambiar el factor seco y muestra el peso del cemento junto con el recuento de sacos.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-tables">
+    <h2 id="cc-tables">Sacos de cemento por metro cúbico</h2>
+    <p>Un metro cúbico de concreto acabado, antes de añadir cualquier merma. Los recuentos de sacos se redondean hacia arriba, porque un saco se compra entero.</p>
+    <div class="tablewrap">
+      <table class="qty" id="ccTable">
+        <caption>Cemento y sacos para un metro cúbico de cada mezcla nominal</caption>
+        <thead>
+          <tr>
+            <th scope="col">Grado</th>
+            <th scope="col">Mezcla</th>
+            <th scope="col">Cemento</th>
+            <th scope="col">Sacos de 50 kg</th>
+            <th scope="col">Sacos de 40 kg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>1 : 5 : 10</td><td>139 kg</td><td>3</td><td>4</td></tr>
+          <tr><td>M7.5</td><td>1 : 4 : 8</td><td>171 kg</td><td>4</td><td>5</td></tr>
+          <tr><td>M10</td><td>1 : 3 : 6</td><td>222 kg</td><td>5</td><td>6</td></tr>
+          <tr><td>M15</td><td>1 : 2 : 4</td><td>317 kg</td><td>7</td><td>8</td></tr>
+          <tr><td>M20</td><td>1 : 1.5 : 3</td><td>403 kg</td><td>9</td><td>11</td></tr>
+          <tr><td>M25</td><td>1 : 1 : 2</td><td>554 kg</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tablewrap" style="margin-top:14px">
+      <table class="qty" id="ccSandTable">
+        <caption>Arena y grava para un metro cúbico de las mismas mezclas</caption>
+        <thead>
+          <tr>
+            <th scope="col">Grado</th>
+            <th scope="col">Arena (m³)</th>
+            <th scope="col">Grava (m³)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>0.48</td><td>0.96</td></tr>
+          <tr><td>M7.5</td><td>0.47</td><td>0.95</td></tr>
+          <tr><td>M10</td><td>0.46</td><td>0.92</td></tr>
+          <tr><td>M15</td><td>0.44</td><td>0.88</td></tr>
+          <tr><td>M20</td><td>0.42</td><td>0.84</td></tr>
+          <tr><td>M25</td><td>0.39</td><td>0.77</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny">Trabajando a 1440 kg por metro cúbico de cemento suelto y un factor seco de 1.54. Esta tabla no vale para el revoque ni para la mampostería de bloques: usa la pestaña Revoque, donde la mezcla de mortero no lleva grava y el factor seco es 1.33.</p>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-order">
+    <h2 id="cc-order">Antes de hacer el pedido</h2>
+    <ul>
+      <li><b>Mide el encofrado, no el plano.</b> El encofrado que termina midiendo 4,2 m de largo en vez de 4,0 m consume un 5% más de concreto.</li>
+      <li><b>Pide los sacos como sacos enteros.</b> El recuento en esta página ya se redondea hacia arriba, así que no vuelvas a redondear en la tienda y termines con un palé que no puedes usar.</li>
+      <li><b>Comprueba el peso del saco donde compres.</b> En España el saco suele ser de 25 kg y en México y buena parte de América Latina, de 50 kg; en Asia y África lo habitual son 50 kg y en Filipinas, 40 kg. El peso total de cemento no cambia; solo cambia cuántos sacos son.</li>
+      <li><b>La arena y la grava se venden por volumen o por peso.</b> Un viaje de camión volquete rara vez tiene los metros cúbicos que afirma el conductor, así que acuerda la medida antes de que lo descarguen.</li>
+      <li><b>El cemento se mantiene fresco durante unos tres meses.</b> Almacenado separado del suelo y fuera de la lluvia se conserva; en un rincón húmedo se endurece y pierde resistencia. Compra para este vaciado, no para toda la casa.</li>
+      <li><b>No añadas agua para estirar la mezcla.</b> Una mezcla más húmeda se extiende con más facilidad y sale más débil. Si la mezcla está rígida, añade agua en pequeñas cantidades y tenla en cuenta frente al agua de la tabla.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="cc-faq">
+    <h2 id="cc-faq">Preguntas sobre cemento</h2>
+    <details><summary>¿Cuántos sacos de 50 kg de cemento hay en un metro cúbico de concreto?</summary><p>Depende de la mezcla. A 1 : 1.5 : 3 (M20) un metro cúbico de concreto acabado requiere 403 kg de cemento, lo que equivale a 8.06 sacos de 50 kg, así que compra 9. Una mezcla más pobre usa menos: 1 : 3 : 6 (M10) requiere 222 kg, unos 5 sacos. Un metro cúbico de mortero para revoque o bloques usa mucho menos cemento que un metro cúbico de concreto.</p></details>
+    <details><summary>¿Por qué un metro cúbico necesita 1,54 metros cúbicos de material seco?</summary><p>El cemento, la arena y la grava sueltas tienen aire. Al mezclarlas con agua y compactarlas, esos vacíos se cierran, por lo que el concreto terminado ocupa menos espacio que las pilas secas por separado. La práctica en obra usa 1,54 para el concreto y 1,33 para el mortero de cemento y arena; la calculadora muestra y usa el factor que corresponda al trabajo.</p></details>
+    <details><summary>¿Los sacos de 40 kg cambian el resultado?</summary><p>El peso del cemento sigue siendo el mismo; solo cambia el número de sacos. 403 kg son 9 sacos de 50 kg, 11 sacos de 40 kg o 17 sacos de 25 kg. Cambia el tamaño del saco en la página y el recuento se ajusta, porque los sacos se compran enteros.</p></details>
+    <details><summary>¿Cuánta agua entra en la mezcla?</summary><p>Una relación de agua a cemento de aproximadamente 0,5 en peso es el punto de partida habitual: 403 kg de cemento con unos 200 litros. Muchas normativas fijan un tope de unos 30 litros por saco de 50 kg para el M20, lo que equivale a una relación de 0.6. El exceso de agua hace que la mezcla sea más fácil de extender y notablemente más débil, así que añádela a la mezcladora, no sobre el montón.</p></details>
+    <details><summary>¿Cuántos sacos se necesitan para una losa de 10 pies por 10 pies y 4 pulgadas de espesor?</summary><p>Esa losa equivale a 0,94 metros cúbicos de concreto. Para un M20 se necesitan 381 kg de cemento, es decir, 8 sacos de 50 kg, con unos 0,40 metros cúbicos de arena y 0,79 metros cúbicos de grava antes de añadir la merma.</p></details>
+    <details><summary>¿Debo pedir material adicional por la merma?</summary><p>Sí. Un cinco por ciento cubre el desperdicio, una subbase irregular y el mortero que queda en la mezcladora; un diez por ciento es más seguro para el mezclado a mano, terrenos difíciles o una losa grande vertida en varias tandas. Los sacos se venden enteros, por lo que el recuento de sacos ya se redondea al siguiente.</p></details>
+    <details><summary>¿Es suficiente una mezcla nominal para una losa estructural?</summary><p>Las mezclas nominales de hasta M20 se aceptan para trabajos corrientes en muchas normativas. Las vigas, las columnas y todo lo que haya diseñado un ingeniero deben seguir la mezcla de diseño del plano, que se fija por ensayos y no por una proporción en volumen. Esta página hace la aritmética, no la ingeniería: revisa el plano antes de hormigonar.</p></details>
+    <details><summary>¿Se envían mis mediciones a algún sitio?</summary><p>No. La calculadora se ejecuta dentro de esta pestaña del navegador, no realiza ninguna solicitud de red y no almacena nada. Cierra la pestaña y los datos desaparecen.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="cc-more">
+    <h2 id="cc-more">Más herramientas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de márgenes y descuentos</h3>
+        <p>Comprueba cuánto te cuestan los materiales y qué queda tras aplicar un descuento del 10%.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Creador de facturas</h3>
+        <p>Incluye los sacos, la arena y la mano de obra en una factura que el cliente pueda imprimir.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequeñas herramientas de navegador. Sin subidas, nunca.</p>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compresor de imágenes</a></li>
+          <li><a href="../invoice-maker.html">Creador de facturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de márgenes y descuentos</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de préstamos</a></li>
+          <li><a href="../qr-code-generator.html">Generador de códigos QR</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de cemento</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../about.html">Acerca de</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="../disclaimer.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

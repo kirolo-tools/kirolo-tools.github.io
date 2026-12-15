@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de préstamos y cuotas: cuota mensual y tasa real | Kitolo</title>
+<meta name="description" content="Mira lo que cuesta de verdad un préstamo: cuota mensual, interés total, tabla de amortización y tasa anual real con comisiones.">
+<link rel="canonical" href="https://kirolo-tools.github.io/es/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de préstamos y cuotas">
+<meta property="og:description" content="La cuota mensual, el interés total y la tasa anual real después de comisiones para cualquier préstamo a tipo fijo o plan de cuotas.">
+<meta property="og:url" content="https://kirolo-tools.github.io/es/loan-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de préstamos y cuotas">
+<meta name="twitter:description" content="Cuota mensual, interés total y tasa anual real, calculados en tu navegador.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.sched{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+.sched caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.sched th{text-align:right;font-size:.71rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:6px 5px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.sched td{text-align:right;padding:6px 5px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.sched th:first-child,.sched td:first-child{text-align:left}
+.sched tr:last-child td{border-bottom:0}
+.sched td b{color:var(--ink);font-weight:600}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap.scroll{max-height:360px;overflow-y:auto}
+.tool-shell>.panel{min-width:0}
+@media(max-width:430px){.tabs button{font-size:.79rem;padding:8px 9px}}
+</style>
+<script>window.KL_LOCALE="es";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/es.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/currency.js" defer></script>
+<script src="../assets/js/lib/loan.js" defer></script>
+<script src="../assets/js/loan-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de préstamos y cuotas","url":"https://kirolo-tools.github.io/es/loan-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Oferta","price":"0","priceCurrency":"USD"},"featureList":["Cuota mensual para un préstamo con amortización gradual o interés plano","Interés total, comisiones y total reembolsado","Tablas de amortización año por año y pago por pago","Tasa anual real una vez incluidas las comisiones","Cuota mensual extra y el interés que ahorra"],"description":"Calcula la cuota mensual y el interés total de un préstamo o plan de cuotas, y descubre cómo las comisiones o el interés plano afectan al costo anual real.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cómo se calcula la cuota mensual?","acceptedAnswer":{"@type":"Answer","text":"En un préstamo con amortización de saldo pendiente, la cuota es fija para que el saldo llegue a cero en el último mes. Cada mes el prestamista cobra intereses sobre lo que aún se debe y el resto de la cuota reduce el saldo, por lo que los primeros pagos corresponden mayoritariamente a intereses y los últimos al capital. La fórmula es importe × tasa mensual ÷ (1 − (1 + tasa mensual) elevado a menos el número de meses)."}},{"@type":"Question","name":"¿Cuál es la diferencia entre el interés plano y el saldo pendiente?","acceptedAnswer":{"@type":"Answer","text":"Un préstamo de interés plano cobra intereses sobre el importe total durante todo el plazo, incluso mientras lo devuelves, y luego reparte el total de manera uniforme entre los pagos. Un préstamo con saldo pendiente cobra intereses únicamente sobre lo que aún se debe. Con la misma tasa anunciada, el préstamo de interés plano cuesta mucho más: un 12% anual plano a dos años resulta en casi un 24% anual en términos reales."}},{"@type":"Question","name":"¿Por qué la tasa anual real es más alta que la que me indicaron?","acceptedAnswer":{"@type":"Answer","text":"Por dos motivos. Una comisión cobrada al inicio significa que recibes menos del importe por el que te cobran intereses, y el interés plano cobra sobre dinero que ya has devuelto. La cifra de esta página incluye ambos conceptos y calcula el coste mensual compuesto a lo largo de un año, por lo que se puede comparar con cualquier otra oferta."}},{"@type":"Question","name":"¿Un plazo más largo abarata un préstamo?","acceptedAnswer":{"@type":"Answer","text":"No: hace que la cuota sea menor y el préstamo más caro. 100,000 al 12% anual cuesta 4,707 al mes a dos años y 12,976 de interés. A cinco años la cuota baja a 2,224, pero el interés sube a 33.467. Elige el plazo más corto cuya cuota puedas pagar sin problemas."}},{"@type":"Question","name":"¿Qué pasa si pago un poco más cada mes?","acceptedAnswer":{"@type":"Answer","text":"Cada importe adicional se resta del saldo, por lo que los intereses cobrados el mes siguiente también son menores. En un préstamo a tres años, añadir un 10% a la cuota suele liquidarlo unos meses antes. Comprueba primero las condiciones de amortización anticipada: algunos prestamistas cobran una comisión o conservan los intereses ya devengados."}},{"@type":"Question","name":"¿Esto sirve para una hipoteca, un préstamo para coche o un préstamo de nómina?","acceptedAnswer":{"@type":"Answer","text":"Sí, para cualquier préstamo con tasa fija y plazo fijo que se devuelva en cuotas iguales. No calcula tipos variables, periodos de carencia de capital, pagos únicos finales ni vacaciones de pago; para eso se necesita la tabla propia del prestamista."}},{"@type":"Question","name":"¿Se envía a alguna parte la información de mi préstamo?","acceptedAnswer":{"@type":"Answer","text":"No. La calculadora se ejecuta íntegramente en la pestaña de tu navegador y nada de lo que escribes se almacena. Cierra la pestaña y desaparecerá."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo calcular la cuota de un préstamo","description":"Introduce la cantidad, la tasa y el plazo para ver la cuota mensual y el costo total de la financiación.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Cualquier navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Introduce la oferta","text":"Escribe la cantidad pedida, la tasa de interés anual y el plazo, e indica si el interés se calcula sobre el saldo pendiente o es plano.","url":"https://kirolo-tools.github.io/es/loan-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Añade las comisiones","text":"Incluye la comisión de apertura o gestión y cualquier cargo mensual para que la tasa anual real refleje lo que recibes y devuelves exactamente.","url":"https://kirolo-tools.github.io/es/loan-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Lee la tabla de amortización","text":"Comprueba la tabla de pagos y prueba a añadir una cantidad mensual extra para ver cuántos meses y cuánto interés te ahorras.","url":"https://kirolo-tools.github.io/es/loan-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Calculadora de préstamos y cuotas","item":"https://kirolo-tools.github.io/es/loan-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Inicio de Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html#tools">Herramientas</a>
+      <a href="../daily-puzzle.html">Diario</a>
+      <a href="../about.html">Acerca de</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../loan-calculator.html" hreflang="en" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Herramientas</a> / <span>Calculadora de préstamos</span></p>
+    <h1>Calculadora de préstamos y cuotas</h1>
+    <p>Ya se trate de un préstamo bancario, un adelanto de nómina o la cuota de una motocicleta, tres cifras deciden si es un buen trato: lo que entregas cada mes, cuánto pagas de interés en total y lo que el préstamo cuesta realmente en un año.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="lc-form-h">
+        <h2 id="lc-form-h">Tu préstamo</h2>
+        <div class="row">
+          <div class="field">
+            <label for="lcAmount">Cantidad solicitada</label>
+            <input type="number" id="lcAmount" inputmode="decimal" min="0" step="any" value="100000">
+          </div>
+          <div class="field">
+            <label for="lcCurrency">Moneda</label>
+            <select id="lcCurrency"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcRate">Tipo de interés (% anual)</label>
+            <input type="number" id="lcRate" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div class="field">
+            <span class="label">Plazo</span>
+            <div class="row" style="grid-template-columns:1fr 1.6fr;gap:8px">
+              <input type="number" id="lcTerm" inputmode="numeric" min="1" step="1" value="2" aria-label="Plazo">
+              <select id="lcUnit" aria-label="Unidad de plazo">
+                <option value="y">Años</option>
+                <option value="m">Meses</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="lcType">Cómo se cobra el interés</label>
+          <select id="lcType">
+            <option value="reducing">Saldo decreciente (la mayoría de los préstamos)</option>
+            <option value="flat">Interés plano (préstamos para autos y de nómina)</option>
+          </select>
+          <div class="hint" id="lcTypeHint">El interés se cobra sobre el saldo pendiente, por lo que la parte de interés de cada cuota disminuye a medida que pagas.</div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcFee">Comisión inicial <span class="tiny">(opcional)</span></label>
+            <input type="number" id="lcFee" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">De apertura, trámite o seguro, descontada antes de que recibas el dinero.</div>
+          </div>
+          <div class="field">
+            <label for="lcFeeM">Cuota mensual <span class="tiny">(opcional)</span></label>
+            <input type="number" id="lcFeeM" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Un cargo por servicio o administración añadido a cada pago.</div>
+          </div>
+        </div>
+
+        <div class="result">
+          <span class="tiny">Pagos mensuales</span>
+          <div class="bignum" id="lcPay">—</div>
+          <div class="line"><span>En</span><b id="lcPayTerm">—</b></div>
+          <div class="line"><span>Cada mes con comisiones</span><b id="lcPayAll">—</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Interés total</div><div class="v" id="lcInterest">—</div></div>
+          <div class="stat"><div class="k">Comisiones</div><div class="v" id="lcFees">—</div></div>
+          <div class="stat"><div class="k">Total que pagas</div><div class="v" id="lcTotal">—</div></div>
+          <div class="stat good"><div class="k">Tasa anual real</div><div class="v" id="lcReal">—</div></div>
+        </div>
+        <p class="tiny">La tasa anual real incluye el interés, todas las comisiones y la forma en que se amortiza el saldo, expresado en una sola cifra anual. En un préstamo de saldo decreciente es ligeramente superior a la tasa cotizada; en uno de interés plano suele ser el doble.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="lc-view-h">
+        <h2 id="lc-view-h" class="sr-only">Tabla de amortización</h2>
+        <div class="tabs" role="tablist" aria-label="Ver tabla de amortización">
+          <button role="tab" id="tab-lc-year" aria-controls="panel-lc-year" aria-selected="true">Por año</button>
+          <button role="tab" id="tab-lc-all" aria-controls="panel-lc-all" aria-selected="false" tabindex="-1">Cada pago</button>
+          <button role="tab" id="tab-lc-early" aria-controls="panel-lc-early" aria-selected="false" tabindex="-1">Pago anticipado</button>
+        </div>
+
+        <section id="panel-lc-year" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-year">
+          <div class="tablewrap">
+            <table class="sched" id="lcYearTable">
+              <caption>Pagos, interés y saldo restante después de cada año del préstamo</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Año</th>
+                  <th scope="col">Pagado</th>
+                  <th scope="col">Interés</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcYearBody"></tbody>
+            </table>
+          </div>
+          <p class="tiny" id="lcYearNote"></p>
+          <p class="note" id="lcInsight" style="margin-top:12px"></p>
+        </section>
+
+        <section id="panel-lc-all" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-all" hidden>
+          <p class="tiny">Cada pago en orden, con el interés que conlleva y el saldo restante después de este.</p>
+          <div class="tablewrap scroll">
+            <table class="sched">
+              <caption class="sr-only">Cada pago del préstamo</caption>
+              <thead>
+                <tr>
+                  <th scope="col">N.º</th>
+                  <th scope="col">Pago</th>
+                  <th scope="col">Interés</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcAllBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panel-lc-early" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-early" hidden>
+          <p class="tiny">Cualquier monto extra se resta directamente del saldo, lo que también reduce el interés cobrado a partir de entonces. Comprueba cuánto antes termina el préstamo.</p>
+          <div class="field">
+            <label for="lcExtra">Extra cada mes</label>
+            <input type="number" id="lcExtra" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k">Pagado en</div><div class="v" id="lcEarlyTerm">—</div></div>
+            <div class="stat"><div class="k">Meses antes</div><div class="v" id="lcEarlyMonths">—</div></div>
+            <div class="stat good"><div class="k">Interés ahorrado</div><div class="v" id="lcEarlySave">—</div></div>
+          </div>
+          <p class="tiny">Revisa la norma de pago anticipado: algunos prestamistas cobran una comisión o retienen el interés ya facturado, lo que puede anular el ahorro.</p>
+          <p class="tiny" id="lcEarlyFlat" hidden>Un préstamo de interés plano cobra interés sobre el monto total durante todo el plazo, por lo que pagar más rápido solo ayuda si tu contrato te devuelve el interés no utilizado.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="lc-how">
+    <h2 id="lc-how">Cómo se calcula la cuota mensual</h2>
+    <p>En un préstamo de saldo decreciente, la cuota se fija en un monto que reduce el saldo a cero en el último mes. El prestamista cobra interés sobre el saldo a la tasa mensual; el resto reduce el principal. Los primeros pagos son sobre todo de interés y los últimos de principal, una división que puedes ver en la tabla de amortización de arriba.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Tasa mensual</b> = tasa anual ÷ 12</li>
+      <li><b>Pago</b> = importe × tasa mensual ÷ (1 − (1 + tasa mensual)<sup>−n</sup>), donde n es el número de meses</li>
+      <li><b>Interés de este mes</b> = saldo al inicio del mes × tasa mensual</li>
+    </ul>
+    <p>Un préstamo de interés plano es más sencillo y más caro. El prestamista toma la tasa anual, la aplica al importe total durante todo el plazo, la suma al capital y la divide entre el número de pagos. Sigues pagando intereses sobre el dinero que ya has devuelto, por lo que un 12% anual plano a dos años equivale a cerca de un 24% anual en términos reales.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Ejemplo práctico</b><br>
+      <span>100,000 al 12% anual a dos años: 4,707 al mes, 12,976 de interés, 112,976 devueltos en total. El mismo préstamo a cinco años: 2,224 al mes, pero 33,467 de interés y 133,466 devueltos.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="lc-check">
+    <h2 id="lc-check">Cinco puntos que debes comprobar antes de firmar</h2>
+    <ul>
+      <li><b>¿Qué tasa se indica?</b> «1,2% al mes» sobre saldo insoluto, «12% anual plano» y «15% de TAE» pueden describir el mismo préstamo de tres formas distintas. Pide la tasa anual real.</li>
+      <li><b>Suma todos los cargos.</b> Los gastos de gestión, el seguro, el notario, los timbres y la comisión administrativa mensual elevan el coste por encima de la tasa principal. Introdúcelos arriba y observa cómo cambia la tasa real.</li>
+      <li><b>Compara el coste, no la cuota.</b> Un plazo mayor siempre reduce la cuota mensual y aumenta el total. Si la cuota encaja solo porque el plazo es largo, el préstamo es mayor que el presupuesto.</li>
+      <li><b>Pregunta por la amortización anticipada.</b> Algunos contratos cobran una penalización o no rebajan los intereses. Eso determina si vale la pena hacer pagos adicionales más adelante.</li>
+      <li><b>Anota la fecha de vencimiento y el recargo por demora.</b> Una cuota atrasada suele costar más que un mes de intereses, y algunos prestamistas la añaden al saldo.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="lc-faq">
+    <h2 id="lc-faq">Preguntas sobre préstamos</h2>
+    <details><summary>¿Cómo se calcula la cuota mensual?</summary><p>En un préstamo con amortización de saldo pendiente, la cuota es fija para que el saldo llegue a cero en el último mes. Cada mes el prestamista cobra intereses sobre lo que aún se debe y el resto de la cuota reduce el saldo, por lo que los primeros pagos corresponden mayoritariamente a intereses y los últimos al capital. La fórmula es importe × tasa mensual ÷ (1 − (1 + tasa mensual) elevado a menos el número de meses).</p></details>
+    <details><summary>¿Cuál es la diferencia entre el interés plano y el saldo pendiente?</summary><p>Un préstamo de interés plano cobra intereses sobre el importe total durante todo el plazo, incluso mientras lo devuelves, y luego reparte el total de manera uniforme entre los pagos. Un préstamo con saldo pendiente cobra intereses únicamente sobre lo que aún se debe. Con la misma tasa anunciada, el préstamo de interés plano cuesta mucho más: un 12% anual plano a dos años resulta en casi un 24% anual en términos reales.</p></details>
+    <details><summary>¿Por qué la tasa anual real es más alta que la que me indicaron?</summary><p>Por dos motivos. Una comisión cobrada al inicio significa que recibes menos del importe por el que te cobran intereses, y el interés plano cobra sobre dinero que ya has devuelto. La cifra de esta página incluye ambos conceptos y calcula el coste mensual compuesto a lo largo de un año, por lo que se puede comparar con cualquier otra oferta.</p></details>
+    <details><summary>¿Un plazo más largo abarata un préstamo?</summary><p>No: hace que la cuota sea menor y el préstamo más caro. 100,000 al 12% anual cuesta 4,707 al mes a dos años y 12,976 de interés. A cinco años la cuota baja a 2,224, pero el interés sube a 33.467. Elige el plazo más corto cuya cuota puedas pagar sin problemas.</p></details>
+    <details><summary>¿Qué pasa si pago un poco más cada mes?</summary><p>Cada importe adicional se resta del saldo, por lo que los intereses cobrados el mes siguiente también son menores. En un préstamo a tres años, añadir un 10% a la cuota suele liquidarlo unos meses antes. Comprueba primero las condiciones de amortización anticipada: algunos prestamistas cobran una comisión o conservan los intereses ya devengados.</p></details>
+    <details><summary>¿Esto sirve para una hipoteca, un préstamo para coche o un préstamo de nómina?</summary><p>Sí, para cualquier préstamo con tasa fija y plazo fijo que se devuelva en cuotas iguales. No calcula tipos variables, periodos de carencia de capital, pagos únicos finales ni vacaciones de pago; para eso se necesita la tabla propia del prestamista.</p></details>
+    <details><summary>¿Se envía a alguna parte la información de mi préstamo?</summary><p>No. La calculadora se ejecuta íntegramente en la pestaña de tu navegador y nada de lo que escribes se almacena. Cierra la pestaña y desaparecerá.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="lc-more">
+    <h2 id="lc-more">Más herramientas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de márgenes y descuentos</h3>
+        <p>Calcula el margen sobre un precio, el efecto de un descuento y el impuesto añadido.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Creador de facturas</h3>
+        <p>Indica la fecha de pago acordada en una factura que el cliente puede imprimir.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequeñas herramientas de navegador. Sin subidas, nunca.</p>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compresor de imágenes</a></li>
+          <li><a href="../invoice-maker.html">Creador de facturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de márgenes y descuentos</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de préstamos</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de cemento</a></li>
+          <li><a href="../qr-code-generator.html">Generador de códigos QR</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../about.html">Acerca de</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="../disclaimer.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

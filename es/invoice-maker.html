@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Generador de facturas gratis — imprime o guarda un PDF, sin marca de agua | Kitolo</title>
+<meta name="description" content="Crea una factura limpia en tu teléfono en un minuto: artículos, impuestos, descuento y 34 monedas. Imprime o guarda como PDF, sin marcas de agua y sin subir nada.">
+<link rel="canonical" href="https://kirolo-tools.github.io/es/invoice-maker.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Generador de facturas gratis — imprime o guarda un PDF, sin marca de agua">
+<meta property="og:description" content="Artículos, impuestos, descuento, 34 monedas. Una factura limpia en un minuto, en tu teléfono y sin subir nada.">
+<meta property="og:url" content="https://kirolo-tools.github.io/es/invoice-maker.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-invoice.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Generador de facturas gratis — Kitolo">
+<meta name="twitter:description" content="Artículos, impuestos, descuento, 34 monedas. Imprime o guarda como PDF, sin marca de agua.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-invoice.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="es";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/es.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/currency.js" defer></script>
+<script src="../assets/js/lib/invoice-calc.js" defer></script>
+<script src="../assets/js/invoice-maker.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Creador de facturas","url":"https://kirolo-tools.github.io/es/invoice-maker.html","applicationCategory":"BusinessApplication","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Oferta","price":"0","priceCurrency":"USD"},"featureList":["Líneas de factura ilimitadas","Tasa de impuesto, descuento y envío","34 monedas con símbolos locales","Imprimir o guardar como PDF","Sin marca de agua, sin cuenta"],"description":"Un generador gratuito de facturas y recibos que funciona completamente en el navegador. Rellena los artículos, impuestos y moneda, y luego imprime o guarda como PDF.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo hacer una factura en el teléfono","description":"Escribe una factura sencilla con artículos, impuestos y totales, y guárdala como PDF sin instalar software.","totalTime":"PT3M","estimatedCost":{"@type":"MonetaryAmount","currency":"USD","value":"0"},"tool":[{"@type":"HowToTool","name":"Generador de facturas Kitolo"}],"step":[{"@type":"HowToStep","position":1,"name":"Añade tus datos","text":"Introduce el nombre de tu empresa, dirección, datos de contacto y el cliente al que vas a facturar."},{"@type":"HowToStep","position":2,"name":"Enumera el trabajo","text":"Añade cada artículo o servicio con una cantidad y un precio unitario. Elige la moneda, luego configura el impuesto y cualquier descuento."},{"@type":"HowToStep","position":3,"name":"Imprimir o guardar como PDF","text":"Revisa la vista previa y los totales, toca Imprimir y selecciona Guardar como PDF como impresora en tu teléfono o computadora."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿La factura es realmente gratuita y sin marca de agua?","acceptedAnswer":{"@type":"Answer","text":"Sí. No hay ningún paso de pago, ni cuenta, ni marca de agua en la página impresa o en el PDF. La factura la genera tu navegador, por lo que es totalmente gratuita."}},{"@type":"Question","name":"¿Cómo la guardo como PDF en un teléfono?","acceptedAnswer":{"@type":"Answer","text":"Toca Imprimir. En Android, elige Guardar como PDF en la lista de impresoras; en iPhone, separa los dedos en la vista previa de impresión y elige Guardar en Archivos. En una computadora, selecciona Guardar como PDF como destino."}},{"@type":"Question","name":"¿Se guardan los datos de mis clientes en un servidor?","acceptedAnswer":{"@type":"Answer","text":"No. El formulario se guarda como borrador en el almacenamiento de tu propio navegador para que no lo pierdas al actualizar, y nunca sale del dispositivo. Borra el borrador cuando termines con el botón de borrar."}},{"@type":"Question","name":"¿Puedo añadir mi número de IVA o GST?","acceptedAnswer":{"@type":"Answer","text":"Sí. El campo del número de IVA aparece bajo los datos de tu empresa y se imprime en la cabecera de la factura. Añade el número exactamente como lo emitió tu autoridad fiscal."}},{"@type":"Question","name":"¿Esta factura cumple con los requisitos legales de mi país?","acceptedAnswer":{"@type":"Answer","text":"Cubre los campos habituales: número único, fechas, ambas partes, importes desglosados, tasa de impuestos y total. Algunos países exigen elementos adicionales como un número de IVA, un código fiscal por línea o un documento fiscal emitido por el gobierno. Consulta tus normas locales; esta herramienta no las sustituye."}},{"@type":"Question","name":"¿Puedo facturar en una moneda distinta de los dólares estadounidenses?","acceptedAnswer":{"@type":"Answer","text":"Sí, se incluyen 34 monedas, desde euros y libras hasta pesos filipinos, rupias, rupias indonesias, nairas y wones, con sus símbolos y decimales correctos."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Creador de facturas","item":"https://kirolo-tools.github.io/es/invoice-maker.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Inicio de Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../index.html#tools">Herramientas</a>
+      <a href="../daily-puzzle.html">Diario</a>
+      <a href="../about.html">Acerca de</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../invoice-maker.html" hreflang="en" lang="en">EN</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Herramientas</a> / <span>Creador de facturas</span></p>
+    <h1>Creador de facturas</h1>
+    <p>Crea una factura en el teléfono que ya tienes. Añade tus conceptos, impuestos y moneda, revisa la vista previa, luego imprímela o guárdala como PDF, sin marcas de agua y sin subir nada.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <form class="panel no-print" id="invForm" autocomplete="off">
+        <h2>Tu negocio</h2>
+        <div class="field">
+          <label for="bizName">Nombre del negocio o tuyo</label>
+          <input type="text" id="bizName" name="bizName" placeholder="Reparaciones Casa Verde">
+        </div>
+        <div class="field">
+          <label for="bizAddr">Dirección</label>
+          <textarea id="bizAddr" name="bizAddr" rows="2" placeholder="Calle Mabini 12, Ciudad de Cebú"></textarea>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="bizEmail">Correo electrónico</label>
+            <input type="email" id="bizEmail" name="bizEmail" inputmode="email" placeholder="Tu correo electrónico">
+          </div>
+          <div class="field">
+            <label for="bizPhone">Teléfono</label>
+            <input type="tel" id="bizPhone" name="bizPhone" inputmode="tel" placeholder="+63 900 000 0000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="bizTax">Número de impuesto / IVA / GST <span class="tiny">(opcional)</span></label>
+          <input type="text" id="bizTax" name="bizTax" placeholder="VAT 123456789">
+        </div>
+
+        <h2 style="margin-top:22px">Facturar a</h2>
+        <div class="field">
+          <label for="clientName">Nombre del cliente</label>
+          <input type="text" id="clientName" name="clientName" placeholder="Café Sunrise">
+        </div>
+        <div class="field">
+          <label for="clientAddr">Dirección del cliente</label>
+          <textarea id="clientAddr" name="clientAddr" rows="2" placeholder="Avenida Rizal 88, Ciudad de Cebú"></textarea>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="clientEmail">Correo electrónico del cliente</label>
+            <input type="email" id="clientEmail" name="clientEmail" inputmode="email" placeholder="Correo electrónico del cliente">
+          </div>
+          <div class="field">
+            <label for="invNumber">Número de factura</label>
+            <input type="text" id="invNumber" name="invNumber" inputmode="text">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="invDate">Fecha de la factura</label>
+            <input type="date" id="invDate" name="invDate">
+          </div>
+          <div class="field">
+            <label for="dueDate">Vencimiento</label>
+            <input type="date" id="dueDate" name="dueDate">
+          </div>
+        </div>
+
+        <h2 style="margin-top:22px">Conceptos</h2>
+        <div id="items" aria-live="polite">
+          <div class="inv-item" data-row>
+            <input type="text" name="desc" placeholder="Descripción" aria-label="Descripción del artículo">
+            <input type="number" name="qty" inputmode="decimal" min="0" step="any" value="1" aria-label="Cantidad" placeholder="Cant">
+            <input type="number" name="unit" inputmode="decimal" min="0" step="any" value="0" aria-label="Precio unitario" placeholder="Precio">
+            <button class="del" type="button" data-del aria-label="Eliminar esta línea">×</button>
+          </div>
+        </div>
+        <p style="margin:4px 0 18px"><button class="link-btn" type="button" id="addItem">+ Añadir otro concepto</button></p>
+
+        <h2>Impuesto y descuento</h2>
+        <div class="row">
+          <div class="field">
+            <label for="currency">Moneda</label>
+            <select id="currency" name="currency"></select>
+          </div>
+          <div class="field">
+            <label for="taxRate">Tasa de impuesto / IVA %</label>
+            <input type="number" id="taxRate" name="taxRate" inputmode="decimal" min="0" step="any" value="0" placeholder="12">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="discountType">Descuento</label>
+            <select id="discountType" name="discountType">
+              <option value="percent">Porcentaje del subtotal</option>
+              <option value="amount">Importe fijo</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="discountValue">Valor del descuento</label>
+            <input type="number" id="discountValue" name="discountValue" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+        </div>
+        <div class="field">
+          <label for="shipping">Envío u otro cargo <span class="tiny">(opcional)</span></label>
+          <input type="number" id="shipping" name="shipping" inputmode="decimal" min="0" step="any" value="0">
+        </div>
+        <div class="field">
+          <label for="notes">Nota para el cliente <span class="tiny">(opcional)</span></label>
+          <textarea id="notes" name="notes" rows="2" placeholder="Gracias por su preferencia."></textarea>
+        </div>
+        <div class="field">
+          <label for="terms">Datos de pago <span class="tiny">(opcional)</span></label>
+          <textarea id="terms" name="terms" rows="3" placeholder="Transferencia bancaria a 123-456-789 o pago en efectivo contra entrega."></textarea>
+        </div>
+
+        <div class="btn-row no-print">
+          <button class="btn btn-primary" type="button" id="printBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V4h12v5"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>
+            <span>Imprimir o guardar como PDF</span>
+          </button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">Copiar como texto</button>
+          <button class="btn btn-ghost" type="button" id="clearBtn">Borrar borrador guardado</button>
+        </div>
+        <p class="status" id="invStatus" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="panel sticky" id="previewPanel" aria-labelledby="preview-h">
+        <h2 id="preview-h" class="no-print">Vista previa</h2>
+        <div class="paper" id="paper">
+          <div class="p-top">
+            <div>
+              <div class="p-from" id="pBizName">Tu negocio</div>
+              <div id="pBizMeta" style="font-size:11.5px;color:#4a5058;white-space:pre-line"></div>
+            </div>
+            <div class="p-meta">
+              <div style="font-size:18px;font-weight:800;letter-spacing:.08em;color:#1b1f24">FACTURA</div>
+              <div><span>Número de factura</span>: <b id="pInvNo">INV-0001</b></div>
+              <div><span>Fecha de la factura</span>: <b id="pDate">–</b></div>
+              <div><span>Vencimiento</span>: <b id="pDue">–</b></div>
+            </div>
+          </div>
+          <div class="p-parties">
+            <div>
+              <div class="p-label">Facturar a</div>
+              <div style="font-weight:700" id="pClientName">Cliente</div>
+              <div id="pClientMeta" style="white-space:pre-line;color:#4a5058"></div>
+            </div>
+            <div>
+              <div class="p-label">Número de impuesto / IVA / GST</div>
+              <div id="pBizTax">–</div>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Descripción</th>
+                <th class="r">Cant</th>
+                <th class="r">Precio unitario</th>
+                <th class="r">Importe</th>
+              </tr>
+            </thead>
+            <tbody id="pItems"></tbody>
+          </table>
+          <div class="p-totals">
+            <div class="line"><span>Subtotal</span><span id="pSubtotal">0</span></div>
+            <div class="line" id="pDiscountRow"><span id="pDiscountLabel">Descuento</span><span id="pDiscount">0</span></div>
+            <div class="line" id="pShippingRow"><span>Envío</span><span id="pShipping">0</span></div>
+            <div class="line" id="pTaxRow"><span id="pTaxLabel">Impuesto</span><span id="pTax">0</span></div>
+            <div class="line grand"><span>Total</span><span id="pTotal">0</span></div>
+          </div>
+          <div class="p-words" id="pWords"></div>
+          <div class="p-note" id="pNotes"></div>
+          <div class="p-foot" id="pTerms"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="inv-tips">
+    <h2 id="inv-tips">Lo que necesita una factura pequeña</h2>
+    <p>Una factura es una solicitud de pago, no un recibo: se emite antes del dinero y el recibo después. Con unos pocos campos en el orden correcto, la mayoría de los clientes aceptan una página sencilla y se puede imprimir desde cualquier teléfono.</p>
+    <ul>
+      <li><b>Un número que nunca se repite.</b> INV-2026-0007 le indica a ti y a tu cliente de qué documento se habla después. Mantén la misma serie todo el año.</li>
+      <li><b>Dos fechas.</b> La fecha de emisión y la fecha en la que esperas el dinero. «Pago al contado» también es una fecha de vencimiento.</li>
+      <li><b>Conceptos que otra persona pueda verificar.</b> «Mano de obra 3 h × 250» se puede comprobar; «reparaciones 750» invita a discutir.</li>
+      <li><b>Impuesto indicado como tasa e importe.</b> Si estás registrado para el IVA o GST, muestra la tasa, el impuesto en sí y si los precios ya lo incluyen.</li>
+      <li><b>Cómo pagar.</b> Datos bancarios, número de monedero o «pago contra entrega». La factura que se paga más rápido es la que responde a esa pregunta sin necesidad de hacer llamadas.</li>
+    </ul>
+    <div class="callout">
+      <b>Las reglas varían según el país.</b>
+      <span>En la UE y el Reino Unido una factura con IVA debe llevar tu número de IVA y mostrar IVA por línea o por tasa. India necesita un GSTIN, códigos HSN/SAC y desglose de CGST/SGST/IGST. Filipinas espera recibos registrados en la BIR para fines fiscales oficiales, Indonesia usa e-Faktur para el IVA, y Brasil exige una nota fiscal eletrônica para bienes. Usa esta herramienta para presupuestos, facturación informal y facturas de servicios ordinarios, y consulta los requisitos de tu oficina fiscal antes de confiar en ella.</span>
+    </div>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="inv-faq">
+    <h2 id="inv-faq">Preguntas sobre facturas</h2>
+    <details><summary>¿La factura es realmente gratuita y sin marca de agua?</summary><p>Sí. No hay ningún paso de pago, ni cuenta, ni marca de agua en la página impresa o en el PDF. La factura la genera tu navegador, por lo que es totalmente gratuita.</p></details>
+    <details><summary>¿Cómo la guardo como PDF en un teléfono?</summary><p>Toca Imprimir. En Android, elige Guardar como PDF en la lista de impresoras; en iPhone, separa los dedos en la vista previa de impresión y elige Guardar en Archivos. En una computadora, selecciona Guardar como PDF como destino.</p></details>
+    <details><summary>¿Se guardan los datos de mis clientes en un servidor?</summary><p>No. El formulario se guarda como borrador en el almacenamiento de tu propio navegador para que no lo pierdas al actualizar, y nunca sale del dispositivo. Borra el borrador cuando termines con el botón de borrar.</p></details>
+    <details><summary>¿Puedo añadir mi número de IVA o GST?</summary><p>Sí. El campo del número de IVA aparece bajo los datos de tu empresa y se imprime en la cabecera de la factura. Añade el número exactamente como lo emitió tu autoridad fiscal.</p></details>
+    <details><summary>¿Esta factura cumple con los requisitos legales de mi país?</summary><p>Cubre los campos habituales: número único, fechas, ambas partes, importes desglosados, tasa de impuestos y total. Algunos países exigen elementos adicionales como un número de IVA, un código fiscal por línea o un documento fiscal emitido por el gobierno. Consulta tus normas locales; esta herramienta no las sustituye.</p></details>
+    <details><summary>¿Puedo facturar en una moneda distinta de los dólares estadounidenses?</summary><p>Sí, se incluyen 34 monedas, desde euros y libras hasta pesos filipinos, rupias, rupias indonesias, nairas y wones, con sus símbolos y decimales correctos.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="inv-more">
+    <h2 id="inv-more">Más herramientas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../image-compressor.html">
+        <h3>Compresor de imágenes</h3>
+        <p>Comprime la foto de un producto antes de adjuntarla a la factura.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de márgenes y descuentos</h3>
+        <p>Comprueba un precio, un descuento, el IVA o una propina antes de comprometerte.</p>
+        <span class="go">Abrir la herramienta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequeñas herramientas de navegador. Sin subidas, nunca.</p>
+      </div>
+      <div>
+        <h4>Herramientas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compresor de imágenes</a></li>
+          <li><a href="../invoice-maker.html">Creador de facturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de márgenes y descuentos</a></li>
+          <li><a href="../qr-code-generator.html">Generador de códigos QR</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de préstamos</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de cemento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sitio</h4>
+        <ul>
+          <li><a href="../about.html">Acerca de</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="../disclaimer.html">Aviso legal</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
+  </div>
+</footer>
+</body>
+</html>
