@@ -93,8 +93,15 @@ var KLui = (function () {
   }
 
   function money(v, code) {
-    if (KL.money) return KL.money(Number(v) || 0, code || "USD");
-    return (code || "USD") + " " + num(v, 2);
+    if (KL.money) return KL.money(Number(v) || 0, code || defaultCurrency());
+    return (code || defaultCurrency()) + " " + num(v, 2);
+  }
+
+  // A translated page may open a money tool in the currency its readers use
+  // (window.KL_CURRENCY is set by the page, see build_locale.py).
+  function defaultCurrency() {
+    var code = window.KL_CURRENCY;
+    return typeof code === "string" && /^[A-Z]{3}$/.test(code) ? code : "USD";
   }
 
   function year() {
@@ -108,6 +115,6 @@ var KLui = (function () {
   return {
     $: $, $$: $$, on: on, debounce: debounce, esc: esc, download: download,
     storage: storage, setStatus: setStatus, todayISO: todayISO, addDaysISO: addDaysISO,
-    prettyDate: prettyDate, num: num, money: money
+    prettyDate: prettyDate, num: num, money: money, defaultCurrency: defaultCurrency
   };
 })();

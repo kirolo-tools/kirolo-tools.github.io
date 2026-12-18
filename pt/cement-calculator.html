@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de Cimento, Areia e Brita — Sacos por m³ | Kitolo</title>
+<meta name="description" content="Calcule quantos sacos de cimento uma laje, pilar ou reboco precisa, além de areia, brita e água. Seis traços nominais, sacos de 50, 40 ou 25 kg.">
+<link rel="canonical" href="https://kirolo-tools.github.io/pt/cement-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de Cimento, Areia e Brita">
+<meta property="og:description" content="Sacos de cimento, metros cúbicos de areia e brita, litros de água — calculados a partir do tamanho da obra e do traço no canteiro.">
+<meta property="og:url" content="https://kirolo-tools.github.io/pt/cement-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de Cimento, Areia e Brita">
+<meta name="twitter:description" content="Quantos sacos para esta concretagem? Sacos, areia, brita e água, calculados no seu celular.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.qty{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.qty caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.qty th{text-align:right;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-3);font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line-2);line-height:1.25;vertical-align:bottom}
+.qty td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.qty th:first-child,.qty td:first-child{text-align:left;color:var(--ink);font-weight:600}
+.qty tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tool-shell>.panel{min-width:0}
+.unitsec{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.unitsec label{font-size:.8rem;color:var(--ink-3)}
+.unitsec select{width:auto;min-width:120px}
+[data-unit]{color:var(--ink-3);font-weight:500}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 7px}.qty{font-size:.79rem}.qty th,.qty td{padding-left:3px;padding-right:3px}}
+</style>
+<script>window.KL_LOCALE="pt";</script>
+<script>window.KL_CURRENCY="BRL";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/pt.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/cement.js" defer></script>
+<script src="../assets/js/cement-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de Cimento, Areia e Brita","url":"https://kirolo-tools.github.io/pt/cement-calculator.html","applicationCategory":"Aplicativo de Utilidades","operatingSystem":"Qualquer (navegador web)","browserRequirements":"Requer JavaScript","inLanguage":"pt","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Sacos de cimento para laje, sapata, pilar, reboco ou um volume conhecido","Areia, brita 1 e água para o mesmo trabalho","Seis traços nominais de M5 a M25 mais um traço personalizado","Sacos de 50 kg, 40 kg e 25 kg","Pés, polegadas e pés quadrados aceitos","Uma lista de compra para copiar para a loja"],"description":"Quantos sacos de cimento uma obra precisa, com a areia, brita 1 e água para pedir, a partir do volume do trabalho e do traço.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/pt/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quantos sacos de 50 kg de cimento cabem em um metro cúbico de concreto?","acceptedAnswer":{"@type":"Answer","text":"Isso depende do traço. Em um traço 1:1.5:3 (M20), um metro cúbico de concreto pronto leva 403 kg de cimento, o que dá 8,06 sacos de 50 kg, então compre 9. Um traço mais magro usa menos: 1:3:6 (M10) leva 222 kg, cerca de 5 sacos. Um metro cúbico de argamassa para reboco ou alvenaria usa bem menos cimento do que um metro cúbico de concreto."}},{"@type":"Question","name":"Por que um metro cúbico precisa de 1,54 metros cúbicos de material seco?","acceptedAnswer":{"@type":"Answer","text":"Cimento solto, areia e brita estão cheios de ar. Misturar com água e compactar fecha esses vazios, então o concreto pronto ocupa menos espaço do que as pilhas secas separadas ocupavam. A prática de obra usa 1,54 para concreto e 1,33 para argamassa de cimento e areia; a ferramenta mostra e usa o fator de volume seco adequado para o serviço."}},{"@type":"Question","name":"Sacos de 40 kg mudam o resultado?","acceptedAnswer":{"@type":"Answer","text":"O peso do cimento continua o mesmo; apenas a quantidade de sacos muda. 403 kg são 9 sacos de 50 kg, 11 sacos de 40 kg ou 17 sacos de 25 kg. Altere o tamanho do saco na tela e a contagem se ajusta, pois os sacos são comprados inteiros."}},{"@type":"Question","name":"Quanta água vai na mistura?","acceptedAnswer":{"@type":"Answer","text":"Uma relação água/cimento de cerca de 0,5 em peso é o ponto de partida habitual: 403 kg de cimento com aproximadamente 200 litros. A norma limita o M20 a 30 litros por saco de 50 kg, o que dá uma razão de 0,6. Água extra facilita espalhar a mistura e a deixa visivelmente mais fraca, então adicione-a na betoneira, não na pilha."}},{"@type":"Question","name":"Quantos sacos para uma laje de 10 ft por 10 ft, com 4 inches de espessura?","acceptedAnswer":{"@type":"Answer","text":"Essa laje tem 0,94 metros cúbicos de concreto. No M20, ela precisa de 381 kg de cimento, logo 8 sacos de 50 kg, com cerca de 0,40 metros cúbicos de areia e 0,79 metros cúbicos de brita 1 antes de adicionar qualquer perda."}},{"@type":"Question","name":"Devo pedir material a mais por causa da perda?","acceptedAnswer":{"@type":"Answer","text":"Sim. Cinco por cento cobrem desperdício, uma base irregular e a argamassa que sobra na betoneira; dez por cento é mais seguro para mistura manual, terreno acidentado ou uma laje grande lançada em várias etapas. Os sacos são vendidos inteiros, então a contagem de sacos já arredonda para cima."}},{"@type":"Question","name":"Um traço nominal é suficiente para uma laje estrutural?","acceptedAnswer":{"@type":"Answer","text":"Traços nominais até M20 são aceitos para trabalhos comuns em muitas normas. Pilares, vigas e qualquer elemento projetado por um engenheiro devem seguir o traço do projeto no desenho, definido por ensaios e não por proporção de volume. Esta página faz a aritmética, não a engenharia: confira o projeto antes de concretar."}},{"@type":"Question","name":"Minhas medições são enviadas para algum lugar?","acceptedAnswer":{"@type":"Answer","text":"Não. A calculadora roda dentro desta aba do navegador, não faz nenhuma requisição de rede e não armazena nada. Feche a aba e os números desaparecem."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Como calcular quanto cimento uma obra precisa","description":"Insira o tamanho da obra e o traço, depois veja os sacos, areia e brita 1 para pedir.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Qualquer navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Escolha a obra","text":"Escolha uma laje, um pilar, reboco ou um volume que você já conhece, e insira seu tamanho em metros ou pés.","url":"https://kirolo-tools.github.io/pt/cement-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Defina o traço e o tamanho do saco","text":"Escolha o traço que o trabalho exige e o saco que seu fornecedor vende, depois adicione uma porcentagem de perda para desperdício.","url":"https://kirolo-tools.github.io/pt/cement-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Copiar o pedido","text":"Leia os sacos de cimento, a areia e a brita 1, depois copie a lista e envie para a loja ou o pedreiro.","url":"https://kirolo-tools.github.io/pt/cement-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Calculadora de Cimento, Areia e Brita","item":"https://kirolo-tools.github.io/pt/cement-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Início do Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Início">
+      <a href="../index.html#tools">Ferramentas</a>
+      <a href="../daily-puzzle.html">Diário</a>
+      <a href="../about.html">Sobre</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../cement-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/cement-calculator.html" hreflang="es" lang="es">ES</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Ferramentas</a> / <span>Calculadora de Cimento</span></p>
+    <h1>Calculadora de Cimento, Areia e Brita</h1>
+    <p>Uma laje, um pilar e um reboco são volumes, e o traço determina quanto de cimento, areia e brita cada metro cúbico consome. Insira o tamanho da obra e o traço usado no canteiro para descobrir quantos sacos pedir antes do caminhão sair da concreteira.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="cc-job-h">
+        <h2 id="cc-job-h">A obra</h2>
+        <div class="unitsec">
+          <label for="ccUnit">Unidade de medida</label>
+          <select id="ccUnit">
+            <option value="m">Metros, milímetros</option>
+            <option value="ft">Pés, polegadas</option>
+          </select>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Tipo de obra">
+          <button role="tab" id="tab-cc-slab" aria-controls="panel-cc-slab" aria-selected="true">Laje</button>
+          <button role="tab" id="tab-cc-column" aria-controls="panel-cc-column" aria-selected="false" tabindex="-1">Pilar</button>
+          <button role="tab" id="tab-cc-plaster" aria-controls="panel-cc-plaster" aria-selected="false" tabindex="-1">Reboco</button>
+          <button role="tab" id="tab-cc-volume" aria-controls="panel-cc-volume" aria-selected="false" tabindex="-1">Volume</button>
+        </div>
+
+        <section id="panel-cc-slab" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-slab">
+          <div class="row">
+            <div class="field">
+              <label for="ccLen">Comprimento <span data-unit="len">m</span></label>
+              <input type="number" id="ccLen" inputmode="decimal" min="0" step="any" value="4">
+            </div>
+            <div class="field">
+              <label for="ccWid">Largura <span data-unit="len">m</span></label>
+              <input type="number" id="ccWid" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ccDepth">Espessura <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccDepth" inputmode="decimal" min="0" step="any" value="100">
+            <div class="hint">Uma laje de piso residencial costuma ter de 100 a 150 mm. Uma sapata é mais espessa e larga do que a parede que ela sustenta.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-column" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-column" hidden>
+          <div class="field">
+            <label for="ccShape">Forma</label>
+            <select id="ccShape">
+              <option value="square">Quadrada ou retangular</option>
+              <option value="round">Redonda</option>
+            </select>
+          </div>
+          <div id="ccRoundWrap" hidden>
+            <div class="field">
+              <label for="ccDia">Diâmetro <span data-unit="len">m</span></label>
+              <input type="number" id="ccDia" inputmode="decimal" min="0" step="any" value="0.3">
+            </div>
+          </div>
+          <div id="ccSquareWrap">
+            <div class="row">
+              <div class="field">
+                <label for="ccWidth">Largura <span data-unit="len">m</span></label>
+                <input type="number" id="ccWidth" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+              <div class="field">
+                <label for="ccDepth2">Profundidade <span data-unit="len">m</span></label>
+                <input type="number" id="ccDepth2" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ccHeight">Altura <span data-unit="len">m</span></label>
+              <input type="number" id="ccHeight" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+            <div class="field">
+              <label for="ccCount">Quantos</label>
+              <input type="number" id="ccCount" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+          <p class="tiny">Meça o tamanho acabado do pilar, não a forma. Conte todos os pilares desse tamanho e refaça o cálculo para outra dimensão.</p>
+        </section>
+
+        <section id="panel-cc-plaster" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-plaster" hidden>
+          <div class="field">
+            <label for="ccArea">Área de parede ou teto <span data-unit="area">m²</span></label>
+            <input type="number" id="ccArea" inputmode="decimal" min="0" step="any" value="20">
+            <div class="hint">Comprimento × altura. Um cômodo de 4 m por 3 m com paredes de 2,7 m tem cerca de 38 m² de parede, antes de descontar portas e janelas.</div>
+          </div>
+          <div class="field">
+            <label for="ccPlasterThick">Espessura do reboco <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccPlasterThick" inputmode="decimal" min="0" step="any" value="12">
+            <div class="hint">12 mm é a camada usual em alvenaria de bloco. Tetos e paredes irregulares exigem mais, e um trabalho de duas camadas é mais espesso do que qualquer uma delas sozinha.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-volume" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-volume" hidden>
+          <div class="field">
+            <label for="ccVol">Volume de concreto <span data-unit="vol">m³</span></label>
+            <input type="number" id="ccVol" inputmode="decimal" min="0" step="any" value="1">
+            <div class="hint">Use isso quando o projeto já fornecer um volume, ou quando você somar várias fornadas e quiser um único pedido.</div>
+          </div>
+        </section>
+
+        <div class="field">
+          <label for="ccMix">Traço</label>
+          <select id="ccMix"></select>
+          <div class="hint" id="ccMixHint"></div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ccBag">Tamanho do saco</label>
+            <select id="ccBag">
+              <option value="50">50 kg</option>
+              <option value="40">40 kg</option>
+              <option value="25">25 kg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ccWaste">Perda para entulho (%)</label>
+            <input type="number" id="ccWaste" inputmode="numeric" min="0" max="30" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="field" id="ccCustomWrap" hidden>
+          <span class="label">Seu traço, por volume</span>
+          <div class="row" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <input type="number" id="ccR1" inputmode="decimal" min="0" step="any" value="1" aria-label="Partes de cimento">
+            <input type="number" id="ccR2" inputmode="decimal" min="0" step="any" value="2" aria-label="Partes de areia">
+            <input type="number" id="ccR3" inputmode="decimal" min="0" step="any" value="4" aria-label="Partes de brita 1">
+          </div>
+        </div>
+
+        <details>
+          <summary>Fator de volume seco e água</summary>
+          <div class="row" style="margin-top:10px">
+            <div class="field">
+              <label for="ccDry">Fator de volume seco</label>
+              <input type="number" id="ccDry" inputmode="decimal" min="1" max="2" step="any" value="1.54">
+              <div class="hint">1,54 para concreto, 1,33 para argamassa. Algumas obras usam 1,52 ou 1,57; altere se o seu fornecedor indicar outro valor.</div>
+            </div>
+          </div>
+          <p class="tiny">A água é mostrada na proporção de 0,5 kg por kg de cimento. Um traço mais seco é mais resistente e mais difícil de aplicar; um traço mais úmido é mais fraco e encolhe mais.</p>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="cc-res-h">
+        <h2 id="cc-res-h">O pedido</h2>
+        <div class="result">
+          <span class="tiny">Sacos de cimento para comprar</span>
+          <div class="bignum" id="ccBags">—</div>
+          <div class="line"><span>Arredondado para cima, perda inclusa</span><b id="ccBagKgNote">50 kg</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Cimento</div><div class="v" id="ccCement">—</div></div>
+          <div class="stat"><div class="k">Areia</div><div class="v" id="ccSand">—</div></div>
+          <div class="stat" id="ccAggStat"><div class="k">Brita 1</div><div class="v" id="ccAgg">—</div></div>
+          <div class="stat"><div class="k">Água</div><div class="v" id="ccWater">—</div></div>
+        </div>
+        <p class="tiny" id="ccVolNote" style="margin-top:12px"></p>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="ccCopy" type="button">Copiar o pedido</button>
+        </div>
+        <p class="tiny" id="ccStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+        <p class="tiny" style="margin-top:14px">Areia e brita 1 são volumes soltos, então um fornecedor que vende por tonelada precisa da densidade do próprio pátio: a areia seca tem cerca de 1.600 kg por m³, e a brita 1, 1.500 kg por m³.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="cc-how">
+    <h2 id="cc-how">Como os números são calculados</h2>
+    <p>O cálculo é feito em três etapas, todas exibidas aqui para você conferir com os números do seu fornecedor. O volume da obra é o concreto acabado no local. O material seco é esse volume multiplicado por 1,54, porque a areia solta, o cimento e a brita 1 contêm ar que a água e a compactação eliminam. A fatia de cimento do material seco é uma parte do total, e o cimento pesa cerca de 1.440 kg por metro cúbico solto.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Volume seco</b> = volume acabado × 1,54 para concreto, × 1,33 para argamassa</li>
+      <li><b>Cimento</b> = volume seco × 1 ÷ (partes de cimento + areia + brita 1) × 1.440 kg</li>
+      <li><b>Sacos</b> = peso do cimento ÷ tamanho do saco, arredondado para cima para o próximo saco inteiro</li>
+    </ul>
+    <p>Considere uma laje de 4 m por 3 m com 100 mm de espessura. Isso dá 1,2 m³ de concreto. No M20, que é 1 : 1.5 : 3, o volume seco é 1,85 m³, a fatia de cimento é 0,34 m³, e isso pesa 484 kg: dez sacos de 50 kg. A mesma fornada precisa de 0,50 m³ de areia e 1,01 m³ de brita 1, o que explica por que uma laje é principalmente um pedido de areia e brita 1 com alguns sacos por cima.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>De onde vêm os números</b><br>
+      <span>1,54 e 1,33 são fatores de obra, não constantes da natureza: eles seguem os vazios do material solto, que variam um pouco conforme a granulação e a umidade. 1.440 kg/m³ é a massa específica aparente solta usual do cimento Portland, então um saco de 50 kg equivale a cerca de 0,0347 m³. Os números publicados para um metro cúbico de M20 variam de 7,3 a 8,1 sacos de 50 kg dependendo do método, por isso esta página permite alterar o fator de volume seco e mostra o peso do cimento ao lado da quantidade de sacos.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-tables">
+    <h2 id="cc-tables">Sacos de cimento por metro cúbico</h2>
+    <p>Um metro cúbico de concreto acabado, antes de adicionar qualquer perda. A contagem de sacos é arredondada para cima, pois o saco é comprado inteiro.</p>
+    <div class="tablewrap">
+      <table class="qty" id="ccTable">
+        <caption>Cimento e sacos para um metro cúbico de cada traço nominal</caption>
+        <thead>
+          <tr>
+            <th scope="col">Classe</th>
+            <th scope="col">Traço</th>
+            <th scope="col">Cimento</th>
+            <th scope="col">Sacos de 50 kg</th>
+            <th scope="col">Sacos de 40 kg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>1 : 5 : 10</td><td>139 kg</td><td>3</td><td>4</td></tr>
+          <tr><td>M7.5</td><td>1 : 4 : 8</td><td>171 kg</td><td>4</td><td>5</td></tr>
+          <tr><td>M10</td><td>1 : 3 : 6</td><td>222 kg</td><td>5</td><td>6</td></tr>
+          <tr><td>M15</td><td>1 : 2 : 4</td><td>317 kg</td><td>7</td><td>8</td></tr>
+          <tr><td>M20</td><td>1 : 1.5 : 3</td><td>403 kg</td><td>9</td><td>11</td></tr>
+          <tr><td>M25</td><td>1 : 1 : 2</td><td>554 kg</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tablewrap" style="margin-top:14px">
+      <table class="qty" id="ccSandTable">
+        <caption>Areia e brita 1 para um metro cúbico dos mesmos traços</caption>
+        <thead>
+          <tr>
+            <th scope="col">Classe</th>
+            <th scope="col">Areia (m³)</th>
+            <th scope="col">Brita 1 (m³)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>0,48</td><td>0,96</td></tr>
+          <tr><td>M7.5</td><td>0,47</td><td>0,95</td></tr>
+          <tr><td>M10</td><td>0,46</td><td>0,92</td></tr>
+          <tr><td>M15</td><td>0,44</td><td>0,88</td></tr>
+          <tr><td>M20</td><td>0,42</td><td>0,84</td></tr>
+          <tr><td>M25</td><td>0,39</td><td>0,77</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny">Trabalhando a 1.440 kg por metro cúbico de cimento solto e com fator de volume seco de 1,54. Para reboco e alvenaria, a mesma tabela não se aplica: use a aba Reboco, onde o traço de argamassa não leva brita 1 e o fator de volume seco é 1,33.</p>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-order">
+    <h2 id="cc-order">Antes de pedir</h2>
+    <ul>
+      <li><b>Meça a forma, não o projeto.</b> Uma forma que acabe com 4,2 m de comprimento em vez de 4,0 m consome 5% mais concreto.</li>
+      <li><b>Peça os sacos em quantidades inteiras.</b> A contagem nesta página já é arredondada para cima, então não arredonde novamente na loja para não acabar com um palete que você não consegue usar.</li>
+      <li><b>Confira o peso do saco no local onde você comprar.</b> 50 kg é o padrão na maior parte da Ásia e da África, 40 kg nas Filipinas, 25 kg em muitas lojas de material de construção pequenas. O peso do cimento é o mesmo em qualquer caso.</li>
+      <li><b>Areia e brita 1 são vendidas por volume ou por peso.</b> Uma carga de caminhão basculante raramente corresponde aos metros cúbicos que o motorista afirma, então combine a medição antes de descarregar.</li>
+      <li><b>O cimento se mantém fresco por cerca de três meses.</b> Armazenado longe do chão e protegido da chuva, ele dura; em um canto úmido, ele empelota e perde resistência. Compre para esta fornada, não para a casa inteira.</li>
+      <li><b>Não adicione água para render o traço.</b> Um traço mais úmido se espalha mais facilmente e resulta mais fraco. Se o traço estiver rígido, adicione água em pequenas quantidades e desconte da água da tabela.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="cc-faq">
+    <h2 id="cc-faq">Dúvidas sobre cimento</h2>
+    <details><summary>Quantos sacos de 50 kg de cimento cabem em um metro cúbico de concreto?</summary><p>Isso depende do traço. Em um traço 1:1.5:3 (M20), um metro cúbico de concreto pronto leva 403 kg de cimento, o que dá 8,06 sacos de 50 kg, então compre 9. Um traço mais magro usa menos: 1:3:6 (M10) leva 222 kg, cerca de 5 sacos. Um metro cúbico de argamassa para reboco ou alvenaria usa bem menos cimento do que um metro cúbico de concreto.</p></details>
+    <details><summary>Por que um metro cúbico precisa de 1,54 metros cúbicos de material seco?</summary><p>Cimento solto, areia e brita estão cheios de ar. Misturar com água e compactar fecha esses vazios, então o concreto pronto ocupa menos espaço do que as pilhas secas separadas ocupavam. A prática de obra usa 1,54 para concreto e 1,33 para argamassa de cimento e areia; a ferramenta mostra e usa o fator de volume seco adequado para o serviço.</p></details>
+    <details><summary>Sacos de 40 kg mudam o resultado?</summary><p>O peso do cimento continua o mesmo; apenas a quantidade de sacos muda. 403 kg são 9 sacos de 50 kg, 11 sacos de 40 kg ou 17 sacos de 25 kg. Altere o tamanho do saco na tela e a contagem se ajusta, pois os sacos são comprados inteiros.</p></details>
+    <details><summary>Quanta água vai na mistura?</summary><p>Uma relação água/cimento de cerca de 0,5 em peso é o ponto de partida habitual: 403 kg de cimento com aproximadamente 200 litros. A norma limita o M20 a 30 litros por saco de 50 kg, o que dá uma razão de 0,6. Água extra facilita espalhar a mistura e a deixa visivelmente mais fraca, então adicione-a na betoneira, não na pilha.</p></details>
+    <details><summary>Quantos sacos para uma laje de 10 ft por 10 ft, com 4 inches de espessura?</summary><p>Essa laje tem 0,94 metros cúbicos de concreto. No M20, ela precisa de 381 kg de cimento, logo 8 sacos de 50 kg, com cerca de 0,40 metros cúbicos de areia e 0,79 metros cúbicos de brita 1 antes de adicionar qualquer perda.</p></details>
+    <details><summary>Devo pedir material a mais por causa da perda?</summary><p>Sim. Cinco por cento cobrem desperdício, uma base irregular e a argamassa que sobra na betoneira; dez por cento é mais seguro para mistura manual, terreno acidentado ou uma laje grande lançada em várias etapas. Os sacos são vendidos inteiros, então a contagem de sacos já arredonda para cima.</p></details>
+    <details><summary>Um traço nominal é suficiente para uma laje estrutural?</summary><p>Traços nominais até M20 são aceitos para trabalhos comuns em muitas normas. Pilares, vigas e qualquer elemento projetado por um engenheiro devem seguir o traço do projeto no desenho, definido por ensaios e não por proporção de volume. Esta página faz a aritmética, não a engenharia: confira o projeto antes de concretar.</p></details>
+    <details><summary>Minhas medições são enviadas para algum lugar?</summary><p>Não. A calculadora roda dentro desta aba do navegador, não faz nenhuma requisição de rede e não armazena nada. Feche a aba e os números desaparecem.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="cc-more">
+    <h2 id="cc-more">Mais ferramentas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de Margem e Desconto</h3>
+        <p>Confira quanto custam os materiais e o que um desconto de 10% deixa.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Criador de Faturas</h3>
+        <p>Coloque os sacos, a areia e a mão de obra em uma fatura que o cliente possa imprimir.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequenas ferramentas de navegador. Nada é enviado, nunca.</p>
+      </div>
+      <div>
+        <h4>Ferramentas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compressor de Imagem</a></li>
+          <li><a href="../invoice-maker.html">Criador de Faturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de Margem e Desconto</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de Empréstimo</a></li>
+          <li><a href="../qr-code-generator.html">Gerador de Código QR</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de Cimento</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">Sobre</a></li>
+          <li><a href="../privacy.html">Privacidade</a></li>
+          <li><a href="../disclaimer.html">Avisos legais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada arquivo permanece no seu dispositivo. Sem cookies, sem análises, sem contas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

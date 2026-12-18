@@ -37,7 +37,7 @@
   function fillCurrencies() {
     var box = $("#lcCurrency"), html = "";
     KLCurrency.list.forEach(function (c) {
-      html += '<option value="' + c.c + '"' + (c.c === "USD" ? " selected" : "") + ">" +
+      html += '<option value="' + c.c + '"' + (c.c === KLui.defaultCurrency() ? " selected" : "") + ">" +
         c.c + " " + KLui.esc(c.s) + "</option>";
     });
     box.innerHTML = html;

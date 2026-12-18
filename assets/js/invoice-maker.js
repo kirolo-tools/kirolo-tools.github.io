@@ -63,7 +63,7 @@
 
   function render() {
     var f = readForm();
-    var code = f.currency || "USD";
+    var code = f.currency || KLui.defaultCurrency();
     var calc = KLinv.compute(f.items, {
       currency: code,
       discountType: f.discountType,
@@ -163,11 +163,12 @@
       }
       if (!draft.invDate) $("#invDate").value = today;
       if (!draft.dueDate) $("#dueDate").value = KLui.addDaysISO(today, 14);
-      if (!draft.currency) currencyEl.value = "USD";
+      if (!draft.currency) currencyEl.value = KLui.defaultCurrency();
     } else {
       $("#invDate").value = today;
       $("#dueDate").value = KLui.addDaysISO(today, 14);
       $("#invNumber").value = nextNumber(today);
+      currencyEl.value = KLui.defaultCurrency();
     }
     if (!$("#invNumber").value) $("#invNumber").value = nextNumber($("#invDate").value);
     render();
@@ -279,7 +280,7 @@
     $("#invDate").value = today;
     $("#dueDate").value = KLui.addDaysISO(today, 14);
     $("#invNumber").value = nextNumber(today);
-    currencyEl.value = "USD";
+    currencyEl.value = KLui.defaultCurrency();
     render();
     KLui.setStatus(statusEl, t("inv.cleared", "Cleared. Nothing is saved on this device."), "ok");
   });

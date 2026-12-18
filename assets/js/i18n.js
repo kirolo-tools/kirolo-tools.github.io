@@ -5,8 +5,8 @@
  * the English text already in the HTML whenever a key is missing. */
 (function (w, d) {
   "use strict";
-  var LOCALES = { en: "English" };
-  var COMING = { es: "Español", id: "Bahasa Indonesia", pt: "Português" };
+  var LOCALES = { en: "English", es: "Español", pt: "Português" };
+  var COMING = {};
   var DEFAULT = "en";
   var STORE = "kl.lang";
   var dicts = {};

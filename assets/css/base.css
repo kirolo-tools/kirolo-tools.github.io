@@ -103,7 +103,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
 .site-footer .legal{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--ink-3);font-size:.8rem}
 
 /* hero */
-.hero{padding:36px 0 8px}
+.hero{padding-top:36px;padding-bottom:8px}
 .hero h1{font-size:2.05rem;margin-bottom:.35em}
 .hero .lede{font-size:1.05rem;color:var(--ink-2);max-width:36em}
 .eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent-soft);padding:5px 10px;border-radius:999px;margin-bottom:14px}

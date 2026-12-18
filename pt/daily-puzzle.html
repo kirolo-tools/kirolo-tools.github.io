@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Grid — um quebra-cabeça numérico de um minuto todos os dias | Kitolo</title>
+<meta name="description" content="Um novo quebra-cabeça de números 4x4 à meia-noite UTC. Escolha um número de cada linha e coluna para somar o alvo. Um minuto, gratuito, sem cadastro.">
+<link rel="canonical" href="https://kirolo-tools.github.io/pt/daily-puzzle.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Daily Grid — um quebra-cabeça numérico de um minuto todos os dias">
+<meta property="og:description" content="Quatro números, um minuto, uma nova grade por dia. Escolha um de cada linha e coluna para atingir o alvo.">
+<meta property="og:url" content="https://kirolo-tools.github.io/pt/daily-puzzle.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daily Grid — um quebra-cabeça numérico de um minuto todos os dias">
+<meta name="twitter:description" content="Quatro números, um minuto, uma nova grade por dia. O mesmo quebra-cabeça para todos, sem cadastro.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="pt";</script>
+<script>window.KL_CURRENCY="BRL";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/pt.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/grid.js" defer></script>
+<script src="../assets/js/daily-grid.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Daily Grid","url":"https://kirolo-tools.github.io/pt/daily-puzzle.html","applicationCategory":"GameApplication","operatingSystem":"Qualquer (navegador web)","browserRequirements":"Requer JavaScript","inLanguage":"pt","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Uma nova grade de números todos os dias à meia-noite UTC","O mesmo quebra-cabeça para cada visitante","Quatro conferências por grade","Resultado em emoji para copiar e compartilhar"],"description":"Um pequeno quebra-cabeça lógico diário: escolha um número de cada linha e cada coluna de uma grade 4x4 para que os quatro números somem o alvo. Gerado no navegador a partir da data, com uma única resposta.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/pt/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Como jogar Daily Grid","description":"Escolha um número de cada linha e cada coluna da grade 4x4 para que os quatro números somem o alvo.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Qualquer navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Leia o alvo","text":"O número no canto superior direito é o total que seus quatro números devem alcançar.","url":"https://kirolo-tools.github.io/pt/daily-puzzle.html"},{"@type":"HowToStep","position":2,"name":"Escolha um número em cada linha","text":"Toque em um número para escolhê-lo. Toque nele novamente para retirá-lo. Um número por linha e nenhuma escolha repetida da mesma coluna.","url":"https://kirolo-tools.github.io/pt/daily-puzzle.html"},{"@type":"HowToStep","position":3,"name":"Confira seu total","text":"Seu total acumulado é exibido abaixo da grade. Quando corresponder ao alvo, aperte Conferir.","url":"https://kirolo-tools.github.io/pt/daily-puzzle.html"},{"@type":"HowToStep","position":4,"name":"Compartilhe o resultado","text":"Depois que a grade for resolvida ou suas quatro conferências acabarem, copie o resultado em emoji e cole em um chat ou postagem.","url":"https://kirolo-tools.github.io/pt/daily-puzzle.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Existe realmente apenas uma resposta?","acceptedAnswer":{"@type":"Answer","text":"Sim. Uma grade é usada apenas se exatamente um dos 24 arranjos possíveis de um número por linha e coluna atingir o alvo. Tabuleiros com duas respostas são descartados antes que alguém os veja."}},{"@type":"Question","name":"Quando um novo quebra-cabeça aparece?","acceptedAnswer":{"@type":"Answer","text":"Todos os dias às 00:00 UTC, o mesmo momento para todo visitante: 21h em Brasília, 8h em Manila e 1h em Lagos."}},{"@type":"Question","name":"Preciso de uma conta e é gratuito?","acceptedAnswer":{"@type":"Answer","text":"Sem conta, sem cadastro e sem pagamento. A grade roda inteiramente dentro da página, portanto não há nada para se registrar e nada para cancelar."}},{"@type":"Question","name":"Posso jogar uma grade anterior?","acceptedAnswer":{"@type":"Answer","text":"Ainda não. Manter uma grade ativa por vez é o que mantém a página com poucos quilobytes. Um arquivo é possível se pessoas suficientes pedirem através do formulário de feedback na página Sobre."}},{"@type":"Question","name":"O que significam os quadrados no resultado copiado?","acceptedAnswer":{"@type":"Answer","text":"Há um quadrado por conferência, na ordem em que você as jogou. Um quadrado verde significa que a linha estava certa, um quadrado escuro significa que não estava. O número ao lado do nome da grade indica quantas conferências você usou, ou X se acabaram."}},{"@type":"Question","name":"A dificuldade muda de um dia para o outro?","acceptedAnswer":{"@type":"Answer","text":"Um pouco. As regras nunca mudam, mas cada tabuleiro é construído do zero, então alguns dias se encaixam mais rápido que outros. Cada grade foi desenhada para levar cerca de um minuto."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Daily Grid","item":"https://kirolo-tools.github.io/pt/daily-puzzle.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Início do Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Início">
+      <a href="../index.html#tools">Ferramentas</a>
+      <a href="../daily-puzzle.html" aria-current="page">Diário</a>
+      <a href="../about.html">Sobre</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../daily-puzzle.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/daily-puzzle.html" hreflang="es" lang="es">ES</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Ferramentas</a> / <span>Daily Grid</span></p>
+    <h1>Daily Grid</h1>
+    <p>Quatro números, um minuto e uma grade nova todos os dias à meia-noite UTC. Escolha um número de cada linha e de cada coluna para que eles somem o alvo.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div>
+        <section class="panel" aria-labelledby="today-h">
+          <div class="grid-top">
+            <div>
+              <p class="eyebrow" id="gridDay">A grade de hoje</p>
+              <h2 class="grid-date" id="today-h"><span id="gridDate">—</span></h2>
+            </div>
+            <p class="target"><span>Alvo</span><b id="gridTarget">—</b></p>
+          </div>
+
+          <div class="board-head" aria-hidden="true"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          <div class="board" id="board" role="group" aria-label="Grade de hoje"></div>
+          <noscript><p class="note">Daily Grid precisa de JavaScript. Como toda ferramenta Kitolo, roda inteiramente nesta página.</p></noscript>
+
+          <p class="grid-total" id="gridTotal" aria-live="polite"></p>
+          <div class="btn-row">
+            <button type="button" id="checkBtn" class="btn btn-primary" disabled>Conferir</button>
+            <button type="button" id="clearBtn" class="btn btn-ghost">Limpar escolhas</button>
+            <span class="tiny" id="gridTries"></span>
+          </div>
+          <p class="grid-msg" id="gridMsg" role="status" aria-live="polite"></p>
+          <p class="tiny grid-stats" id="gridStats" hidden></p>
+        </section>
+
+        <section class="panel result-panel" id="resultPanel" hidden aria-labelledby="result-h">
+          <h2 id="result-h">Seu resultado</h2>
+          <p class="grid-msg" id="resultLine"></p>
+          <pre class="share" id="shareBlock" aria-label="Resultado compartilhável"></pre>
+          <div class="btn-row">
+            <button type="button" id="copyBtn" class="btn btn-primary">Copiar resultado</button>
+            <span class="tiny" id="copyNote" aria-live="polite"></span>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel">
+        <h2>Como jogar</h2>
+        <ol class="rules">
+          <li>Escolha um número de cada linha. Toque em um número novamente para removê-lo.</li>
+          <li>Nenhuma escolha pode ficar na mesma coluna. Escolher uma coluna que você já usou move sua escolha anterior para a nova linha.</li>
+          <li>Seus quatro números devem somar o alvo mostrado no topo.</li>
+          <li>Você tem quatro tentativas. Cada uma diz quantas linhas estão corretas e quanto seu total está distante.</li>
+          <li>Termine e copie o resultado em emoji — a mesma grade está esperando por todo mundo hoje.</li>
+        </ol>
+        <p class="note">Uma grade por dia, idêntica para todo visitante. Uma nova abre às 00:00 UTC, ou seja, 21h em Brasília.</p>
+      </aside>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="about-grid">
+    <h2 id="about-grid">Uma grade, uma resposta, todos os dias</h2>
+    <p>Cada Daily Grid é gerada apenas a partir da data, dentro do seu navegador. Nenhum servidor seleciona o quebra-cabeça, nenhuma lista de grades precisa ser mantida, e dois visitantes não podem ver grades diferentes. A página monta um tabuleiro 4×4 de números de dois dígitos e o mantém apenas se exatamente uma combinação de um por linha e um por coluna atingir o alvo — então cada grade publicada tem uma resposta única, e a página pode mostrar isso sem consultar ninguém.</p>
+    <p>Por causa disso, o quebra-cabeça funciona depois que a página carrega, mesmo offline. Suas escolhas, suas tentativas e sua sequência são guardadas no armazenamento local deste navegador e em nenhum outro lugar; não há nada para entrar e nada para enviar.</p>
+
+    <h2>Por que números em vez de palavras</h2>
+    <p>Palavras precisam de um dicionário e de um idioma, e uma resposta de cinco letras em inglês é uma barreira para a maior parte do mundo. Números viajam: 48 é 48 em Seul, São Paulo e Nairóbi. Uma grade 4×4 é pequena o suficiente para terminar enquanto a água ferve, e a regra de linha e coluna dá a ela o tempero certo para ser um quebra-cabeça em vez de uma soma.</p>
+
+    <h2>Duas coisas que ajudam</h2>
+    <ul class="prose-list">
+      <li>Trabalhe com as lacunas, não com os números. Some suas quatro escolhas e veja a distância até o alvo — um intervalo pequeno geralmente significa que apenas uma linha está errada, e não todas as quatro.</li>
+      <li>Após uma conferência, deixe as linhas verdes em paz. Apenas as linhas que você precisa mover merecem atenção, o que geralmente deixa dois ou três candidatos em cada uma.</li>
+    </ul>
+
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Existe realmente apenas uma resposta?</summary>
+        <p>Sim. Uma grade é usada apenas se exatamente um dos 24 arranjos possíveis de um número por linha e coluna atingir o alvo. Tabuleiros com duas respostas são descartados antes que alguém os veja.</p>
+      </details>
+      <details>
+        <summary>Quando um novo quebra-cabeça aparece?</summary>
+        <p>Todos os dias às 00:00 UTC, o mesmo momento para todo visitante: 21h em Brasília, 8h em Manila e 1h em Lagos.</p>
+      </details>
+      <details>
+        <summary>Preciso de uma conta e é gratuito?</summary>
+        <p>Sem conta, sem cadastro e sem pagamento. A grade roda inteiramente dentro da página, portanto não há nada para se registrar e nada para cancelar.</p>
+      </details>
+      <details>
+        <summary>Posso jogar uma grade anterior?</summary>
+        <p>Ainda não. Manter uma grade ativa por vez é o que mantém a página com poucos quilobytes. Um arquivo é possível se pessoas suficientes pedirem através do formulário de feedback na <a href="../about.html">página Sobre</a>.</p>
+      </details>
+      <details>
+        <summary>O que significam os quadrados no resultado copiado?</summary>
+        <p>Há um quadrado por conferência, na ordem em que você as jogou. Um quadrado verde significa que a linha estava certa, um quadrado escuro significa que não estava. O número ao lado do nome da grade indica quantas conferências você usou, ou X se acabaram.</p>
+      </details>
+      <details>
+        <summary>A dificuldade muda de um dia para o outro?</summary>
+        <p>Um pouco. As regras nunca mudam, mas cada tabuleiro é construído do zero, então alguns dias se encaixam mais rápido que outros. Cada grade foi desenhada para levar cerca de um minuto.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequenas ferramentas de navegador. Nada é enviado, nunca.</p>
+      </div>
+      <div>
+        <h4>Ferramentas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compressor de Imagem</a></li>
+          <li><a href="../invoice-maker.html">Criador de Faturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de Margem e Desconto</a></li>
+          <li><a href="../qr-code-generator.html">Gerador de Código QR</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de Empréstimo</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de Cimento</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">Sobre</a></li>
+          <li><a href="../privacy.html">Privacidade</a></li>
+          <li><a href="../disclaimer.html">Avisos legais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada arquivo permanece no seu dispositivo. Sem cookies, sem análises, sem contas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

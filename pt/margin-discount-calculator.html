@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de margem, markup, desconto, imposto e gorjeta | Kitolo</title>
+<meta name="description" content="Calcule margem e markup a partir de custo e preço, preço após desconto, imposto nos dois sentidos ou divisão de conta com gorjeta. Gratuito e instantâneo no seu navegador.">
+<link rel="canonical" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de Margem, Markup, Desconto, Imposto e Gorjeta">
+<meta property="og:description" content="Insira custo e preço, obtenha margem e markup. Descontos, imposto nos dois sentidos, divisão de gorjetas. Instantâneo e gratuito.">
+<meta property="og:url" content="https://kirolo-tools.github.io/pt/margin-discount-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de Margem, Markup, Desconto, Imposto e Gorjeta">
+<meta name="twitter:description" content="Margem, markup, descontos, imposto e gorjetas — instantâneo, no navegador.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="pt";</script>
+<script>window.KL_CURRENCY="BRL";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/pt.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/margin.js" defer></script>
+<script src="../assets/js/margin-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de Margem, Desconto, Imposto e Gorjeta","url":"https://kirolo-tools.github.io/pt/margin-discount-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Qualquer (navegador web)","browserRequirements":"Requer JavaScript","inLanguage":"pt","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Margem e markup a partir de custo e preço","Preço necessário para uma margem desejada","Desconto simples e duplo","Imposto adicionado ou removido","Gorjeta e divisão de conta"],"description":"Uma calculadora de comércio para margem, markup, desconto, imposto e gorjeta. Funciona no navegador sem conta.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/pt/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual é a diferença entre margem e markup?","acceptedAnswer":{"@type":"Answer","text":"A margem compara o lucro com o preço de venda: (preço − custo) ÷ preço. O markup compara o mesmo lucro com o custo: (preço − custo) ÷ custo. Comprar por 80 e vender por 100 resulta em uma margem de 20%, mas um markup de 25%, e é por isso que os dois números nunca coincidem."}},{"@type":"Question","name":"Se eu quiser uma margem de 30%, quanto devo cobrar?","acceptedAnswer":{"@type":"Answer","text":"Divida o custo por 1 menos a margem, ou seja, custo ÷ 0,7. Um custo de 70 exige um preço de 100 para uma margem de 30%. Adicionar 30% ao custo resultaria em apenas 23% de margem."}},{"@type":"Question","name":"Como retiro o imposto de um preço que já o inclui?","acceptedAnswer":{"@type":"Answer","text":"Divida por 1 mais a alíquota. Com um imposto de 20%, 120 ÷ 1,2 = 100 líquido e 20 de imposto. Subtrair 20% de 120 daria incorretamente 96."}},{"@type":"Question","name":"Dois descontos de 20% equivalem a 40% de desconto?","acceptedAnswer":{"@type":"Answer","text":"Não. O segundo desconto aplica-se ao preço já com desconto, portanto dois descontos de 20% totalizam 36% de desconto (0,8 × 0,8 = 0,64), e não 40%."}},{"@type":"Question","name":"A gorjeta deve ser calculada antes ou depois do imposto?","acceptedAnswer":{"@type":"Answer","text":"Ambas as formas são aceitas, mas, onde o imposto é alto, calcular a gorjeta sobre o valor sem imposto costuma ser considerado mais justo. Esta calculadora calcula a gorjeta sobre o valor inserido, então insira o valor sem imposto se preferir assim."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Calculadora de Margem e Desconto","item":"https://kirolo-tools.github.io/pt/margin-discount-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Início do Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Início">
+      <a href="../index.html#tools">Ferramentas</a>
+      <a href="../daily-puzzle.html">Diário</a>
+      <a href="../about.html">Sobre</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../margin-discount-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/margin-discount-calculator.html" hreflang="es" lang="es">ES</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Ferramentas</a> / <span>Calculadora de Margem e Desconto</span></p>
+    <h1>Calculadora de Margem, Desconto e Imposto</h1>
+    <p>As quatro contas que um comércio faz todo dia: quanto um preço rende para você, quanto uma venda realmente custa, o que o imposto faz com ela e quanto cada pessoa deve na mesa.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Tipo de calculadora">
+          <button role="tab" id="tab-margin" aria-controls="panel-margin" aria-selected="true">Margem</button>
+          <button role="tab" id="tab-discount" aria-controls="panel-discount" aria-selected="false" tabindex="-1">Desconto</button>
+          <button role="tab" id="tab-vat" aria-controls="panel-vat" aria-selected="false" tabindex="-1">Imposto</button>
+          <button role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1">Gorjeta</button>
+        </div>
+
+        <section id="panel-margin" class="tabpanel" role="tabpanel" aria-labelledby="tab-margin">
+          <h2>Quanto este preço rende?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="mCost">Seu custo por unidade</label>
+              <input type="number" id="mCost" inputmode="decimal" min="0" step="any" value="80">
+            </div>
+            <div class="field">
+              <label for="mPrice">Seu preço de venda</label>
+              <input type="number" id="mPrice" inputmode="decimal" min="0" step="any" value="100">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Lucro por unidade</span><b id="mProfit">20</b></div>
+            <div class="line"><span>Margem</span><b id="mMargin">20.00%</b></div>
+            <div class="line"><span>Markup</span><b id="mMarkup">25.00%</b></div>
+            <div class="line total"><span>Lucro em 10 unidades</span><b id="mTen">200</b></div>
+          </div>
+          <p class="tiny">A margem é o lucro sobre o preço de venda; o markup é o mesmo lucro sobre o custo. Eles nunca coincidem, e é aí que começam os erros de precificação.</p>
+
+          <h3 style="margin-top:20px">Preço para uma margem alvo</h3>
+          <div class="row">
+            <div class="field">
+              <label for="mTarget">Margem desejada %</label>
+              <input type="number" id="mTarget" inputmode="decimal" min="0" max="99" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="mFixed">Custos fixos mensais <span class="tiny">(opcional)</span></label>
+              <input type="number" id="mFixed" inputmode="decimal" min="0" step="any" value="0" placeholder="aluguel, energia, salários">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Vender por</span><b id="mTargetPrice">–</b></div>
+            <div class="line"><span>Lucro por unidade</span><b id="mTargetProfit">–</b></div>
+            <div class="line" id="mBreakRow" style="display:none"><span>Unidades para cobrir custos fixos</span><b id="mBreak">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-discount" class="tabpanel" role="tabpanel" aria-labelledby="tab-discount" hidden>
+          <h2>Quanto sobra com um desconto?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="dPrice">Preço original</label>
+              <input type="number" id="dPrice" inputmode="decimal" min="0" step="any" value="250">
+            </div>
+            <div class="field">
+              <label for="dPct">Desconto %</label>
+              <input type="number" id="dPct" inputmode="decimal" min="0" max="100" step="any" value="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dPct2">Segundo desconto % <span class="tiny">(opcional, aplicado após o primeiro)</span></label>
+            <input type="number" id="dPct2" inputmode="decimal" min="0" max="100" step="any" value="0">
+          </div>
+          <div class="result">
+            <div class="line"><span>Você economiza</span><b id="dSave">37,50</b></div>
+            <div class="line"><span>Desconto total</span><b id="dOff">15.00%</b></div>
+            <div class="line total"><span>O cliente paga</span><b id="dFinal">212,50</b></div>
+          </div>
+          <p class="tiny">Dois descontos de 20% equivalem a 36% de desconto, não 40%: o segundo incide sobre o preço já reduzido.</p>
+
+          <h3 style="margin-top:20px">Calcular de trás para frente</h3>
+          <div class="row">
+            <div class="field">
+              <label for="rFinal">Preço pago</label>
+              <input type="number" id="rFinal" inputmode="decimal" min="0" step="any" value="85">
+            </div>
+            <div class="field">
+              <label for="rPct">Desconto aplicado %</label>
+              <input type="number" id="rPct" inputmode="decimal" min="0" max="99" step="any" value="15">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>O preço original era</span><b id="rOrig">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-vat" class="tabpanel" role="tabpanel" aria-labelledby="tab-vat" hidden>
+          <h2>Adicionar ou remover imposto</h2>
+          <div class="field">
+            <label for="vMode">Qual direção?</label>
+            <select id="vMode">
+              <option value="add">Adicionar imposto a um preço sem imposto (líquido → bruto)</option>
+              <option value="remove">Retirar imposto de um preço que já o inclui (bruto → líquido)</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="vAmount" id="vAmountLabel">Valor sem imposto</label>
+              <input type="number" id="vAmount" inputmode="decimal" min="0" step="any" value="1000">
+            </div>
+            <div class="field">
+              <label for="vRate">Alíquota %</label>
+              <input type="number" id="vRate" inputmode="decimal" min="0" step="any" value="12">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Preço sem imposto</span><b id="vNet">–</b></div>
+            <div class="line"><span>Imposto</span><b id="vTax">–</b></div>
+            <div class="line total"><span>Preço com imposto</span><b id="vGross">–</b></div>
+          </div>
+          <p class="tiny">Para remover o imposto, divida por 1 + alíquota. Com um imposto de 20%, 120 torna-se 100 líquido — não 96.</p>
+        </section>
+
+        <section id="panel-tip" class="tabpanel" role="tabpanel" aria-labelledby="tab-tip" hidden>
+          <h2 id="tip">Dividir a conta</h2>
+          <div class="row">
+            <div class="field">
+              <label for="tBill">Valor da conta</label>
+              <input type="number" id="tBill" inputmode="decimal" min="0" step="any" value="1200">
+            </div>
+            <div class="field">
+              <label for="tPct">Gorjeta %</label>
+              <input type="number" id="tPct" inputmode="decimal" min="0" step="any" value="10">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tPeople">Quantas pessoas?</label>
+            <input type="number" id="tPeople" inputmode="numeric" min="1" step="1" value="4">
+          </div>
+          <div class="result">
+            <div class="line"><span>Gorjeta</span><b id="tTip">–</b></div>
+            <div class="line"><span>Total a pagar</span><b id="tTotal">–</b></div>
+            <div class="line total"><span>Cada pessoa</span><b id="tEach">–</b></div>
+          </div>
+          <p class="tiny">Insira o valor da conta sem imposto se preferir calcular a gorjeta sobre a comida em vez do imposto.</p>
+        </section>
+      </div>
+
+      <section class="panel sticky prose" aria-labelledby="formula-h">
+        <h2 id="formula-h">As fórmulas, de forma simples</h2>
+        <ul style="font-size:.92rem">
+          <li><b>Margem %</b> = (preço − custo) ÷ preço × 100</li>
+          <li><b>Markup %</b> = (preço − custo) ÷ custo × 100</li>
+          <li><b>Preço para uma margem</b> = custo ÷ (1 − margem)</li>
+          <li><b>Após um desconto</b> = preço × (1 − desconto)</li>
+          <li><b>Imposto a remover</b> = bruto ÷ (1 + alíquota)</li>
+        </ul>
+        <div class="callout" style="font-size:.88rem">
+          <b>Uma rápida verificação</b><br>
+          <span>Um markup de 50% é uma margem de 33%. Um markup de 100% é uma margem de 50%. Se alguém promete “50% de lucro” querendo dizer markup, na prática está falando de 33% do preço.</span>
+        </div>
+        <p class="tiny">Os valores são apenas aritméticos — nenhuma regra fiscal, taxa ou conversão de moeda é aplicada.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="mc-tips">
+    <h2 id="mc-tips">Precificando uma pequena loja sem uma planilha</h2>
+    <p>Três números decidem se uma loja sobrevive: quanto custa o item posto na loja, por quanto você o vende e quantas unidades você vende. A calculadora responde aos dois primeiros em um segundo; o terceiro é o seu trabalho no balcão.</p>
+    <ul>
+      <li><b>Custo é o custo total de aquisição.</b> Preço de compra mais frete, alfândega e qualquer embalagem adicionada. Um frete de 10% sobre uma margem de 20% consome metade dela.</li>
+      <li><b>Defina a margem, não o markup.</b> As margens são comparadas com o dinheiro que entra, então elas se somam: 30% + 10% + 5% de despesas gerais deixam 55% do preço para todo o resto.</li>
+      <li><b>Os descontos saem do lucro, não da receita.</b> Um desconto de 15% sobre uma margem de 30% reduz seu lucro pela metade. Verifique a margem antes de imprimir a etiqueta de promoção.</li>
+      <li><b>Conheça sua situação tributária.</b> Se os preços já incluem imposto, o valor bruto não é sua receita; o líquido é. Remover 12% de 1.120 resulta em 1.000, não 985,60.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="mc-faq">
+    <h2 id="mc-faq">Dúvidas sobre a calculadora</h2>
+    <details><summary>Qual é a diferença entre margem e markup?</summary><p>A margem compara o lucro com o preço de venda: (preço − custo) ÷ preço. O markup compara o mesmo lucro com o custo: (preço − custo) ÷ custo. Comprar por 80 e vender por 100 resulta em uma margem de 20%, mas um markup de 25%, e é por isso que os dois números nunca coincidem.</p></details>
+    <details><summary>Se eu quiser uma margem de 30%, quanto devo cobrar?</summary><p>Divida o custo por 1 menos a margem, ou seja, custo ÷ 0,7. Um custo de 70 exige um preço de 100 para uma margem de 30%. Adicionar 30% ao custo resultaria em apenas 23% de margem.</p></details>
+    <details><summary>Como retiro o imposto de um preço que já o inclui?</summary><p>Divida por 1 mais a alíquota. Com um imposto de 20%, 120 ÷ 1,2 = 100 líquido e 20 de imposto. Subtrair 20% de 120 daria incorretamente 96.</p></details>
+    <details><summary>Dois descontos de 20% equivalem a 40% de desconto?</summary><p>Não. O segundo desconto aplica-se ao preço já com desconto, portanto dois descontos de 20% totalizam 36% de desconto (0,8 × 0,8 = 0,64), e não 40%.</p></details>
+    <details><summary>A gorjeta deve ser calculada antes ou depois do imposto?</summary><p>Ambas as formas são aceitas, mas, onde o imposto é alto, calcular a gorjeta sobre o valor sem imposto costuma ser considerado mais justo. Esta calculadora calcula a gorjeta sobre o valor inserido, então insira o valor sem imposto se preferir assim.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="mc-more">
+    <h2 id="mc-more">Mais ferramentas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Criador de Faturas</h3>
+        <p>Transforme o preço que você acabou de calcular em uma fatura que você pode imprimir.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Compressor de Imagem</h3>
+        <p>Comprimir a foto de um produto antes de colocá-la na internet.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequenas ferramentas de navegador. Nada é enviado, nunca.</p>
+      </div>
+      <div>
+        <h4>Ferramentas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compressor de Imagem</a></li>
+          <li><a href="../invoice-maker.html">Criador de Faturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de Margem e Desconto</a></li>
+          <li><a href="../qr-code-generator.html">Gerador de Código QR</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de Empréstimo</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de Cimento</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">Sobre</a></li>
+          <li><a href="../privacy.html">Privacidade</a></li>
+          <li><a href="../disclaimer.html">Avisos legais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada arquivo permanece no seu dispositivo. Sem cookies, sem análises, sem contas.</span></div>
+  </div>
+</footer>
+</body>
+</html>

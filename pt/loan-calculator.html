@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de Empréstimo e Parcelas — Parcela Mensal e Taxa Real | Kitolo</title>
+<meta name="description" content="Veja quanto um empréstimo realmente custa: a parcela mensal, os juros totais, a tabela de amortização completa e a taxa efetiva anual quando há tarifas ou juros flat.">
+<link rel="canonical" href="https://kirolo-tools.github.io/pt/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Calculadora de Empréstimos e Parcelas">
+<meta property="og:description" content="A parcela mensal, os juros totais e a taxa efetiva anual após as tarifas — para qualquer empréstimo com taxa fixa ou plano de parcelamento.">
+<meta property="og:url" content="https://kirolo-tools.github.io/pt/loan-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de Empréstimos e Parcelas">
+<meta name="twitter:description" content="Parcela mensal, juros totais e taxa efetiva anual, calculados no seu navegador.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.sched{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+.sched caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.sched th{text-align:right;font-size:.71rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:6px 5px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.sched td{text-align:right;padding:6px 5px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.sched th:first-child,.sched td:first-child{text-align:left}
+.sched tr:last-child td{border-bottom:0}
+.sched td b{color:var(--ink);font-weight:600}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap.scroll{max-height:360px;overflow-y:auto}
+.tool-shell>.panel{min-width:0}
+@media(max-width:430px){.tabs button{font-size:.79rem;padding:8px 9px}}
+</style>
+<script>window.KL_LOCALE="pt";</script>
+<script>window.KL_CURRENCY="BRL";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/pt.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/currency.js" defer></script>
+<script src="../assets/js/lib/loan.js" defer></script>
+<script src="../assets/js/loan-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de Empréstimo e Parcelas","url":"https://kirolo-tools.github.io/pt/loan-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Qualquer (navegador web)","browserRequirements":"Requer JavaScript","inLanguage":"pt","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Parcela mensal para empréstimo com juros sobre o saldo devedor ou juros flat","Juros totais, tarifas e o total pago","Tabelas ano a ano e parcela a parcela","Taxa efetiva anual com as tarifas incluídas","Amortização extra mensal e a economia de juros"],"description":"Calcule a parcela mensal e os juros totais de um empréstimo ou plano de parcelamento, e veja o impacto de tarifas ou juros flat na taxa efetiva anual.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/pt/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como a parcela mensal é calculada?","acceptedAnswer":{"@type":"Answer","text":"Em um empréstimo com juros sobre o saldo devedor (Tabela Price), a parcela é fixada para que o saldo chegue a zero no último mês. A cada mês, o credor cobra juros sobre o que ainda é devido e o restante do pagamento reduz o saldo, por isso os pagamentos iniciais são majoritariamente de juros e os posteriores, de principal. A fórmula é valor × taxa mensal ÷ (1 − (1 + taxa mensal) elevado à potência de menos o número de meses)."}},{"@type":"Question","name":"Qual é a diferença entre juros flat e juros sobre o saldo devedor?","acceptedAnswer":{"@type":"Answer","text":"Um empréstimo com juros flat cobra juros sobre o valor integral durante todo o prazo, mesmo enquanto você o devolve, e depois distribui o total uniformemente entre as parcelas. Um empréstimo com juros sobre o saldo devedor cobra juros apenas sobre o que ainda é devido. Com a mesma taxa divulgada, o empréstimo flat custa muito mais: 12% ao ano flat em dois anos resulta em cerca de 24% ao ano em termos reais."}},{"@type":"Question","name":"Por que a taxa efetiva anual é maior do que a taxa que me informaram?","acceptedAnswer":{"@type":"Answer","text":"Por dois motivos. Uma tarifa cobrada no início significa que você recebe menos do que o valor sobre o qual incidem os juros, e os juros flat cobram sobre dinheiro que você já devolveu. O valor nesta página inclui ambos e capitaliza o custo mensal ao longo de um ano, permitindo compará-lo com qualquer outra oferta."}},{"@type":"Question","name":"Um prazo maior torna o empréstimo mais barato?","acceptedAnswer":{"@type":"Answer","text":"Não — a parcela fica menor, mas o empréstimo sai mais caro. 100.000 a 12% ao ano custam 4.707 por mês em dois anos e 12.976 em juros. Em cinco anos, a parcela cai para 2.224, mas os juros sobem para 33.467. Escolha o menor prazo cuja parcela você ainda consiga pagar confortavelmente."}},{"@type":"Question","name":"O que acontece se eu pagar um pouco a mais a cada mês?","acceptedAnswer":{"@type":"Answer","text":"Cada valor extra abate o saldo devedor, de modo que os juros cobrados no mês seguinte também ficam menores. Em um empréstimo de três anos, adicionar 10% à parcela costuma quitar o saldo alguns meses antes. Verifique primeiro os termos de quitação antecipada: alguns credores cobram taxa ou mantêm juros que já foram faturados."}},{"@type":"Question","name":"Isso funciona para financiamento imobiliário, financiamento de veículos ou empréstimo consignado?","acceptedAnswer":{"@type":"Answer","text":"Sim, para qualquer empréstimo com taxa fixa e prazo fixo pago em parcelas iguais. O cálculo não se aplica a taxas variáveis, carência de juros, parcelas balão ou pausa no pagamento; esses casos exigem a tabela do próprio credor."}},{"@type":"Question","name":"As informações do meu empréstimo são enviadas para algum lugar?","acceptedAnswer":{"@type":"Answer","text":"Não. A calculadora roda inteiramente na aba do seu navegador e nada do que você digita fica salvo. Feche a aba e tudo desaparece."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Como calcular a parcela de um empréstimo","description":"Insira o valor, a taxa e o prazo para ver a parcela mensal e o custo total do empréstimo.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Qualquer navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Insira a proposta","text":"Digite o valor emprestado, a taxa de juros anual e o prazo, e informe se os juros incidem sobre o saldo devedor ou são flat.","url":"https://kirolo-tools.github.io/pt/loan-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Adicionar as tarifas","text":"Inclua a tarifa de abertura ou processamento e qualquer encargo mensal, para que a taxa efetiva anual reflita o que você realmente recebe e paga.","url":"https://kirolo-tools.github.io/pt/loan-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Ler a tabela","text":"Confira a tabela de pagamentos, depois teste um valor extra mensal para ver quantos meses e quantos juros você economiza.","url":"https://kirolo-tools.github.io/pt/loan-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Calculadora de Empréstimos e Parcelas","item":"https://kirolo-tools.github.io/pt/loan-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Início do Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Início">
+      <a href="../index.html#tools">Ferramentas</a>
+      <a href="../daily-puzzle.html">Diário</a>
+      <a href="../about.html">Sobre</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../loan-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/loan-calculator.html" hreflang="es" lang="es">ES</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Ferramentas</a> / <span>Calculadora de Empréstimo</span></p>
+    <h1>Calculadora de Empréstimos e Parcelas</h1>
+    <p>Não importa se é empréstimo bancário, consignado ou financiamento de moto. Três números decidem se o negócio é bom: o que você paga a cada mês, quanto paga de juros no total e o que o empréstimo custa de verdade ao longo de um ano.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="lc-form-h">
+        <h2 id="lc-form-h">Seu empréstimo</h2>
+        <div class="row">
+          <div class="field">
+            <label for="lcAmount">Valor emprestado</label>
+            <input type="number" id="lcAmount" inputmode="decimal" min="0" step="any" value="100000">
+          </div>
+          <div class="field">
+            <label for="lcCurrency">Moeda</label>
+            <select id="lcCurrency"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcRate">Taxa de juros (% ao ano)</label>
+            <input type="number" id="lcRate" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div class="field">
+            <span class="label">Prazo</span>
+            <div class="row" style="grid-template-columns:1fr 1.6fr;gap:8px">
+              <input type="number" id="lcTerm" inputmode="numeric" min="1" step="1" value="2" aria-label="Prazo">
+              <select id="lcUnit" aria-label="Unidade de prazo">
+                <option value="y">Anos</option>
+                <option value="m">Meses</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="lcType">Como os juros são cobrados</label>
+          <select id="lcType">
+            <option value="reducing">Juros sobre o saldo devedor (maioria dos empréstimos)</option>
+            <option value="flat">Juros flat (empréstimos de carros e consignados)</option>
+          </select>
+          <div class="hint" id="lcTypeHint">Os juros são cobrados sobre o saldo devedor, de modo que a parte de juros de cada pagamento diminui conforme você quita a dívida.</div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcFee">Tarifa inicial <span class="tiny">(opcional)</span></label>
+            <input type="number" id="lcFee" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Tarifa de abertura, processamento ou seguro, cobrada antes de o dinheiro chegar até você.</div>
+          </div>
+          <div class="field">
+            <label for="lcFeeM">Tarifa mensal <span class="tiny">(opcional)</span></label>
+            <input type="number" id="lcFeeM" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Uma taxa de serviço ou administrativa adicionada a cada pagamento.</div>
+          </div>
+        </div>
+
+        <div class="result">
+          <span class="tiny">Você paga por mês</span>
+          <div class="bignum" id="lcPay">—</div>
+          <div class="line"><span>Durante</span><b id="lcPayTerm">—</b></div>
+          <div class="line"><span>Cada mês com tarifas</span><b id="lcPayAll">—</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Total de juros</div><div class="v" id="lcInterest">—</div></div>
+          <div class="stat"><div class="k">Tarifas</div><div class="v" id="lcFees">—</div></div>
+          <div class="stat"><div class="k">Total que você paga</div><div class="v" id="lcTotal">—</div></div>
+          <div class="stat good"><div class="k">Taxa efetiva anual</div><div class="v" id="lcReal">—</div></div>
+        </div>
+        <p class="tiny">A taxa efetiva anual inclui os juros, todas as tarifas e a forma como o saldo é pago, expressa em um único valor anual. Em um empréstimo com juros sobre o saldo devedor, fica um pouco acima da taxa informada; em um empréstimo com juros flat, costuma ser o dobro.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="lc-view-h">
+        <h2 id="lc-view-h" class="sr-only">Tabela de amortização</h2>
+        <div class="tabs" role="tablist" aria-label="Visualização da tabela">
+          <button role="tab" id="tab-lc-year" aria-controls="panel-lc-year" aria-selected="true">Por ano</button>
+          <button role="tab" id="tab-lc-all" aria-controls="panel-lc-all" aria-selected="false" tabindex="-1">Cada pagamento</button>
+          <button role="tab" id="tab-lc-early" aria-controls="panel-lc-early" aria-selected="false" tabindex="-1">Amortização extra / quitação antecipada</button>
+        </div>
+
+        <section id="panel-lc-year" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-year">
+          <div class="tablewrap">
+            <table class="sched" id="lcYearTable">
+              <caption>Pagamentos, juros e o saldo restante após cada ano do empréstimo</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Ano</th>
+                  <th scope="col">Pago</th>
+                  <th scope="col">Juros</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcYearBody"></tbody>
+            </table>
+          </div>
+          <p class="tiny" id="lcYearNote"></p>
+          <p class="note" id="lcInsight" style="margin-top:12px"></p>
+        </section>
+
+        <section id="panel-lc-all" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-all" hidden>
+          <p class="tiny">Cada pagamento em ordem, com os juros correspondentes e o saldo restante após ele.</p>
+          <div class="tablewrap scroll">
+            <table class="sched">
+              <caption class="sr-only">Cada parcela do empréstimo</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Não.</th>
+                  <th scope="col">Parcela</th>
+                  <th scope="col">Juros</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcAllBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panel-lc-early" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-early" hidden>
+          <p class="tiny">Qualquer valor extra abate diretamente o saldo, o que também reduz os juros cobrados a partir de então. Veja quanto antes o empréstimo termina.</p>
+          <div class="field">
+            <label for="lcExtra">Extra por mês</label>
+            <input type="number" id="lcExtra" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k">Quitado em</div><div class="v" id="lcEarlyTerm">—</div></div>
+            <div class="stat"><div class="k">Meses a menos</div><div class="v" id="lcEarlyMonths">—</div></div>
+            <div class="stat good"><div class="k">Juros economizados</div><div class="v" id="lcEarlySave">—</div></div>
+          </div>
+          <p class="tiny">Fique atento à regra de quitação antecipada: alguns credores cobram uma tarifa ou mantêm os juros já faturados, o que pode anular a economia.</p>
+          <p class="tiny" id="lcEarlyFlat" hidden>Um empréstimo com juros flat cobra juros sobre o valor integral durante todo o prazo, portanto pagar mais rápido só ajuda se o contrato devolver os juros que você ainda não usou.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="lc-how">
+    <h2 id="lc-how">Como o pagamento é calculado</h2>
+    <p>Em um empréstimo com juros sobre o saldo devedor, a parcela é fixada em um valor que zera o saldo no último mês. O credor cobra juros sobre o saldo à taxa mensal; todo o excedente reduz o principal. Os pagamentos iniciais são majoritariamente de juros, e os finais, de principal — uma divisão que você pode acompanhar na tabela de amortização acima.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Taxa mensal</b> = taxa anual ÷ 12</li>
+      <li><b>Parcela</b> = valor × taxa mensal ÷ (1 − (1 + taxa mensal)<sup>−n</sup>), onde n é o número de meses</li>
+      <li><b>Juros deste mês</b> = saldo no início do mês × taxa mensal</li>
+    </ul>
+    <p>Um empréstimo com juros flat é mais simples e mais caro. O credor pega a taxa anual, aplica-a sobre o valor total durante todo o prazo, soma ao principal e divide pelo número de parcelas. Você continua pagando juros sobre o dinheiro que já devolveu, razão pela qual 12% ao ano flat em dois anos fica próximo de 24% ao ano em termos reais.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Exemplo prático</b><br>
+      <span>100.000 a 12% ao ano em dois anos: 4.707 por mês, 12,976 de juros, 112.976 pagos no total. O mesmo empréstimo em cinco anos: 2.224 por mês, mas 33.467 de juros e 133.466 pagos.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="lc-check">
+    <h2 id="lc-check">Cinco itens para conferir antes de assinar</h2>
+    <ul>
+      <li><b>Qual taxa foi informada?</b> “1,2% ao mês” sobre o saldo devedor, “12% ao ano flat” e “15% APR” podem descrever o mesmo empréstimo de três maneiras diferentes. Peça a taxa efetiva anual.</li>
+      <li><b>Some todas as tarifas.</b> Tarifas de abertura, seguro, cartório, IOF e administração mensal elevam o custo acima da taxa divulgada. Insira-as acima e veja a taxa real mudar.</li>
+      <li><b>Compare o custo, não a parcela.</b> Um prazo maior sempre diminui o valor mensal e aumenta o total. Se a parcela só cabe no bolso porque o prazo é longo, o empréstimo é maior do que o orçamento.</li>
+      <li><b>Pergunte sobre a quitação antecipada.</b> Alguns contratos cobram multa ou se recusam a abater os juros. Isso decide se pagar a mais depois vale a pena.</li>
+      <li><b>Anote a data de vencimento e a multa por atraso.</b> Uma parcela atrasada costuma custar mais do que um mês de juros, e alguns credores a incorporam ao saldo.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="lc-faq">
+    <h2 id="lc-faq">Dúvidas sobre empréstimos</h2>
+    <details><summary>Como a parcela mensal é calculada?</summary><p>Em um empréstimo com juros sobre o saldo devedor (Tabela Price), a parcela é fixada para que o saldo chegue a zero no último mês. A cada mês, o credor cobra juros sobre o que ainda é devido e o restante do pagamento reduz o saldo, por isso os pagamentos iniciais são majoritariamente de juros e os posteriores, de principal. A fórmula é valor × taxa mensal ÷ (1 − (1 + taxa mensal) elevado à potência de menos o número de meses).</p></details>
+    <details><summary>Qual é a diferença entre juros flat e juros sobre o saldo devedor?</summary><p>Um empréstimo com juros flat cobra juros sobre o valor integral durante todo o prazo, mesmo enquanto você o devolve, e depois distribui o total uniformemente entre as parcelas. Um empréstimo com juros sobre o saldo devedor cobra juros apenas sobre o que ainda é devido. Com a mesma taxa divulgada, o empréstimo flat custa muito mais: 12% ao ano flat em dois anos resulta em cerca de 24% ao ano em termos reais.</p></details>
+    <details><summary>Por que a taxa efetiva anual é maior do que a taxa que me informaram?</summary><p>Por dois motivos. Uma tarifa cobrada no início significa que você recebe menos do que o valor sobre o qual incidem os juros, e os juros flat cobram sobre dinheiro que você já devolveu. O valor nesta página inclui ambos e capitaliza o custo mensal ao longo de um ano, permitindo compará-lo com qualquer outra oferta.</p></details>
+    <details><summary>Um prazo maior torna o empréstimo mais barato?</summary><p>Não — a parcela fica menor, mas o empréstimo sai mais caro. 100.000 a 12% ao ano custam 4.707 por mês em dois anos e 12.976 em juros. Em cinco anos, a parcela cai para 2.224, mas os juros sobem para 33.467. Escolha o menor prazo cuja parcela você ainda consiga pagar confortavelmente.</p></details>
+    <details><summary>O que acontece se eu pagar um pouco a mais a cada mês?</summary><p>Cada valor extra abate o saldo devedor, de modo que os juros cobrados no mês seguinte também ficam menores. Em um empréstimo de três anos, adicionar 10% à parcela costuma quitar o saldo alguns meses antes. Verifique primeiro os termos de quitação antecipada: alguns credores cobram taxa ou mantêm juros que já foram faturados.</p></details>
+    <details><summary>Isso funciona para financiamento imobiliário, financiamento de veículos ou empréstimo consignado?</summary><p>Sim, para qualquer empréstimo com taxa fixa e prazo fixo pago em parcelas iguais. O cálculo não se aplica a taxas variáveis, carência de juros, parcelas balão ou pausa no pagamento; esses casos exigem a tabela do próprio credor.</p></details>
+    <details><summary>As informações do meu empréstimo são enviadas para algum lugar?</summary><p>Não. A calculadora roda inteiramente na aba do seu navegador e nada do que você digita fica salvo. Feche a aba e tudo desaparece.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="lc-more">
+    <h2 id="lc-more">Mais ferramentas gratuitas</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Calculadora de Margem e Desconto</h3>
+        <p>Calcule a margem de um preço, o valor que sobra com um desconto e o acréscimo de um imposto.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Criador de Faturas</h3>
+        <p>Coloque a data de vencimento combinada em uma fatura que o cliente pode imprimir.</p>
+        <span class="go">Abrir ferramenta →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Pequenas ferramentas de navegador. Nada é enviado, nunca.</p>
+      </div>
+      <div>
+        <h4>Ferramentas</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Compressor de Imagem</a></li>
+          <li><a href="../invoice-maker.html">Criador de Faturas</a></li>
+          <li><a href="../margin-discount-calculator.html">Calculadora de Margem e Desconto</a></li>
+          <li><a href="../loan-calculator.html">Calculadora de Empréstimo</a></li>
+          <li><a href="../cement-calculator.html">Calculadora de Cimento</a></li>
+          <li><a href="../qr-code-generator.html">Gerador de Código QR</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">Sobre</a></li>
+          <li><a href="../privacy.html">Privacidade</a></li>
+          <li><a href="../disclaimer.html">Avisos legais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada arquivo permanece no seu dispositivo. Sem cookies, sem análises, sem contas.</span></div>
+  </div>
+</footer>
+</body>
+</html>
