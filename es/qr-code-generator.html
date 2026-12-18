@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Generador de códigos QR gratis: enlace, wifi y tarjeta de contacto | Kitolo</title>
-<meta name="description" content="Crea un código QR para un enlace, una red wifi o tus datos de contacto. Gratis y sin límite, dibujado en tu navegador: descarga un PNG o un SVG nítido.">
+<title>Generador gratuito de códigos QR — Enlace, wifi, contacto y aparcamiento | Kitolo</title>
+<meta name="description" content="Haz un código QR para un enlace, una red wifi, una tarjeta de contacto o un cartel de aparcamiento que llame a tu teléfono. Gratis, dibujado en tu navegador — PNG, SVG o impresión.">
 <link rel="canonical" href="https://kirolo-tools.github.io/es/qr-code-generator.html">
 <link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html">
 <link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html">
@@ -18,26 +18,46 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kitolo">
-<meta property="og:title" content="Generador de códigos QR gratis: enlace, wifi y tarjeta de contacto">
-<meta property="og:description" content="Escribe un enlace, un nombre de wifi o tus datos y descarga el código como PNG o SVG. Sin cuenta, sin marca de agua, sin caducidad.">
+<meta property="og:title" content="Generador gratuito de códigos QR — Enlace, wifi, contacto y aparcamiento">
+<meta property="og:description" content="Escribe un enlace, un nombre de wifi, tus datos o un número de teléfono y descarga el código como PNG o SVG, o imprime una tarjeta de aparcamiento para tu coche. Sin cuenta, sin marca de agua, sin caducidad.">
 <meta property="og:url" content="https://kirolo-tools.github.io/es/qr-code-generator.html">
 <meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Generador de códigos QR gratis: enlace, wifi y tarjeta de contacto">
-<meta name="twitter:description" content="Un código QR para un enlace, una red wifi o tu tarjeta de presentación, hecho en el navegador en un segundo.">
+<meta name="twitter:title" content="Generador gratuito de códigos QR — Enlace, wifi, contacto y aparcamiento">
+<meta name="twitter:description" content="Un código QR para un enlace, una red wifi, tu tarjeta de contacto o un cartel de aparcamiento, hecho en el navegador en un segundo.">
 <meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
 <link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.tabs{flex-wrap:wrap}
+.tabs button{flex:1 1 auto}
+.tool-shell>.panel{min-width:0}
+.park-wrap{margin-top:12px}
+#qrStage[hidden],#qrCardActions[hidden],#qrCardWrap[hidden]{display:none}
+.park-card{background:#fff;color:#111;border:2px solid #111;border-radius:16px;padding:16px 14px 18px;max-width:300px;margin:8px auto 0;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.park-card-qr{width:220px;max-width:100%;margin:0 auto}
+.park-card-qr svg{display:block;width:100%;height:auto}
+.park-card-msg{font-size:1.22rem;font-weight:800;line-height:1.3;letter-spacing:-.01em;text-align:center;margin:10px 0 0;color:#111;word-break:break-word;overflow-wrap:anywhere}
+#qrPrintArea{display:none}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 6px}}
+@media print{
+  body.printing-card .site-header,body.printing-card main,body.printing-card .site-footer{display:none!important}
+  body.printing-card #qrPrintArea{display:block!important}
+  #qrPrintArea .park-card{width:156mm;max-width:none;margin:0 auto;padding:9mm 8mm 11mm;border:2.4mm solid #111;border-radius:12mm;box-shadow:none;background:#fff;color:#111;page-break-inside:avoid}
+  #qrPrintArea .park-card-qr{width:112mm}
+  #qrPrintArea .park-card-msg{font-size:27pt;margin-top:7mm}
+}
+</style>
 <script>window.KL_LOCALE="es";</script>
 <script src="../assets/js/i18n.js" defer></script>
 <script src="../assets/i18n/es.js" defer></script>
 <script src="../assets/js/common.js" defer></script>
 <script src="../assets/js/lib/qr.js" defer></script>
 <script src="../assets/js/qr-generator.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Generador de códigos QR","url":"https://kirolo-tools.github.io/es/qr-code-generator.html","applicationCategory":"Aplicación de utilidades","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Códigos QR para enlaces y texto sin formato","Códigos de acceso wifi","Tarjetas de contacto (vCard)","Cuatro niveles de corrección de errores","Descarga en PNG y SVG","Códigos generados sin conexión en el navegador"],"description":"Un generador de códigos QR gratuito para enlaces, redes wifi y tarjetas de contacto. El código se dibuja en el propio dispositivo del visitante y se puede descargar como PNG o SVG.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo hacer un código QR que funcione","description":"Convierte un enlace, una red wifi o tus datos de contacto en un código QR y descárgalo para imprimirlo.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Cualquier navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Elige lo que debe llevar el código","text":"Elige un enlace o texto sin formato, una red wifi o una tarjeta de contacto, y luego escribe los detalles.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"},{"@type":"HowToStep","position":2,"name":"Establece la corrección de errores","text":"El nivel medio sirve para la mayoría de las impresiones. Elige Alto cuando el código sea pequeño, esté sucio o parcialmente cubierto.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"},{"@type":"HowToStep","position":3,"name":"Descarga e imprime","text":"Guarda el PNG para una pantalla o un cartel, o el SVG cuando la impresora quiera un archivo vectorial. Mantén el margen blanco alrededor del código.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Los códigos QR creados aquí caducan?","acceptedAnswer":{"@type":"Answer","text":"No. El texto está codificado en el propio patrón, sin redirección ni servidor de por medio, por lo que el código nunca caduca. Solo deja de funcionar si el enlace de atrás deja de funcionar."}},{"@type":"Question","name":"¿Cuánto texto cabe en un código QR?","acceptedAnswer":{"@type":"Answer","text":"Aproximadamente 2300 caracteres de texto normal en el nivel de error medio, o unos 1200 en el más alto; menos si el texto está lleno de acentos o símbolos. Más texto hace que el código sea más denso, por lo que los cuadrados se hacen más pequeños y tienes que imprimirlo más grande o acortar el enlace."}},{"@type":"Question","name":"¿Debo elegir siempre la corrección de errores más alta?","acceptedAnswer":{"@type":"Answer","text":"No. La corrección de errores alta permite que el código sobreviva a arañazos, poca luz y un logotipo pequeño, pero añade datos de corrección de errores y hace que el patrón sea más denso, por lo que los cuadrados se hacen más pequeños. El nivel medio es la opción habitual; pasa al alto solo cuando el código se imprima lo suficientemente grande como para mantener esos cuadrados limpios."}},{"@type":"Question","name":"¿Puede alguien rastrear quién escanea mi código?","acceptedAnswer":{"@type":"Answer","text":"No con este generador. Un código estático no tiene acortador ni redirección, por lo que el escaneo va directo al texto o enlace. El conteo de escaneos es una función de los servicios de QR dinámicos, y estos necesitan un servidor."}},{"@type":"Question","name":"¿Es seguro poner una contraseña de wifi en un código QR?","acceptedAnswer":{"@type":"Answer","text":"Es tan público como el código. Cualquiera que pueda verlo y escanearlo se conecta sin escribir nada, que es exactamente lo que quieren los invitados, y no lo que quieres en una red con tus propios dispositivos e impresoras. Mantén a los invitados en una red separada y cambia la contraseña si desaparece una pegatina."}},{"@type":"Question","name":"¿Qué tamaño debe tener el código impreso?","acceptedAnswer":{"@type":"Answer","text":"Al menos 2 cm cuadrados para un teléfono sostenido de cerca, 3 cm o más para una pegatina leída a la distancia de un brazo, y más grande para un escaparate o un cartel. Prueba una impresión con dos teléfonos diferentes a la distancia en la que la gente realmente se parará."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Generador de códigos QR","url":"https://kirolo-tools.github.io/es/qr-code-generator.html","applicationCategory":"Aplicación de utilidades","operatingSystem":"Cualquiera (navegador web)","browserRequirements":"Requiere JavaScript","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Códigos QR para enlaces y texto sin formato","Códigos de acceso wifi","Tarjetas de contacto (vCard)","Tarjetas de teléfono y aparcamiento que llaman (tel:)","Tarjeta de aparcamiento imprimible con un mensaje en el cartel","Cuatro niveles de corrección de errores","Descarga en PNG y SVG","Códigos generados sin conexión en el navegador"],"description":"Un generador de códigos QR gratuito para enlaces, redes wifi, tarjetas de contacto y carteles de aparcamiento telefónico. El código se dibuja en el propio dispositivo del visitante y se puede descargar como PNG o SVG o imprimir como tarjeta de aparcamiento.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/es/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cómo hacer un código QR que funcione","description":"Convierte un enlace, una red wifi, tus datos de contacto o un número de teléfono en un código QR y descárgalo para imprimir.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Cualquier navegador web moderno"}],"step":[{"@type":"HowToStep","position":1,"name":"Elige lo que debe llevar el código","text":"Elige un enlace o texto sin formato, una red wifi, una tarjeta de contacto o aparcamiento telefónico, y luego escribe los detalles.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"},{"@type":"HowToStep","position":2,"name":"Establece la corrección de errores","text":"El nivel medio sirve para la mayoría de las impresiones. Elige Alto cuando el código sea pequeño, esté sucio o parcialmente cubierto.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"},{"@type":"HowToStep","position":3,"name":"Descarga e imprime","text":"Guarda el PNG para una pantalla o un cartel, o el SVG cuando la impresora quiera un archivo vectorial. Mantén el margen blanco alrededor del código.","url":"https://kirolo-tools.github.io/es/qr-code-generator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Los códigos QR creados aquí caducan?","acceptedAnswer":{"@type":"Answer","text":"No. El texto está codificado en el propio patrón, sin redirección ni servidor de por medio, por lo que el código nunca caduca. Solo deja de funcionar si el enlace de atrás deja de funcionar."}},{"@type":"Question","name":"¿Cuánto texto cabe en un código QR?","acceptedAnswer":{"@type":"Answer","text":"Aproximadamente 2300 caracteres de texto normal en el nivel de error medio, o unos 1200 en el más alto; menos si el texto está lleno de acentos o símbolos. Más texto hace que el código sea más denso, por lo que los cuadrados se hacen más pequeños y tienes que imprimirlo más grande o acortar el enlace."}},{"@type":"Question","name":"¿Debo elegir siempre la corrección de errores más alta?","acceptedAnswer":{"@type":"Answer","text":"No. La corrección de errores alta permite que el código sobreviva a arañazos, poca luz y un logotipo pequeño, pero añade datos de corrección de errores y hace que el patrón sea más denso, por lo que los cuadrados se hacen más pequeños. El nivel medio es la opción habitual; pasa al alto solo cuando el código se imprima lo suficientemente grande como para mantener esos cuadrados limpios."}},{"@type":"Question","name":"¿Puede alguien rastrear quién escanea mi código?","acceptedAnswer":{"@type":"Answer","text":"No con este generador. Un código estático no tiene acortador ni redirección, por lo que el escaneo va directo al texto o enlace. El conteo de escaneos es una función de los servicios de QR dinámicos, y estos necesitan un servidor."}},{"@type":"Question","name":"¿Es seguro poner una contraseña de wifi en un código QR?","acceptedAnswer":{"@type":"Answer","text":"Es tan público como el código. Cualquiera que pueda verlo y escanearlo se conecta sin escribir nada, que es exactamente lo que quieren los invitados, y no lo que quieres en una red con tus propios dispositivos e impresoras. Mantén a los invitados en una red separada y cambia la contraseña si desaparece una pegatina."}},{"@type":"Question","name":"¿Qué tamaño debe tener el código impreso?","acceptedAnswer":{"@type":"Answer","text":"Al menos 2 cm cuadrados para un teléfono sostenido de cerca, 3 cm o más para una pegatina leída a la distancia de un brazo, y más grande para un escaparate o un cartel. Prueba una impresión con dos teléfonos diferentes a la distancia en la que la gente realmente se parará."}},{"@type":"Question","name":"¿Puede un código QR llamar a un número de teléfono?","acceptedAnswer":{"@type":"Answer","text":"Sí. Un código de teléfono o aparcamiento lleva un enlace tel:, por lo que la cámara o el escáner abren el marcador con el número listo para llamar; quien llama aún debe pulsar llamar. Contiene solo el número y ningún nombre, por lo que el patrón se mantiene corto y es fácil de leer desde la ventanilla de un coche."}},{"@type":"Question","name":"¿Cómo hago un cartel de aparcamiento con un código QR?","acceptedAnswer":{"@type":"Answer","text":"Abre la pestaña Teléfono / Aparcamiento, escribe tu número y cambia el mensaje del cartel si lo quieres en tus propias palabras. La tarjeta muestra el código encima del mensaje. Descárgalo como PNG o imprímelo, y déjalo en el salpicadero detrás del parabrisas donde un transeúnte pueda escanearlo fácilmente."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/es/"},{"@type":"ListItem","position":2,"name":"Generador de códigos QR","item":"https://kirolo-tools.github.io/es/qr-code-generator.html"}]}</script>
 </head>
 <body>
@@ -71,6 +91,7 @@
           <button role="tab" id="tab-qr-text" aria-controls="panel-qr-text" aria-selected="true" data-qr-tab="text">Enlace o texto</button>
           <button role="tab" id="tab-qr-wifi" aria-controls="panel-qr-wifi" aria-selected="false" tabindex="-1" data-qr-tab="wifi">Wifi</button>
           <button role="tab" id="tab-qr-contact" aria-controls="panel-qr-contact" aria-selected="false" tabindex="-1" data-qr-tab="contact">Tarjeta de contacto</button>
+          <button role="tab" id="tab-qr-phone" aria-controls="panel-qr-phone" aria-selected="false" tabindex="-1" data-qr-tab="phone">Teléfono / Aparcamiento</button>
         </div>
 
         <section id="panel-qr-text" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-text" data-qr-panel="text">
@@ -128,6 +149,20 @@
           <p class="tiny">Guardado como vCard: al escanearlo se ofrece añadir el contacto sin tener que volver a escribir nada.</p>
         </section>
 
+        <section id="panel-qr-phone" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-phone" data-qr-panel="phone" hidden>
+          <div class="field">
+            <label for="qrTel">Número de teléfono</label>
+            <input type="tel" id="qrTel" autocomplete="off" inputmode="tel" spellcheck="false" placeholder="+1 555 0199">
+            <p class="hint">Un escaneo abre el marcador con este número listo para llamar. Los espacios se eliminan; los dígitos, guiones y un signo + inicial se conservan en el código. Añade el código de país si los visitantes pueden venir del extranjero.</p>
+          </div>
+          <div class="field">
+            <label for="qrPhoneMsg">Mensaje del cartel</label>
+            <input type="text" id="qrPhoneMsg" autocomplete="off" maxlength="80" placeholder="Aparcado temporalmente — Escanea para llamar">
+            <p class="hint">Se imprime en letra grande debajo del código en la tarjeta. Cámbialo por lo que quieras que vea el lector.</p>
+          </div>
+          <p class="tiny">El código contiene solo tu número de teléfono y cualquier persona que lo escanee puede llamarte. Aparca donde la tarjeta sea fácil de ver.</p>
+        </section>
+
         <div class="row" style="margin-top:16px">
           <div class="field">
             <label for="qrEc">Corrección de errores</label>
@@ -158,8 +193,16 @@
           <p class="tiny" id="qrEmpty">Escribe un enlace, el nombre de una red o tus datos, y el código aparecerá aquí.</p>
           <div class="qr-preview" id="qrPreview" hidden></div>
         </div>
+        <div class="park-wrap" id="qrCardWrap" hidden>
+          <p class="tiny">Tarjeta de aparcamiento: esto es lo que se descarga e imprime.</p>
+          <div class="park-card" id="qrCard"></div>
+        </div>
         <p class="tiny" id="qrMeta"></p>
         <p class="tiny" id="qrNote"></p>
+        <div class="btn-row" id="qrCardActions" hidden>
+          <button class="btn btn-primary" type="button" id="qrDlCard" disabled>Descargar PNG de tarjeta</button>
+          <button class="btn btn-ghost" type="button" id="qrPrintCard" disabled>Imprimir tarjeta de aparcamiento</button>
+        </div>
         <div class="btn-row">
           <button class="btn btn-primary" type="button" id="qrDlPng" disabled>Descargar PNG</button>
           <button class="btn btn-ghost" type="button" id="qrDlSvg" disabled>Descargar SVG</button>
@@ -211,6 +254,8 @@
     <details><summary>¿Puede alguien rastrear quién escanea mi código?</summary><p>No con este generador. Un código estático no tiene acortador ni redirección, por lo que el escaneo va directo al texto o enlace. El conteo de escaneos es una función de los servicios de QR dinámicos, y estos necesitan un servidor.</p></details>
     <details><summary>¿Es seguro poner una contraseña de wifi en un código QR?</summary><p>Es tan público como el código. Cualquiera que pueda verlo y escanearlo se conecta sin escribir nada, que es exactamente lo que quieren los invitados, y no lo que quieres en una red con tus propios dispositivos e impresoras. Mantén a los invitados en una red separada y cambia la contraseña si desaparece una pegatina.</p></details>
     <details><summary>¿Qué tamaño debe tener el código impreso?</summary><p>Al menos 2 cm cuadrados para un teléfono sostenido de cerca, 3 cm o más para una pegatina leída a la distancia de un brazo, y más grande para un escaparate o un cartel. Prueba una impresión con dos teléfonos diferentes a la distancia en la que la gente realmente se parará.</p></details>
+    <details><summary>¿Puede un código QR llamar a un número de teléfono?</summary><p>Sí. Un código de teléfono o aparcamiento lleva un enlace tel:, por lo que la cámara o el escáner abren el marcador con el número listo para llamar; quien llama aún debe pulsar llamar. Contiene solo el número y ningún nombre, por lo que el patrón se mantiene corto y es fácil de leer desde la ventanilla de un coche.</p></details>
+    <details><summary>¿Cómo hago un cartel de aparcamiento con un código QR?</summary><p>Abre la pestaña Teléfono / Aparcamiento, escribe tu número y cambia el mensaje del cartel si lo quieres en tus propias palabras. La tarjeta muestra el código encima del mensaje. Descárgalo como PNG o imprímelo, y déjalo en el salpicadero detrás del parabrisas donde un transeúnte pueda escanearlo fácilmente.</p></details>
   </section>
 
   <section class="wrap section" aria-labelledby="qr-more-h">
@@ -264,5 +309,6 @@
     <div class="legal">© <span id="year">2026</span> Kitolo · <span>Cada archivo se queda en tu dispositivo. Sin cookies, sin analíticas, sin cuentas.</span></div>
   </div>
 </footer>
+<div id="qrPrintArea" aria-hidden="true"></div>
 </body>
 </html>

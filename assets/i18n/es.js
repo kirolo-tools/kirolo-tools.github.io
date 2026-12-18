@@ -74,6 +74,8 @@
   "lc.year": "Año",
   "lc.year1": "año",
   "lc.years": "años",
+  "qr.card.err": "Este navegador no ha podido exportar la imagen de la tarjeta. Prueba a imprimirla en su lugar.",
+  "qr.card.saved": "Tarjeta de aparcamiento guardada en tus descargas.",
   "qr.ec.high": "Alto",
   "qr.ec.low": "Bajo",
   "qr.ec.medium": "Medio",
@@ -86,6 +88,8 @@
   "qr.meta.version": "Versión",
   "qr.note.full": "Este texto llena el código más grande con este nivel de error.",
   "qr.note.room": "Espacio para unos {n} caracteres más con este nivel de error.",
+  "qr.phone.empty": "Escribe un número de teléfono y el código aparecerá aquí.",
+  "qr.phone.msg.default": "Aparcado temporalmente — Escanea para llamar",
   "qr.preview.label": "Tu código QR",
   "qr.saved": "Guardado en tus descargas.",
   "qr.tip.large": "Código grande: acorta el texto si puedes. Menos caracteres significan módulos más grandes y un escaneo más fácil desde lejos."

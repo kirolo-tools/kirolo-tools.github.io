@@ -434,10 +434,21 @@ var KLqr = (function () {
       '<path d="' + pathData(result.matrix, q) + '" fill="#000000"/></svg>';
   }
 
+  /* A phone number typed by hand becomes a tel: URI: digits, hyphens and one
+   * leading + survive, everything else is dropped. Empty under 3 digits. */
+  function telUri(raw) {
+    var s = String(raw == null ? "" : raw).replace(/[^\d+\-]/g, "");
+    var plus = s.charAt(0) === "+";
+    s = s.replace(/\+/g, "").replace(/-{2,}/g, "-").replace(/^-+|-+$/g, "");
+    if (plus) s = "+" + s;
+    return s.replace(/\D/g, "").length >= 3 ? "tel:" + s : "";
+  }
+
   return {
     encode: encode,
     svg: svg,
     pathData: pathData,
+    telUri: telUri,
     capacity: capacity,
     dataCodewords: dataCodewords,
     utf8: utf8,
