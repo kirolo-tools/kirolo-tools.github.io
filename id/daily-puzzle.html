@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Grid — teka-teki angka satu menit setiap hari | Kitolo</title>
+<meta name="description" content="Teka-teki angka 4×4 baru pada tengah malam UTC. Pilih satu angka dari setiap baris dan kolom agar jumlahnya mencapai target. Satu menit, gratis, tanpa pendaftaran.">
+<link rel="canonical" href="https://kirolo-tools.github.io/id/daily-puzzle.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Daily Grid — teka-teki angka satu menit setiap hari">
+<meta property="og:description" content="Empat angka, satu menit, satu kisi baru sehari. Pilih satu dari setiap baris dan kolom untuk mencapai target.">
+<meta property="og:url" content="https://kirolo-tools.github.io/id/daily-puzzle.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daily Grid — teka-teki angka satu menit setiap hari">
+<meta name="twitter:description" content="Empat angka, satu menit, satu kisi baru sehari. Teka-teki yang sama untuk semua orang, tanpa pendaftaran.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-daily.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="id";</script>
+<script>window.KL_CURRENCY="IDR";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/id.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/grid.js" defer></script>
+<script src="../assets/js/daily-grid.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Daily Grid","url":"https://kirolo-tools.github.io/id/daily-puzzle.html","applicationCategory":"GameApplication","operatingSystem":"Apa pun (browser)","browserRequirements":"Memerlukan JavaScript","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Satu kisi angka baru setiap hari pada pukul 00:00 UTC","Teka-teki yang sama untuk setiap pengunjung","Empat kali cek per kisi","Hasil emoji untuk disalin dan dibagikan"],"description":"Teka-teki logika harian kecil: pilih satu angka dari setiap baris dan setiap kolom pada kisi 4×4 sehingga keempat angka tersebut menjumlahkan target. Dihasilkan di browser dari tanggal, dengan satu jawaban unik.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/id/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cara bermain Daily Grid","description":"Pilih satu angka dari setiap baris dan setiap kolom pada kisi 4×4 sehingga keempat angka tersebut menjumlahkan target.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Setiap browser modern"}],"step":[{"@type":"HowToStep","position":1,"name":"Baca targetnya","text":"Angka di kanan atas adalah total yang harus dicapai oleh keempat angka Anda.","url":"https://kirolo-tools.github.io/id/daily-puzzle.html"},{"@type":"HowToStep","position":2,"name":"Pilih satu angka di setiap baris","text":"Ketuk angka untuk memilihnya. Ketuk lagi untuk membatalkannya. Satu angka per baris, dan tidak boleh ada dua pilihan dari kolom yang sama.","url":"https://kirolo-tools.github.io/id/daily-puzzle.html"},{"@type":"HowToStep","position":3,"name":"Cek total Anda","text":"Total berjalan Anda ditampilkan di bawah kisi. Saat cocok dengan target, tekan Cek.","url":"https://kirolo-tools.github.io/id/daily-puzzle.html"},{"@type":"HowToStep","position":4,"name":"Bagikan hasilnya","text":"Setelah kisi diselesaikan atau empat kali cek Anda habis, salin hasil emoji dan tempelkan ke obrolan atau postingan.","url":"https://kirolo-tools.github.io/id/daily-puzzle.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Apakah benar hanya ada satu jawaban?","acceptedAnswer":{"@type":"Answer","text":"Ya. Sebuah kisi hanya digunakan jika tepat satu dari 24 kemungkinan susunan satu angka per baris dan kolom mencapai target. Papan dengan dua jawaban akan dibuang sebelum ada yang melihatnya."}},{"@type":"Question","name":"Kapan teka-teki baru muncul?","acceptedAnswer":{"@type":"Answer","text":"Setiap hari pukul 00:00 UTC, saat yang sama untuk setiap pengunjung. Artinya pukul 07:00 WIB di Jakarta, 08:00 WITA di Makassar, dan 09:00 WIT di Jayapura."}},{"@type":"Question","name":"Apakah saya memerlukan akun, dan apakah ini gratis?","acceptedAnswer":{"@type":"Answer","text":"Tidak perlu akun, tidak perlu pendaftaran, dan gratis. Kisi ini berjalan sepenuhnya di dalam halaman, jadi tidak ada yang perlu didaftarkan dan tidak ada yang perlu dibatalkan."}},{"@type":"Question","name":"Bisakah saya memainkan kisi sebelumnya?","acceptedAnswer":{"@type":"Answer","text":"Belum. Mempertahankan satu kisi yang aktif dalam satu waktu adalah alasan halaman ini tetap berukuran beberapa kilobita. Arsip dapat disediakan jika cukup banyak orang yang memintanya melalui formulir umpan balik di halaman Tentang."}},{"@type":"Question","name":"Apa arti kotak-kotak pada hasil yang disalin?","acceptedAnswer":{"@type":"Answer","text":"Terdapat satu kotak untuk setiap pemeriksaan, sesuai urutan permainan Anda. Kotak hijau berarti baris tersebut benar, kotak gelap berarti salah. Angka di sebelah nama kisi menunjukkan berapa kali Anda menggunakan pemeriksaan, atau huruf X jika Anda kehabisan kesempatan."}},{"@type":"Question","name":"Apakah tingkat kesulitannya berubah dari hari ke hari?","acceptedAnswer":{"@type":"Answer","text":"Sedikit. Aturannya tidak pernah berubah, tetapi setiap papan dibuat dari awal, sehingga beberapa hari lebih cepat diselesaikan daripada hari lainnya. Setiap kisi dirancang untuk memakan waktu sekitar satu menit."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/id/"},{"@type":"ListItem","position":2,"name":"Daily Grid","item":"https://kirolo-tools.github.io/id/daily-puzzle.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Beranda Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="../index.html#tools">Alat</a>
+      <a href="../daily-puzzle.html" aria-current="page">Harian</a>
+      <a href="../about.html">Tentang</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../daily-puzzle.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/daily-puzzle.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/daily-puzzle.html" hreflang="pt" lang="pt">PT</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Alat</a> / <span>Daily Grid</span></p>
+    <h1>Daily Grid</h1>
+    <p>Empat angka, satu menit, dan kisi baru setiap hari pada pukul 00:00 UTC. Pilih satu angka dari setiap baris dan setiap kolom agar jumlahnya mencapai target.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div>
+        <section class="panel" aria-labelledby="today-h">
+          <div class="grid-top">
+            <div>
+              <p class="eyebrow" id="gridDay">Kisi hari ini</p>
+              <h2 class="grid-date" id="today-h"><span id="gridDate">—</span></h2>
+            </div>
+            <p class="target"><span>Target</span><b id="gridTarget">—</b></p>
+          </div>
+
+          <div class="board-head" aria-hidden="true"><span></span><span>A</span><span>B</span><span>C</span><span>D</span></div>
+          <div class="board" id="board" role="group" aria-label="Kisi hari ini"></div>
+          <noscript><p class="note">Daily Grid memerlukan JavaScript. Seperti semua alat Kitolo, permainan ini berjalan sepenuhnya di halaman ini.</p></noscript>
+
+          <p class="grid-total" id="gridTotal" aria-live="polite"></p>
+          <div class="btn-row">
+            <button type="button" id="checkBtn" class="btn btn-primary" disabled>Cek</button>
+            <button type="button" id="clearBtn" class="btn btn-ghost">Hapus pilihan</button>
+            <span class="tiny" id="gridTries"></span>
+          </div>
+          <p class="grid-msg" id="gridMsg" role="status" aria-live="polite"></p>
+          <p class="tiny grid-stats" id="gridStats" hidden></p>
+        </section>
+
+        <section class="panel result-panel" id="resultPanel" hidden aria-labelledby="result-h">
+          <h2 id="result-h">Hasil Anda</h2>
+          <p class="grid-msg" id="resultLine"></p>
+          <pre class="share" id="shareBlock" aria-label="Hasil yang dapat dibagikan"></pre>
+          <div class="btn-row">
+            <button type="button" id="copyBtn" class="btn btn-primary">Salin hasil</button>
+            <span class="tiny" id="copyNote" aria-live="polite"></span>
+          </div>
+        </section>
+      </div>
+
+      <aside class="panel">
+        <h2>Cara bermain</h2>
+        <ol class="rules">
+          <li>Pilih satu angka dari setiap baris. Ketuk angka sekali lagi untuk membatalkannya.</li>
+          <li>Tidak boleh ada dua pilihan yang berada di kolom yang sama. Memilih kolom yang sudah Anda gunakan akan memindahkan pilihan sebelumnya ke baris yang baru.</li>
+          <li>Keempat angka Anda harus berjumlah sama dengan target yang tertera di bagian atas.</li>
+          <li>Anda memiliki empat kesempatan cek. Setiap cek memberitahu Anda berapa banyak baris yang benar dan seberapa jauh selisih total Anda.</li>
+          <li>Selesaikan dan salin hasil emoji — kisi yang sama sedang menunggu semua pemain lain hari ini.</li>
+        </ol>
+        <p class="note">Satu kisi sehari, sama persis untuk setiap pengunjung. Kisi baru dibuka pukul 00:00 UTC, yaitu pukul 07:00 WIB di Jakarta.</p>
+      </aside>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="about-grid">
+    <h2 id="about-grid">Satu kisi, satu jawaban, setiap hari</h2>
+    <p>Setiap Daily Grid dihasilkan hanya dari tanggal di dalam browser Anda. Tidak ada server yang memilih teka-teki, tidak ada daftar kisi yang harus dikelola, dan dua pengunjung tidak akan melihat kisi yang berbeda. Halaman ini membuat papan 4×4 yang berisi angka dua digit dan hanya menyimpannya jika tepat satu susunan dengan satu angka per baris dan satu angka per kolom mencapai target — jadi setiap kisi yang ditayangkan memiliki satu jawaban tunggal, dan halaman ini dapat menunjukkannya kepada Anda tanpa harus bertanya kepada siapa pun.</p>
+    <p>Oleh karena itu, teka-teki ini tetap berfungsi setelah halaman dimuat, bahkan saat offline. Pilihan, hasil cek, dan rentetan Anda disimpan di penyimpanan lokal browser ini dan tidak di tempat lain; tidak ada yang perlu didaftarkan dan tidak ada yang perlu dikirim.</p>
+
+    <h2>Mengapa angka dan bukan kata-kata</h2>
+    <p>Kata-kata memerlukan kamus dan bahasa, dan jawaban lima huruf dalam bahasa Inggris adalah hambatan bagi sebagian besar dunia. Angka bersifat universal: 48 tetaplah 48 di Seoul, São Paulo, dan Nairobi. Kisi 4×4 cukup kecil untuk diselesaikan sambil menunggu air mendidih, dan aturan baris-serta-kolom memberikan tingkat kesulitan yang pas sebagai teka-teki alih-alih sekadar penjumlahan.</p>
+
+    <h2>Dua hal yang membantu</h2>
+    <ul class="prose-list">
+      <li>Bekerjalah dengan melihat selisihnya, bukan angkanya. Jumlahkan keempat pilihan Anda dan baca seberapa jauh posisi Anda dari target — selisih yang kecil biasanya berarti satu baris yang salah, bukan keempat-empatnya.</li>
+      <li>Setelah melakukan cek, biarkan baris yang sudah berwarna hijau. Hanya baris yang harus Anda pindah yang perlu dipikirkan, yang biasanya menyisakan dua atau tiga kandidat di setiap baris.</li>
+    </ul>
+
+    <h2>Pertanyaan yang sering diajukan</h2>
+    <div class="faq">
+      <details>
+        <summary>Apakah benar hanya ada satu jawaban?</summary>
+        <p>Ya. Sebuah kisi hanya digunakan jika tepat satu dari 24 kemungkinan susunan satu angka per baris dan kolom mencapai target. Papan dengan dua jawaban akan dibuang sebelum ada yang melihatnya.</p>
+      </details>
+      <details>
+        <summary>Kapan teka-teki baru muncul?</summary>
+        <p>Setiap hari pukul 00:00 UTC, saat yang sama untuk setiap pengunjung. Artinya pukul 07:00 WIB di Jakarta, 08:00 WITA di Makassar, dan 09:00 WIT di Jayapura.</p>
+      </details>
+      <details>
+        <summary>Apakah saya memerlukan akun, dan apakah ini gratis?</summary>
+        <p>Tidak perlu akun, tidak perlu pendaftaran, dan gratis. Kisi ini berjalan sepenuhnya di dalam halaman, jadi tidak ada yang perlu didaftarkan dan tidak ada yang perlu dibatalkan.</p>
+      </details>
+      <details>
+        <summary>Bisakah saya memainkan kisi sebelumnya?</summary>
+        <p>Belum. Mempertahankan satu kisi yang aktif dalam satu waktu adalah alasan halaman ini tetap berukuran beberapa kilobita. Arsip dapat disediakan jika cukup banyak orang yang memintanya melalui formulir umpan balik di halaman <a href="../about.html">Tentang</a>.</p>
+      </details>
+      <details>
+        <summary>Apa arti kotak-kotak pada hasil yang disalin?</summary>
+        <p>Terdapat satu kotak untuk setiap pemeriksaan, sesuai urutan permainan Anda. Kotak hijau berarti baris tersebut benar, kotak gelap berarti salah. Angka di sebelah nama kisi menunjukkan berapa kali Anda menggunakan pemeriksaan, atau huruf X jika Anda kehabisan kesempatan.</p>
+      </details>
+      <details>
+        <summary>Apakah tingkat kesulitannya berubah dari hari ke hari?</summary>
+        <p>Sedikit. Aturannya tidak pernah berubah, tetapi setiap papan dibuat dari awal, sehingga beberapa hari lebih cepat diselesaikan daripada hari lainnya. Setiap kisi dirancang untuk memakan waktu sekitar satu menit.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Alat web kecil. Tidak pernah ada yang diunggah.</p>
+      </div>
+      <div>
+        <h4>Alat</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Kompresor Gambar</a></li>
+          <li><a href="../invoice-maker.html">Pembuat Invoice</a></li>
+          <li><a href="../margin-discount-calculator.html">Kalkulator Margin &amp; Diskon</a></li>
+          <li><a href="../qr-code-generator.html">Pembuat Kode QR</a></li>
+          <li><a href="../loan-calculator.html">Kalkulator Pinjaman</a></li>
+          <li><a href="../cement-calculator.html">Kalkulator Semen</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Proyek</h4>
+        <ul>
+          <li><a href="../about.html">Tentang</a></li>
+          <li><a href="../privacy.html">Privasi</a></li>
+          <li><a href="../disclaimer.html">Penyangkalan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Setiap berkas tetap berada di perangkat Anda. Tanpa kuki, tanpa analitik, tanpa akun.</span></div>
+  </div>
+</footer>
+</body>
+</html>

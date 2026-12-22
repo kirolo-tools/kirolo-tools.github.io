@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalkulator Pembayaran Pinjaman — Cicilan Bulanan &amp; Bunga Nyata | Kitolo</title>
+<meta name="description" content="Lihat biaya pinjaman yang sebenarnya: cicilan bulanan, total bunga, jadwal lengkap, dan bunga efektif tahunan setelah biaya atau bunga flat dihitung.">
+<link rel="canonical" href="https://kirolo-tools.github.io/id/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Kalkulator Pinjaman &amp; Cicilan">
+<meta property="og:description" content="Cicilan bulanan, total bunga, dan bunga efektif tahunan setelah biaya — untuk pinjaman berbunga tetap atau rencana cicilan apa pun.">
+<meta property="og:url" content="https://kirolo-tools.github.io/id/loan-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kalkulator Pinjaman &amp; Cicilan">
+<meta name="twitter:description" content="Cicilan bulanan, total bunga, dan bunga efektif tahunan, yang dihitung langsung di browser Anda.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.sched{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+.sched caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.sched th{text-align:right;font-size:.71rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:6px 5px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.sched td{text-align:right;padding:6px 5px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.sched th:first-child,.sched td:first-child{text-align:left}
+.sched tr:last-child td{border-bottom:0}
+.sched td b{color:var(--ink);font-weight:600}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap.scroll{max-height:360px;overflow-y:auto}
+.tool-shell>.panel{min-width:0}
+@media(max-width:430px){.tabs button{font-size:.79rem;padding:8px 9px}}
+</style>
+<script>window.KL_LOCALE="id";</script>
+<script>window.KL_CURRENCY="IDR";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/id.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/currency.js" defer></script>
+<script src="../assets/js/lib/loan.js" defer></script>
+<script src="../assets/js/loan-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Pinjaman dan Cicilan","url":"https://kirolo-tools.github.io/id/loan-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Apa pun (browser)","browserRequirements":"Memerlukan JavaScript","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Cicilan bulanan untuk pinjaman bunga menurun atau bunga flat","Total bunga, biaya, dan total yang dilunasi","Jadwal angsuran per tahun dan per pembayaran","Bunga efektif tahunan setelah biaya dimasukkan","Pembayaran ekstra bulanan dan penghematan bunganya"],"description":"Hitung cicilan bulanan dan total bunga pada pinjaman atau rencana cicilan, lalu lihat pengaruh biaya atau bunga flat terhadap biaya tahunan sebenarnya.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/id/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara menghitung cicilan bulanan?","acceptedAnswer":{"@type":"Answer","text":"Pada pinjaman bunga menurun, cicilan ditetapkan sedemikian rupa sehingga saldo mencapai nol pada bulan terakhir. Setiap bulan, pemberi pinjaman mengenakan bunga dari sisa utang dan sisa cicilan lainnya mengurangi saldo, itulah sebabnya cicilan awal sebagian besar berupa bunga dan cicilan akhir sebagian besar berupa pokok. Rumusnya adalah jumlah × suku bunga bulanan ÷ (1 − (1 + suku bunga bulanan) dipangkatkan minus jumlah bulan)."}},{"@type":"Question","name":"Apa perbedaan antara bunga flat dan bunga menurun?","acceptedAnswer":{"@type":"Answer","text":"Pinjaman dengan bunga flat mengenakan bunga dari jumlah penuh selama seluruh jangka waktu pinjaman, bahkan saat Anda mencicilnya, lalu membagi totalnya secara merata ke dalam setiap cicilan. Pinjaman dengan bunga menurun mengenakan bunga hanya dari sisa pokok yang belum dibayar. Pada tingkat bunga acuan yang sama, pinjaman bunga flat jauh lebih mahal: bunga flat 12% setahun selama dua tahun bernilai mendekati 24% setahun dalam perhitungan nyata."}},{"@type":"Question","name":"Mengapa bunga efektif tahunan lebih tinggi daripada tingkat bunga yang ditawarkan kepada saya?","acceptedAnswer":{"@type":"Answer","text":"Dua alasannya. Biaya yang dipotong di muka berarti Anda menerima uang lebih sedikit dari jumlah yang dikenakan bunga, dan bunga flat mengenakan bunga atas uang yang sudah Anda kembalikan. Angka di halaman ini mencakup keduanya dan menggabungkan biaya bulanan selama setahun, sehingga dapat dibandingkan dengan penawaran lainnya."}},{"@type":"Question","name":"Apakah jangka waktu yang lebih lama membuat pinjaman menjadi lebih murah?","acceptedAnswer":{"@type":"Answer","text":"Tidak — itu membuat cicilannya lebih kecil tetapi pinjamannya menjadi lebih mahal. Pinjaman sebesar 100.000 dengan bunga 12% setahun memerlukan biaya 4.707 per bulan selama dua tahun dengan total bunga 12.976. Selama lima tahun cicilannya turun menjadi 2.224, tetapi bunganya naik menjadi 33.467. Pilih jangka waktu terpendek yang cicilannya masih sanggup Anda bayar dengan nyaman."}},{"@type":"Question","name":"Apa yang terjadi jika saya membayar sedikit lebih banyak setiap bulan?","acceptedAnswer":{"@type":"Answer","text":"Setiap kelebihan pembayaran akan mengurangi pokok pinjaman, sehingga bunga yang dikenakan pada bulan berikutnya juga lebih kecil. Pada pinjaman tiga tahun, menambahkan 10% pada cicilan biasanya melunasi pinjaman beberapa bulan lebih cepat. Periksa ketentuan pelunasan dipercepat terlebih dahulu: beberapa pemberi pinjaman mengenakan biaya, atau tetap menghitung bunga yang sudah ditagihkan."}},{"@type":"Question","name":"Apakah ini berlaku untuk KPR, pinjaman mobil, atau pinjaman gaji?","acceptedAnswer":{"@type":"Answer","text":"Ya, untuk pinjaman apa pun dengan tingkat bunga tetap dan jangka waktu tetap yang Anda cicil dalam jumlah yang sama. Alat ini tidak memodelkan suku bunga mengambang, masa tenggang bunga, pembayaran balon, atau libur cicilan; hal tersebut memerlukan jadwal dari pemberi pinjaman itu sendiri."}},{"@type":"Question","name":"Apakah informasi pinjaman saya dikirim ke mana pun?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Kalkulator ini berjalan sepenuhnya di tab browser Anda, dan tidak ada yang Anda ketik yang disimpan. Tutup tabnya dan data tersebut hilang."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cara menghitung cicilan pinjaman","description":"Masukkan jumlah, bunga, dan jangka waktu untuk melihat cicilan bulanan serta total biaya pinjaman.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Setiap browser modern"}],"step":[{"@type":"HowToStep","position":1,"name":"Masukkan penawaran","text":"Ketik jumlah pinjaman, tingkat bunga tahunan, dan jangka waktu, lalu tentukan apakah bunga dihitung berdasarkan saldo menurun atau flat.","url":"https://kirolo-tools.github.io/id/loan-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Tambahkan biaya","text":"Masukkan biaya administrasi atau pemrosesan serta biaya bulanan apa pun, sehingga bunga efektif tahunan mencerminkan apa yang Anda benar-benar terima dan bayar.","url":"https://kirolo-tools.github.io/id/loan-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Baca tabel angsuran","text":"Periksa jadwal pembayaran per pembayaran, lalu coba masukkan jumlah bulanan ekstra untuk melihat berapa banyak bulan dan bunga yang dihemat.","url":"https://kirolo-tools.github.io/id/loan-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/id/"},{"@type":"ListItem","position":2,"name":"Kalkulator Pinjaman & Cicilan","item":"https://kirolo-tools.github.io/id/loan-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Beranda Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="../index.html#tools">Alat</a>
+      <a href="../daily-puzzle.html">Harian</a>
+      <a href="../about.html">Tentang</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../loan-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/loan-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/loan-calculator.html" hreflang="pt" lang="pt">PT</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Alat</a> / <span>Kalkulator Pinjaman</span></p>
+    <h1>Kalkulator Pinjaman &amp; Cicilan</h1>
+    <p>Apakah itu pinjaman bank, pinjaman kantor, atau cicilan motor, ada tiga angka yang menentukan bagus tidaknya penawaran itu: cicilan bulanan yang harus Anda bayar, total bunga, dan biaya pinjaman yang sebenarnya selama setahun.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="lc-form-h">
+        <h2 id="lc-form-h">Pinjaman Anda</h2>
+        <div class="row">
+          <div class="field">
+            <label for="lcAmount">Jumlah yang dipinjam</label>
+            <input type="number" id="lcAmount" inputmode="decimal" min="0" step="any" value="100000">
+          </div>
+          <div class="field">
+            <label for="lcCurrency">Mata uang</label>
+            <select id="lcCurrency"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcRate">Suku bunga (% per tahun)</label>
+            <input type="number" id="lcRate" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div class="field">
+            <span class="label">Tenor</span>
+            <div class="row" style="grid-template-columns:1fr 1.6fr;gap:8px">
+              <input type="number" id="lcTerm" inputmode="numeric" min="1" step="1" value="2" aria-label="Durasi waktu">
+              <select id="lcUnit" aria-label="Satuan waktu">
+                <option value="y">Tahun</option>
+                <option value="m">Bulan</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="lcType">Bagaimana bunga dibebankan</label>
+          <select id="lcType">
+            <option value="reducing">Bunga menurun (paling umum)</option>
+            <option value="flat">Bunga flat (kredit mobil dan karyawan)</option>
+          </select>
+          <div class="hint" id="lcTypeHint">Bunga dikenakan pada saldo yang belum dibayar, sehingga porsi bunga dari setiap cicilan berkurang seiring Anda membayar kembali.</div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcFee">Biaya di muka <span class="tiny">(opsional)</span></label>
+            <input type="number" id="lcFee" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Biaya pengurusan, pemrosesan, atau asuransi, yang diambil sebelum dana Anda terima.</div>
+          </div>
+          <div class="field">
+            <label for="lcFeeM">Biaya bulanan <span class="tiny">(opsional)</span></label>
+            <input type="number" id="lcFeeM" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Biaya layanan atau admin yang ditambahkan pada setiap cicilan.</div>
+          </div>
+        </div>
+
+        <div class="result">
+          <span class="tiny">Anda membayar setiap bulan</span>
+          <div class="bignum" id="lcPay">—</div>
+          <div class="line"><span>Selama</span><b id="lcPayTerm">—</b></div>
+          <div class="line"><span>Setiap bulan beserta biaya</span><b id="lcPayAll">—</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Total bunga</div><div class="v" id="lcInterest">—</div></div>
+          <div class="stat"><div class="k">Biaya</div><div class="v" id="lcFees">—</div></div>
+          <div class="stat"><div class="k">Total yang Anda bayar</div><div class="v" id="lcTotal">—</div></div>
+          <div class="stat good"><div class="k">Bunga efektif tahunan</div><div class="v" id="lcReal">—</div></div>
+        </div>
+        <p class="tiny">Bunga efektif tahunan mencakup bunga, semua biaya, dan cara pelunasan saldo, yang dinyatakan sebagai satu angka tahunan. Pada pinjaman dengan bunga menurun, angka ini sedikit di atas suku bunga yang tertera; pada pinjaman dengan bunga flat, angkanya sering kali dua kali lipat.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="lc-view-h">
+        <h2 id="lc-view-h" class="sr-only">Tabel angsuran</h2>
+        <div class="tabs" role="tablist" aria-label="Tampilan tabel angsuran">
+          <button role="tab" id="tab-lc-year" aria-controls="panel-lc-year" aria-selected="true">Per tahun</button>
+          <button role="tab" id="tab-lc-all" aria-controls="panel-lc-all" aria-selected="false" tabindex="-1">Setiap cicilan</button>
+          <button role="tab" id="tab-lc-early" aria-controls="panel-lc-early" aria-selected="false" tabindex="-1">Pelunasan dipercepat / bayar lebih awal</button>
+        </div>
+
+        <section id="panel-lc-year" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-year">
+          <div class="tablewrap">
+            <table class="sched" id="lcYearTable">
+              <caption>Cicilan, bunga, dan sisa saldo setelah setiap tahun pinjaman</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tahun</th>
+                  <th scope="col">Dibayar</th>
+                  <th scope="col">Bunga</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcYearBody"></tbody>
+            </table>
+          </div>
+          <p class="tiny" id="lcYearNote"></p>
+          <p class="note" id="lcInsight" style="margin-top:12px"></p>
+        </section>
+
+        <section id="panel-lc-all" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-all" hidden>
+          <p class="tiny">Setiap cicilan secara berurutan, beserta bunga yang menyertai dan sisa saldo setelahnya.</p>
+          <div class="tablewrap scroll">
+            <table class="sched">
+              <caption class="sr-only">Setiap cicilan pinjaman</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tidak.</th>
+                  <th scope="col">Cicilan</th>
+                  <th scope="col">Bunga</th>
+                  <th scope="col">Saldo</th>
+                </tr>
+              </thead>
+              <tbody id="lcAllBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panel-lc-early" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-early" hidden>
+          <p class="tiny">Jumlah tambahan apa pun akan langsung mengurangi saldo, yang juga memangkas bunga yang dibebankan sejak saat itu. Lihat seberapa lebih cepat pinjaman ini lunas.</p>
+          <div class="field">
+            <label for="lcExtra">Tambahan setiap bulan</label>
+            <input type="number" id="lcExtra" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k">Lunas dalam</div><div class="v" id="lcEarlyTerm">—</div></div>
+            <div class="stat"><div class="k">Bulan lebih cepat</div><div class="v" id="lcEarlyMonths">—</div></div>
+            <div class="stat good"><div class="k">Bunga yang dihemat</div><div class="v" id="lcEarlySave">—</div></div>
+          </div>
+          <p class="tiny">Perhatikan aturan pelunasan dipercepat: beberapa pemberi pinjaman mengenakan biaya, atau menahan bunga yang sudah ditagih, yang dapat menghilangkan penghematan tersebut.</p>
+          <p class="tiny" id="lcEarlyFlat" hidden>Pinjaman bunga flat mengenakan bunga dari jumlah penuh untuk seluruh jangka waktu, sehingga membayar lebih cepat hanya membantu jika kontrak Anda mengembalikan bunga yang belum Anda gunakan.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="lc-how">
+    <h2 id="lc-how">Cara perhitungan cicilan</h2>
+    <p>Pada pinjaman bunga menurun, cicilan ditetapkan pada jumlah yang membuat saldo menjadi nol pada bulan terakhir. Pemberi pinjaman mengenakan bunga pada saldo berdasarkan suku bunga bulanan; sisa uangnya mengurangi pokok. Cicilan awal sebagian besar berupa bunga, sedangkan cicilan akhir sebagian besar berupa pokok — pembagian yang dapat Anda lihat pada tabel angsuran di atas.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Suku bunga bulanan</b> = suku bunga tahunan ÷ 12</li>
+      <li><b>Cicilan</b> = jumlah × suku bunga bulanan ÷ (1 − (1 + suku bunga bulanan)<sup>−n</sup>), dengan n adalah jumlah bulan</li>
+      <li><b>Bunga bulan ini</b> = saldo pada awal bulan × suku bunga bulanan</li>
+    </ul>
+    <p>Pinjaman bunga flat lebih sederhana dan lebih mahal. Pemberi pinjaman mengambil suku bunga tahunan, menerapkannya pada jumlah penuh untuk seluruh jangka waktu, menambahkannya ke pokok, lalu membaginya dengan jumlah cicilan. Anda terus membayar bunga atas uang yang sudah Anda kembalikan, itulah sebabnya 100,000 dengan bunga flat 12% per tahun selama dua tahun mendekati 24% per tahun dalam istilah nyata.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Contoh perhitungan</b><br>
+      <span>100.000 dengan bunga 12% per tahun selama dua tahun: 4.707 per bulan, 12.976 berupa bunga, total 112.976 dilunasi. Pinjaman yang sama selama lima tahun: 2.224 per bulan, tetapi 33.467 berupa bunga dan total 133.466 dilunasi.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="lc-check">
+    <h2 id="lc-check">Lima hal yang perlu dicek sebelum Anda menandatangani</h2>
+    <ul>
+      <li><b>Suku bunga mana yang dicantumkan?</b> “1,2% per bulan” pada saldo menurun, “12% per tahun flat”, dan “15% APR” dapat mendeskripsikan pinjaman yang sama dengan tiga cara berbeda. Tanyakan suku bunga efektif tahunan.</li>
+      <li><b>Jumlahkan setiap biaya.</b> Biaya pemrosesan, asuransi, notaris, meterai, dan admin bulanan semuanya mendorong biaya melampaui suku bunga utama. Masukkan biaya tersebut di atas dan lihat pergerakan suku bunga nyatanya.</li>
+      <li><b>Bandingkan biayanya, bukan cicilannya.</b> Jangka waktu yang lebih panjang selalu menurunkan angka cicilan bulanan dan menaikkan totalnya. Jika cicilan terasa pas hanya karena jangka waktunya panjang, berarti pinjaman tersebut melebihi anggaran.</li>
+      <li><b>Tanyakan tentang pelunasan lebih awal.</b> Beberapa kontrak mengenakan penalti atau tidak memberikan potongan bunga. Hal itu menentukan apakah membayar lebih di kemudian hari layak dilakukan.</li>
+      <li><b>Catat tanggal jatuh tempo dan biaya keterlambatan.</b> Satu cicilan yang terlewat sering kali memakan biaya lebih besar daripada bunga satu bulan, dan beberapa pemberi pinjaman menambahkannya ke saldo.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="lc-faq">
+    <h2 id="lc-faq">Pertanyaan seputar pinjaman</h2>
+    <details><summary>Bagaimana cara menghitung cicilan bulanan?</summary><p>Pada pinjaman bunga menurun, cicilan ditetapkan sedemikian rupa sehingga saldo mencapai nol pada bulan terakhir. Setiap bulan, pemberi pinjaman mengenakan bunga dari sisa utang dan sisa cicilan lainnya mengurangi saldo, itulah sebabnya cicilan awal sebagian besar berupa bunga dan cicilan akhir sebagian besar berupa pokok. Rumusnya adalah jumlah × suku bunga bulanan ÷ (1 − (1 + suku bunga bulanan) dipangkatkan minus jumlah bulan).</p></details>
+    <details><summary>Apa perbedaan antara bunga flat dan bunga menurun?</summary><p>Pinjaman dengan bunga flat mengenakan bunga dari jumlah penuh selama seluruh jangka waktu pinjaman, bahkan saat Anda mencicilnya, lalu membagi totalnya secara merata ke dalam setiap cicilan. Pinjaman dengan bunga menurun mengenakan bunga hanya dari sisa pokok yang belum dibayar. Pada tingkat bunga acuan yang sama, pinjaman bunga flat jauh lebih mahal: bunga flat 12% setahun selama dua tahun bernilai mendekati 24% setahun dalam perhitungan nyata.</p></details>
+    <details><summary>Mengapa bunga efektif tahunan lebih tinggi daripada tingkat bunga yang ditawarkan kepada saya?</summary><p>Dua alasannya. Biaya yang dipotong di muka berarti Anda menerima uang lebih sedikit dari jumlah yang dikenakan bunga, dan bunga flat mengenakan bunga atas uang yang sudah Anda kembalikan. Angka di halaman ini mencakup keduanya dan menggabungkan biaya bulanan selama setahun, sehingga dapat dibandingkan dengan penawaran lainnya.</p></details>
+    <details><summary>Apakah jangka waktu yang lebih lama membuat pinjaman menjadi lebih murah?</summary><p>Tidak — itu membuat cicilannya lebih kecil tetapi pinjamannya menjadi lebih mahal. Pinjaman sebesar 100.000 dengan bunga 12% setahun memerlukan biaya 4.707 per bulan selama dua tahun dengan total bunga 12.976. Selama lima tahun cicilannya turun menjadi 2.224, tetapi bunganya naik menjadi 33.467. Pilih jangka waktu terpendek yang cicilannya masih sanggup Anda bayar dengan nyaman.</p></details>
+    <details><summary>Apa yang terjadi jika saya membayar sedikit lebih banyak setiap bulan?</summary><p>Setiap kelebihan pembayaran akan mengurangi pokok pinjaman, sehingga bunga yang dikenakan pada bulan berikutnya juga lebih kecil. Pada pinjaman tiga tahun, menambahkan 10% pada cicilan biasanya melunasi pinjaman beberapa bulan lebih cepat. Periksa ketentuan pelunasan dipercepat terlebih dahulu: beberapa pemberi pinjaman mengenakan biaya, atau tetap menghitung bunga yang sudah ditagihkan.</p></details>
+    <details><summary>Apakah ini berlaku untuk KPR, pinjaman mobil, atau pinjaman gaji?</summary><p>Ya, untuk pinjaman apa pun dengan tingkat bunga tetap dan jangka waktu tetap yang Anda cicil dalam jumlah yang sama. Alat ini tidak memodelkan suku bunga mengambang, masa tenggang bunga, pembayaran balon, atau libur cicilan; hal tersebut memerlukan jadwal dari pemberi pinjaman itu sendiri.</p></details>
+    <details><summary>Apakah informasi pinjaman saya dikirim ke mana pun?</summary><p>Tidak. Kalkulator ini berjalan sepenuhnya di tab browser Anda, dan tidak ada yang Anda ketik yang disimpan. Tutup tabnya dan data tersebut hilang.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="lc-more">
+    <h2 id="lc-more">Alat gratis lainnya</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Kalkulator Margin &amp; Diskon</h3>
+        <p>Hitung margin pada harga, sisa dari diskon, dan tambahan pajak.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Pembuat Invoice</h3>
+        <p>Cantumkan tanggal jatuh tempo yang disepakati pada invoice yang dapat dicetak oleh pelanggan.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Alat web kecil. Tidak pernah ada yang diunggah.</p>
+      </div>
+      <div>
+        <h4>Alat</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Kompresor Gambar</a></li>
+          <li><a href="../invoice-maker.html">Pembuat Invoice</a></li>
+          <li><a href="../margin-discount-calculator.html">Kalkulator Margin &amp; Diskon</a></li>
+          <li><a href="../loan-calculator.html">Kalkulator Pinjaman</a></li>
+          <li><a href="../cement-calculator.html">Kalkulator Semen</a></li>
+          <li><a href="../qr-code-generator.html">Pembuat Kode QR</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Proyek</h4>
+        <ul>
+          <li><a href="../about.html">Tentang</a></li>
+          <li><a href="../privacy.html">Privasi</a></li>
+          <li><a href="../disclaimer.html">Penyangkalan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Setiap berkas tetap berada di perangkat Anda. Tanpa kuki, tanpa analitik, tanpa akun.</span></div>
+  </div>
+</footer>
+</body>
+</html>

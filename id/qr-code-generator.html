@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pembuat Kode QR Gratis — Tautan, Wi-Fi, Kontak &amp; Parkir | Kitolo</title>
+<meta name="description" content="Buat kode QR untuk tautan, jaringan Wi-Fi, kartu kontak, atau tanda parkir yang memanggil telepon Anda. Gratis, digambar di browser Anda — PNG, SVG, atau cetak.">
+<link rel="canonical" href="https://kirolo-tools.github.io/id/qr-code-generator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Generator Kode QR Gratis — Tautan, Wi-Fi, Kontak &amp; Parkir">
+<meta property="og:description" content="Ketik tautan, nama Wi-Fi, detail Anda, atau nomor telepon dan unduh kode sebagai PNG atau SVG, atau cetak kartu parkir untuk mobil Anda. Tanpa akun, tanpa tanda air, tanpa kedaluwarsa.">
+<meta property="og:url" content="https://kirolo-tools.github.io/id/qr-code-generator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Generator Kode QR Gratis — Tautan, Wi-Fi, Kontak &amp; Parkir">
+<meta name="twitter:description" content="Kode QR untuk tautan, jaringan Wi-Fi, kartu kontak Anda, atau tanda parkir, yang dibuat di browser dalam sekejap.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.tabs{flex-wrap:wrap}
+.tabs button{flex:1 1 auto}
+.tool-shell>.panel{min-width:0}
+.park-wrap{margin-top:12px}
+#qrStage[hidden],#qrCardActions[hidden],#qrCardWrap[hidden]{display:none}
+.park-card{background:#fff;color:#111;border:2px solid #111;border-radius:16px;padding:16px 14px 18px;max-width:300px;margin:8px auto 0;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.park-card-qr{width:220px;max-width:100%;margin:0 auto}
+.park-card-qr svg{display:block;width:100%;height:auto}
+.park-card-msg{font-size:1.22rem;font-weight:800;line-height:1.3;letter-spacing:-.01em;text-align:center;margin:10px 0 0;color:#111;word-break:break-word;overflow-wrap:anywhere}
+#qrPrintArea{display:none}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 6px}}
+@media print{
+  body.printing-card .site-header,body.printing-card main,body.printing-card .site-footer{display:none!important}
+  body.printing-card #qrPrintArea{display:block!important}
+  #qrPrintArea .park-card{width:156mm;max-width:none;margin:0 auto;padding:9mm 8mm 11mm;border:2.4mm solid #111;border-radius:12mm;box-shadow:none;background:#fff;color:#111;page-break-inside:avoid}
+  #qrPrintArea .park-card-qr{width:112mm}
+  #qrPrintArea .park-card-msg{font-size:27pt;margin-top:7mm}
+}
+</style>
+<script>window.KL_LOCALE="id";</script>
+<script>window.KL_CURRENCY="IDR";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/id.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/qr.js" defer></script>
+<script src="../assets/js/qr-generator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pembuat Kode QR","url":"https://kirolo-tools.github.io/id/qr-code-generator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Apa pun (browser)","browserRequirements":"Memerlukan JavaScript","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Kode QR untuk tautan dan teks biasa","Kode masuk Wi-Fi","Kartu kontak (vCard)","Kartu telepon dan parkir yang memanggil Anda (tel:)","Kartu parkir yang dapat dicetak dengan pesan tanda","Empat tingkat koreksi kesalahan","Unduhan PNG dan SVG","Kode yang dihasilkan secara offline di browser"],"description":"Generator kode QR gratis untuk tautan, jaringan Wi-Fi, kartu kontak, dan tanda parkir dengan nomor telepon. Kode digambar di perangkat pengunjung sendiri dan dapat diunduh sebagai PNG atau SVG atau dicetak sebagai kartu parkir.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/id/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cara membuat kode QR yang berfungsi","description":"Ubah tautan, jaringan Wi-Fi, detail kontak Anda, atau nomor telepon menjadi kode QR dan unduh untuk dicetak.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Setiap browser modern"}],"step":[{"@type":"HowToStep","position":1,"name":"Pilih apa yang harus dibawa oleh kode tersebut","text":"Pilih tautan atau teks biasa, jaringan Wi-Fi, kartu kontak, atau parkir telepon, lalu ketik detailnya.","url":"https://kirolo-tools.github.io/id/qr-code-generator.html"},{"@type":"HowToStep","position":2,"name":"Atur koreksi kesalahan","text":"Sedang cocok untuk sebagian besar percetakan. Pilih Tinggi saat kode akan berukuran kecil, kotor, atau sebagian tertutup.","url":"https://kirolo-tools.github.io/id/qr-code-generator.html"},{"@type":"HowToStep","position":3,"name":"Unduh dan cetak","text":"Simpan PNG untuk layar atau poster, atau SVG saat printer menginginkan file vektor. Jaga margin putih di sekitar kode.","url":"https://kirolo-tools.github.io/id/qr-code-generator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Apakah kode QR yang dibuat di sini kedaluwarsa?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Teks dikodekan dalam pola itu sendiri, tanpa pengalihan dan tanpa server di antaranya, sehingga kode tidak pernah kedaluwarsa. Kode hanya berhenti bekerja jika tautan di baliknya berhenti bekerja."}},{"@type":"Question","name":"Berapa banyak teks yang pas dalam satu kode QR?","acceptedAnswer":{"@type":"Answer","text":"Sekitar 2.300 karakter teks biasa pada level kesalahan sedang, atau sekitar 1.200 pada level tertinggi — lebih sedikit jika teks penuh dengan aksen atau simbol. Lebih banyak teks membuat kode lebih padat, sehingga kotak menjadi lebih kecil dan Anda harus mencetaknya lebih besar atau memperpendek tautan."}},{"@type":"Question","name":"Haruskah saya selalu memilih koreksi kesalahan tertinggi?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Koreksi kesalahan yang tinggi memungkinkan kode bertahan dari goresan, cahaya buruk, dan logo kecil, tetapi itu menambahkan data koreksi kesalahan dan membuat pola menjadi lebih padat, sehingga kotak-kotak menjadi lebih kecil. Sedang adalah pilihan biasa; gunakan Tinggi hanya jika kode akan dicetak cukup besar agar kotak-kotak tersebut tetap bersih."}},{"@type":"Question","name":"Bisakah seseorang melacak siapa yang memindai kode saya?","acceptedAnswer":{"@type":"Answer","text":"Tidak dengan generator ini. Kode statis tidak memiliki penyingkat dan tidak ada pengalihan, sehingga pemindaian langsung menuju ke teks atau tautan. Penghitungan pemindaian adalah fitur dari layanan QR dinamis, dan layanan tersebut memerlukan server."}},{"@type":"Question","name":"Apakah aman memasukkan kata sandi Wi-Fi ke dalam kode QR?","acceptedAnswer":{"@type":"Answer","text":"Kode tersebut bersifat publik seperti halnya kodenya. Siapa pun yang dapat melihat dan memindainya dapat bergabung tanpa mengetik apa pun — yang merupakan hal yang persis diinginkan oleh tamu, dan bukan hal yang Anda inginkan pada jaringan dengan perangkat dan printer Anda sendiri. Jaga tamu tetap berada di jaringan terpisah, dan ubah kata sandi jika stiker hilang."}},{"@type":"Question","name":"Seberapa besar saya harus mencetak kode tersebut?","acceptedAnswer":{"@type":"Answer","text":"Setidaknya berukuran persegi 2 cm untuk ponsel yang dipegang dekat, 3 cm atau lebih untuk stiker yang dibaca dari jarak lengan, dan lebih besar untuk jendela atau poster. Uji satu cetakan dengan dua ponsel berbeda pada jarak di mana orang benar-benar akan berdiri."}},{"@type":"Question","name":"Bisakah kode QR memanggil nomor telepon?","acceptedAnswer":{"@type":"Answer","text":"Ya. Kode telepon atau parkir membawa tautan tel:, sehingga kamera atau pemindai membuka pendial dengan nomor yang siap dipanggil; penelepon tetap mengetuk panggil. Kode ini hanya menampung nomor dan bukan nama, sehingga pola tetap pendek dan mudah dibaca dari jendela mobil."}},{"@type":"Question","name":"Bagaimana cara membuat tanda parkir dengan kode QR?","acceptedAnswer":{"@type":"Answer","text":"Buka tab Telepon / Parkir, ketik nomor Anda, dan ubah pesan tanda jika Anda menginginkannya dengan kata-kata Anda sendiri. Kartu menunjukkan kode di atas pesan. Unduh sebagai PNG atau cetak, dan tinggalkan di dasbor di belakang kaca depan tempat orang yang lewat dapat memindainya dengan mudah."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/id/"},{"@type":"ListItem","position":2,"name":"Pembuat Kode QR","item":"https://kirolo-tools.github.io/id/qr-code-generator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Beranda Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="../index.html#tools">Alat</a>
+      <a href="../daily-puzzle.html">Harian</a>
+      <a href="../about.html">Tentang</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../qr-code-generator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/qr-code-generator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/qr-code-generator.html" hreflang="pt" lang="pt">PT</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Alat</a> / <span>Pembuat Kode QR</span></p>
+    <h1>Pembuat Kode QR</h1>
+    <p>Kode untuk pintu toko Anda, Wi-Fi tamu, atau kartu nama Anda, yang dibuat di ponsel di tangan Anda. Unduh sebagai PNG untuk papan nama atau SVG yang tetap tajam pada ukuran apa pun.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Apa yang harus dikandung oleh kode tersebut">
+          <button role="tab" id="tab-qr-text" aria-controls="panel-qr-text" aria-selected="true" data-qr-tab="text">Tautan atau teks</button>
+          <button role="tab" id="tab-qr-wifi" aria-controls="panel-qr-wifi" aria-selected="false" tabindex="-1" data-qr-tab="wifi">Wi-Fi</button>
+          <button role="tab" id="tab-qr-contact" aria-controls="panel-qr-contact" aria-selected="false" tabindex="-1" data-qr-tab="contact">Kartu kontak</button>
+          <button role="tab" id="tab-qr-phone" aria-controls="panel-qr-phone" aria-selected="false" tabindex="-1" data-qr-tab="phone">Telepon / Parkir</button>
+        </div>
+
+        <section id="panel-qr-text" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-text" data-qr-panel="text">
+          <div class="field">
+            <label for="qrText">Apa isi kode tersebut?</label>
+            <textarea id="qrText" rows="3" spellcheck="false" placeholder="https://your-shop.example">https://kirolo-tools.github.io/qr-code-generator.html</textarea>
+            <p class="hint">Alamat web, nomor telepon, alamat, atau pesan singkat. Setiap kamera ponsel dapat membacanya — tidak perlu aplikasi.</p>
+          </div>
+        </section>
+
+        <section id="panel-qr-wifi" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-wifi" data-qr-panel="wifi" hidden>
+          <div class="field">
+            <label for="qrSsid">Nama jaringan (SSID)</label>
+            <input type="text" id="qrSsid" autocomplete="off" spellcheck="false" placeholder="Tamu Casa Verde">
+          </div>
+          <div class="field">
+            <label for="qrPass">Kata sandi</label>
+            <input type="text" id="qrPass" autocomplete="off" spellcheck="false" placeholder="yang Anda berikan kepada tamu">
+            <p class="hint">Biarkan kosong untuk jaringan tanpa kata sandi.</p>
+          </div>
+          <div class="field">
+            <label for="qrSec">Keamanan</label>
+            <select id="qrSec">
+              <option value="WPA">WPA / WPA2 / WPA3</option>
+              <option value="WEP">WEP (router sangat lama)</option>
+              <option value="nopass">Terbuka, tanpa kata sandi</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="label">Jenis jaringan</span>
+            <label class="check"><input type="checkbox" id="qrHidden" aria-label="Jaringan tersembunyi"> <span>Jaringan tersembunyi</span></label>
+          </div>
+          <p class="tiny">Siapa pun yang dapat melihat kode ini dapat bergabung tanpa mengetik apa pun. Gunakan jaringan tamu daripada jaringan tempat perangkat Anda terhubung.</p>
+        </section>
+
+        <section id="panel-qr-contact" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-contact" data-qr-panel="contact" hidden>
+          <div class="field">
+            <label for="qrName">Nama lengkap</label>
+            <input type="text" id="qrName" autocomplete="off" placeholder="Ana Reyes">
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="qrOrg">Bisnis <span class="tiny">(opsional)</span></label>
+              <input type="text" id="qrOrg" autocomplete="off" placeholder="Casa Verde Repairs">
+            </div>
+            <div class="field">
+              <label for="qrPhone">Telepon</label>
+              <input type="tel" id="qrPhone" autocomplete="off" placeholder="+63 917 123 4567">
+            </div>
+          </div>
+          <div class="field">
+            <label for="qrEmail">Email <span class="tiny">(opsional)</span></label>
+            <input type="email" id="qrEmail" autocomplete="off" placeholder="Opsional">
+          </div>
+          <p class="tiny">Disimpan sebagai vCard: memindainya menawarkan untuk menambahkan kontak, tanpa perlu mengetik ulang.</p>
+        </section>
+
+        <section id="panel-qr-phone" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-phone" data-qr-panel="phone" hidden>
+          <div class="field">
+            <label for="qrTel">Nomor telepon</label>
+            <input type="tel" id="qrTel" autocomplete="off" inputmode="tel" spellcheck="false" placeholder="+1 555 0199">
+            <p class="hint">Pemindaian membuka dialer dengan nomor ini siap dipanggil. Spasi dihilangkan; digit, tanda hubung, dan tanda + di awal tetap ada di dalam kode. Tambahkan kode negara Anda jika pengunjung mungkin datang dari luar negeri.</p>
+          </div>
+          <div class="field">
+            <label for="qrPhoneMsg">Pesan tanda</label>
+            <input type="text" id="qrPhoneMsg" autocomplete="off" maxlength="80" placeholder="Parkir sementara — Pindai untuk menelepon">
+            <p class="hint">Dicetak dalam huruf besar di bawah kode pada kartu. Ubah ke apa pun yang Anda inginkan untuk dilihat pembaca.</p>
+          </div>
+          <p class="tiny">Kode ini hanya menyimpan nomor telepon Anda, dan siapa pun yang memindainya dapat menelepon Anda. Parkir di tempat yang mudah dilihat kartunya.</p>
+        </section>
+
+        <div class="row" style="margin-top:16px">
+          <div class="field">
+            <label for="qrEc">Koreksi kesalahan</label>
+            <select id="qrEc">
+              <option value="L">Rendah (7%)</option>
+              <option value="M" selected>Sedang (15%)</option>
+              <option value="Q">Kuartil (25%)</option>
+              <option value="H">Tinggi (30%)</option>
+            </select>
+            <p class="hint">Level yang lebih tinggi tahan terhadap goresan dan cahaya buruk, tetapi menyisakan lebih sedikit ruang untuk teks.</p>
+          </div>
+          <div class="field">
+            <label for="qrSize">Ukuran unduhan</label>
+            <select id="qrSize">
+              <option value="256">256 px</option>
+              <option value="512" selected>512 px</option>
+              <option value="1024">1024 px</option>
+            </select>
+            <p class="hint">Hanya memengaruhi unduhan; polanya tetap sama.</p>
+          </div>
+        </div>
+        <p class="status" id="qrStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <section class="panel" aria-labelledby="qr-preview-h">
+        <h2 id="qr-preview-h">Kode Anda</h2>
+        <div class="qr-stage is-empty" id="qrStage">
+          <p class="tiny" id="qrEmpty">Ketik tautan, nama jaringan, atau detail Anda, dan kode akan muncul di sini.</p>
+          <div class="qr-preview" id="qrPreview" hidden></div>
+        </div>
+        <div class="park-wrap" id="qrCardWrap" hidden>
+          <p class="tiny">Kartu parkir — ini yang diunduh dan dicetak.</p>
+          <div class="park-card" id="qrCard"></div>
+        </div>
+        <p class="tiny" id="qrMeta"></p>
+        <p class="tiny" id="qrNote"></p>
+        <div class="btn-row" id="qrCardActions" hidden>
+          <button class="btn btn-primary" type="button" id="qrDlCard" disabled>Unduh PNG kartu</button>
+          <button class="btn btn-ghost" type="button" id="qrPrintCard" disabled>Cetak kartu parkir</button>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="qrDlPng" disabled>Unduh PNG</button>
+          <button class="btn btn-ghost" type="button" id="qrDlSvg" disabled>Unduh SVG</button>
+        </div>
+        <p class="tiny" style="margin-top:12px">Digambar di tab ini: tidak ada yang Anda ketik dikirim ke mana pun atau disimpan. Tidak ada pemendek di balik kode, sehingga tidak pernah kedaluwarsa dan tidak ada yang menghitung pemindaian.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="qr-print-h">
+    <h2 id="qr-print-h">Cetak agar benar-benar bisa dipindai</h2>
+    <p>Kode QR yang terlihat bagus di layar bisa gagal pada stiker: terlalu kecil, terlalu mengilap, atau terlalu dekat dengan tepi label. Hal-hal inilah yang menentukan apakah pemindaian pertama berhasil.</p>
+    <ul class="prose-list">
+      <li><b>Ukuran terhadap jarak.</b> Ponsel yang dipegang 20 cm membaca kode 2 cm. Dari jarak lengan, gunakan 3 cm; pada jendela toko atau poster, buat lebih besar — sekitar 1 cm kode untuk setiap 10 cm jarak lihat.</li>
+      <li><b>Pertahankan batas putih.</b> Zona tenang adalah bagian dari kode. Sisakan setidaknya empat modul latar belakang polos, dan jangan pernah mencetak kode menempel pada tepi berwarna.</li>
+      <li><b>Gelap di atas terang, hasil akhir matte.</b> Hitam di atas putih adalah yang paling aman. Laminasi mengilap dan kaca di balik jendela memantulkan kilatan ponsel dan membingungkan pemindai.</li>
+      <li><b>Pendekkan sebelum Anda mencetak.</b> Karakter yang lebih sedikit memberikan kotak yang lebih besar. Jika kode terlihat padat, potong parameter tambahan dari tautan alih-alih mencetaknya dua kali lipat.</li>
+      <li><b>Uji yang asli.</b> Cetak satu salinan, dan pindai dengan dua ponsel berbeda pada jarak tempat orang berdiri. Satu pengujian itu menghemat sekotak stiker yang tidak dapat digunakan.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section" aria-labelledby="qr-uses-h">
+    <h2 id="qr-uses-h">Apa yang dimasukkan orang ke dalam kode</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Wi-Fi tamu tanpa salah eja</h3>
+        <p>Kartu di konter atau di apartemen sewaan: tamu memindai, ponsel menawarkan untuk bergabung, tidak ada yang membacakan kata sandi 14 karakter tiga kali.</p>
+      </div>
+      <div class="card">
+        <h3>Daftar harga di setiap meja</h3>
+        <p>Satu kode yang mengarah ke menu, papan harian, atau katalog. Saat harga berubah, Anda mengedit halamannya, bukan cetakannya.</p>
+      </div>
+      <div class="card">
+        <h3>Kartu nama yang mengetik sendiri</h3>
+        <p>Nama, toko, dan nomor telepon dalam satu pemindaian, disimpan langsung ke kontak pelanggan. Berguna di van, stan pasar, atau invoice.</p>
+      </div>
+      <div class="card">
+        <h3>Bayar, panggil, atau pesan dalam satu langkah</h3>
+        <p>Tautan pembayaran, obrolan WhatsApp, atau nomor telepon pada kuitansi: semakin sedikit yang harus diketik pelanggan, semakin sering mereka melanjutkan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="qr-faq-h">
+    <h2 id="qr-faq-h">Pertanyaan kode QR</h2>
+    <details><summary>Apakah kode QR yang dibuat di sini kedaluwarsa?</summary><p>Tidak. Teks dikodekan dalam pola itu sendiri, tanpa pengalihan dan tanpa server di antaranya, sehingga kode tidak pernah kedaluwarsa. Kode hanya berhenti bekerja jika tautan di baliknya berhenti bekerja.</p></details>
+    <details><summary>Berapa banyak teks yang pas dalam satu kode QR?</summary><p>Sekitar 2.300 karakter teks biasa pada level kesalahan sedang, atau sekitar 1.200 pada level tertinggi — lebih sedikit jika teks penuh dengan aksen atau simbol. Lebih banyak teks membuat kode lebih padat, sehingga kotak menjadi lebih kecil dan Anda harus mencetaknya lebih besar atau memperpendek tautan.</p></details>
+    <details><summary>Haruskah saya selalu memilih koreksi kesalahan tertinggi?</summary><p>Tidak. Koreksi kesalahan yang tinggi memungkinkan kode bertahan dari goresan, cahaya buruk, dan logo kecil, tetapi itu menambahkan data koreksi kesalahan dan membuat pola menjadi lebih padat, sehingga kotak-kotak menjadi lebih kecil. Sedang adalah pilihan biasa; gunakan Tinggi hanya jika kode akan dicetak cukup besar agar kotak-kotak tersebut tetap bersih.</p></details>
+    <details><summary>Bisakah seseorang melacak siapa yang memindai kode saya?</summary><p>Tidak dengan generator ini. Kode statis tidak memiliki penyingkat dan tidak ada pengalihan, sehingga pemindaian langsung menuju ke teks atau tautan. Penghitungan pemindaian adalah fitur dari layanan QR dinamis, dan layanan tersebut memerlukan server.</p></details>
+    <details><summary>Apakah aman memasukkan kata sandi Wi-Fi ke dalam kode QR?</summary><p>Kode tersebut bersifat publik seperti halnya kodenya. Siapa pun yang dapat melihat dan memindainya dapat bergabung tanpa mengetik apa pun — yang merupakan hal yang persis diinginkan oleh tamu, dan bukan hal yang Anda inginkan pada jaringan dengan perangkat dan printer Anda sendiri. Jaga tamu tetap berada di jaringan terpisah, dan ubah kata sandi jika stiker hilang.</p></details>
+    <details><summary>Seberapa besar saya harus mencetak kode tersebut?</summary><p>Setidaknya berukuran persegi 2 cm untuk ponsel yang dipegang dekat, 3 cm atau lebih untuk stiker yang dibaca dari jarak lengan, dan lebih besar untuk jendela atau poster. Uji satu cetakan dengan dua ponsel berbeda pada jarak di mana orang benar-benar akan berdiri.</p></details>
+    <details><summary>Bisakah kode QR memanggil nomor telepon?</summary><p>Ya. Kode telepon atau parkir membawa tautan tel:, sehingga kamera atau pemindai membuka pendial dengan nomor yang siap dipanggil; penelepon tetap mengetuk panggil. Kode ini hanya menampung nomor dan bukan nama, sehingga pola tetap pendek dan mudah dibaca dari jendela mobil.</p></details>
+    <details><summary>Bagaimana cara membuat tanda parkir dengan kode QR?</summary><p>Buka tab Telepon / Parkir, ketik nomor Anda, dan ubah pesan tanda jika Anda menginginkannya dengan kata-kata Anda sendiri. Kartu menunjukkan kode di atas pesan. Unduh sebagai PNG atau cetak, dan tinggalkan di dasbor di belakang kaca depan tempat orang yang lewat dapat memindainya dengan mudah.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="qr-more-h">
+    <h2 id="qr-more-h">Alat gratis lainnya</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Pembuat Invoice</h3>
+        <p>Letakkan kode pindai-untuk-membayar di sebelah total pada invoice Anda.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Kompresor Gambar</h3>
+        <p>Kecilkan foto sebelum Anda mengunggah tanda tersebut secara online.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Alat web kecil. Tidak pernah ada yang diunggah.</p>
+      </div>
+      <div>
+        <h4>Alat</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Kompresor Gambar</a></li>
+          <li><a href="../invoice-maker.html">Pembuat Invoice</a></li>
+          <li><a href="../margin-discount-calculator.html">Kalkulator Margin &amp; Diskon</a></li>
+          <li><a href="../qr-code-generator.html">Pembuat Kode QR</a></li>
+          <li><a href="../loan-calculator.html">Kalkulator Pinjaman</a></li>
+          <li><a href="../cement-calculator.html">Kalkulator Semen</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Proyek</h4>
+        <ul>
+          <li><a href="../about.html">Tentang</a></li>
+          <li><a href="../privacy.html">Privasi</a></li>
+          <li><a href="../disclaimer.html">Penyangkalan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Setiap berkas tetap berada di perangkat Anda. Tanpa kuki, tanpa analitik, tanpa akun.</span></div>
+  </div>
+</footer>
+<div id="qrPrintArea" aria-hidden="true"></div>
+</body>
+</html>

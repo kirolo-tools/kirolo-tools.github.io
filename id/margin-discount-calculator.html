@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalkulator Margin, Markup, Diskon, PPN &amp; Tip | Kitolo</title>
+<meta name="description" content="Hitung margin dan markup dari biaya dan harga, harga setelah diskon, PPN dua arah, atau tagihan yang dibagi dengan tip. Gratis dan instan di browser Anda.">
+<link rel="canonical" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Kalkulator Margin, Markup, Diskon, PPN &amp; Tip">
+<meta property="og:description" content="Biaya dan harga masuk, margin dan markup keluar. Diskon, PPN dua arah, pembagian tip. Instan dan gratis.">
+<meta property="og:url" content="https://kirolo-tools.github.io/id/margin-discount-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kalkulator Margin, Markup, Diskon, PPN &amp; Tip">
+<meta name="twitter:description" content="Margin, markup, diskon, PPN, dan tip — instan, di browser.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="id";</script>
+<script>window.KL_CURRENCY="IDR";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/id.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/margin.js" defer></script>
+<script src="../assets/js/margin-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Margin, Diskon, PPN & Tip","url":"https://kirolo-tools.github.io/id/margin-discount-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Apa pun (browser)","browserRequirements":"Memerlukan JavaScript","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Margin dan markup dari biaya dan harga","Harga yang diperlukan untuk target margin","Diskon tunggal dan ganda","PPN ditambahkan atau dihapus","Tip dan pembagian tagihan"],"description":"Kalkulator toko untuk margin, markup, diskon, PPN, dan tip. Berfungsi di browser tanpa akun.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/id/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Apa perbedaan antara margin dan markup?","acceptedAnswer":{"@type":"Answer","text":"Margin membandingkan keuntungan dengan harga jual: (harga − biaya) ÷ harga. Markup membandingkan keuntungan yang sama dengan biaya: (harga − biaya) ÷ biaya. Membeli dengan harga 80 dan menjual dengan harga 100 adalah margin 20% tetapi markup 25%, itulah sebabnya kedua angka tersebut tidak pernah cocok."}},{"@type":"Question","name":"Jika saya ingin margin 30%, berapa harga yang harus saya tetapkan?","acceptedAnswer":{"@type":"Answer","text":"Bagi biaya dengan 1 dikurangi margin, jadi biaya ÷ 0,7. Biaya 70 memerlukan harga 100 untuk margin 30%. Menambahkan 30% ke biaya hanya akan menghasilkan margin 23%."}},{"@type":"Question","name":"Bagaimana cara mengeluarkan PPN dari harga yang sudah termasuk PPN?","acceptedAnswer":{"@type":"Answer","text":"Bagi dengan 1 ditambah tarif. Pada PPN 20%, 120 ÷ 1,2 = 100 bersih dan 20 PPN. Mengurangi 20% dari 120 secara keliru akan menghasilkan 96."}},{"@type":"Question","name":"Apakah dua diskon 20% sama dengan potongan 40%?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Diskon kedua berlaku untuk harga yang sudah didiskon, sehingga dua diskon 20% berjumlah potongan 36% secara total (0,8 × 0,8 = 0,64), bukan 40%."}},{"@type":"Question","name":"Haruskah tip dihitung sebelum atau sesudah pajak?","acceptedAnswer":{"@type":"Answer","text":"Keduanya dapat diterima, tetapi memberi tip pada jumlah sebelum pajak adalah kebiasaan yang lebih adil jika pajak tinggi. Kalkulator ini menghitung tip pada tagihan yang Anda masukkan, jadi masukkan angka sebelum pajak jika itu yang Anda sukai."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/id/"},{"@type":"ListItem","position":2,"name":"Kalkulator Margin & Diskon","item":"https://kirolo-tools.github.io/id/margin-discount-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Beranda Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="../index.html#tools">Alat</a>
+      <a href="../daily-puzzle.html">Harian</a>
+      <a href="../about.html">Tentang</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../margin-discount-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/margin-discount-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/margin-discount-calculator.html" hreflang="pt" lang="pt">PT</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Alat</a> / <span>Kalkulator Margin &amp; Diskon</span></p>
+    <h1>Kalkulator Margin, Diskon &amp; PPN</h1>
+    <p>Empat perhitungan yang dilakukan toko setiap hari: berapa laba yang dihasilkan suatu harga, berapa biaya penjualan sebenarnya, apa pengaruh pajak terhadapnya, dan berapa bagian masing-masing orang di meja.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Jenis kalkulator">
+          <button role="tab" id="tab-margin" aria-controls="panel-margin" aria-selected="true">Margin</button>
+          <button role="tab" id="tab-discount" aria-controls="panel-discount" aria-selected="false" tabindex="-1">Diskon</button>
+          <button role="tab" id="tab-vat" aria-controls="panel-vat" aria-selected="false" tabindex="-1">PPN / pajak</button>
+          <button role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1">Tip</button>
+        </div>
+
+        <section id="panel-margin" class="tabpanel" role="tabpanel" aria-labelledby="tab-margin">
+          <h2>Berapa hasil dari harga ini?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="mCost">Biaya per unit Anda</label>
+              <input type="number" id="mCost" inputmode="decimal" min="0" step="any" value="80">
+            </div>
+            <div class="field">
+              <label for="mPrice">Harga jual Anda</label>
+              <input type="number" id="mPrice" inputmode="decimal" min="0" step="any" value="100">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Keuntungan per unit</span><b id="mProfit">20</b></div>
+            <div class="line"><span>Margin</span><b id="mMargin">20.00%</b></div>
+            <div class="line"><span>Markup</span><b id="mMarkup">25.00%</b></div>
+            <div class="line total"><span>Keuntungan dari 10 unit</span><b id="mTen">200</b></div>
+          </div>
+          <p class="tiny">Margin adalah keuntungan dibagi harga jual; markup adalah keuntungan yang sama dibagi biaya. Keduanya tidak pernah sama, di sinilah kesalahan penetapan harga bermula.</p>
+
+          <h3 style="margin-top:20px">Harga untuk target margin</h3>
+          <div class="row">
+            <div class="field">
+              <label for="mTarget">Margin yang diinginkan %</label>
+              <input type="number" id="mTarget" inputmode="decimal" min="0" max="99" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="mFixed">Biaya tetap bulanan <span class="tiny">(opsional)</span></label>
+              <input type="number" id="mFixed" inputmode="decimal" min="0" step="any" value="0" placeholder="sewa, listrik, upah">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Jual seharga</span><b id="mTargetPrice">–</b></div>
+            <div class="line"><span>Keuntungan per unit</span><b id="mTargetProfit">–</b></div>
+            <div class="line" id="mBreakRow" style="display:none"><span>Unit untuk menutup biaya tetap</span><b id="mBreak">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-discount" class="tabpanel" role="tabpanel" aria-labelledby="tab-discount" hidden>
+          <h2>Apa yang tersisa dari diskon?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="dPrice">Harga asli</label>
+              <input type="number" id="dPrice" inputmode="decimal" min="0" step="any" value="250">
+            </div>
+            <div class="field">
+              <label for="dPct">Diskon %</label>
+              <input type="number" id="dPct" inputmode="decimal" min="0" max="100" step="any" value="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dPct2">Diskon kedua % <span class="tiny">(opsional, diterapkan setelah yang pertama)</span></label>
+            <input type="number" id="dPct2" inputmode="decimal" min="0" max="100" step="any" value="0">
+          </div>
+          <div class="result">
+            <div class="line"><span>Anda hemat</span><b id="dSave">37,50</b></div>
+            <div class="line"><span>Total diskon</span><b id="dOff">15.00%</b></div>
+            <div class="line total"><span>Pelanggan membayar</span><b id="dFinal">212,50</b></div>
+          </div>
+          <p class="tiny">Dua diskon 20% adalah potongan 36%, bukan 40%: diskon kedua diterapkan pada harga yang sudah dikurangkan.</p>
+
+          <h3 style="margin-top:20px">Hitung mundur</h3>
+          <div class="row">
+            <div class="field">
+              <label for="rFinal">Harga yang dibayar</label>
+              <input type="number" id="rFinal" inputmode="decimal" min="0" step="any" value="85">
+            </div>
+            <div class="field">
+              <label for="rPct">Diskon yang diterapkan %</label>
+              <input type="number" id="rPct" inputmode="decimal" min="0" max="99" step="any" value="15">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Harga asli adalah</span><b id="rOrig">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-vat" class="tabpanel" role="tabpanel" aria-labelledby="tab-vat" hidden>
+          <h2>Tambah atau hapus PPN</h2>
+          <div class="field">
+            <label for="vMode">Cara mana?</label>
+            <select id="vMode">
+              <option value="add">Tambahkan pajak ke harga sebelum pajak (netto → bruto)</option>
+              <option value="remove">Keluarkan pajak dari harga yang sudah mencakupnya (bruto → netto)</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="vAmount" id="vAmountLabel">Jumlah sebelum pajak</label>
+              <input type="number" id="vAmount" inputmode="decimal" min="0" step="any" value="1000">
+            </div>
+            <div class="field">
+              <label for="vRate">Tarif pajak %</label>
+              <input type="number" id="vRate" inputmode="decimal" min="0" step="any" value="12">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Harga sebelum pajak</span><b id="vNet">–</b></div>
+            <div class="line"><span>Pajak</span><b id="vTax">–</b></div>
+            <div class="line total"><span>Harga dengan pajak</span><b id="vGross">–</b></div>
+          </div>
+          <p class="tiny">Untuk menghapus pajak, bagi dengan 1 + tarif. Pada PPN 20%, 120 menjadi 100 netto — bukan 96.</p>
+        </section>
+
+        <section id="panel-tip" class="tabpanel" role="tabpanel" aria-labelledby="tab-tip" hidden>
+          <h2 id="tip">Bagi tagihan</h2>
+          <div class="row">
+            <div class="field">
+              <label for="tBill">Jumlah tagihan</label>
+              <input type="number" id="tBill" inputmode="decimal" min="0" step="any" value="1200">
+            </div>
+            <div class="field">
+              <label for="tPct">Tip %</label>
+              <input type="number" id="tPct" inputmode="decimal" min="0" step="any" value="10">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tPeople">Berapa orang?</label>
+            <input type="number" id="tPeople" inputmode="numeric" min="1" step="1" value="4">
+          </div>
+          <div class="result">
+            <div class="line"><span>Tip</span><b id="tTip">–</b></div>
+            <div class="line"><span>Total yang harus dibayar</span><b id="tTotal">–</b></div>
+            <div class="line total"><span>Masing-masing orang</span><b id="tEach">–</b></div>
+          </div>
+          <p class="tiny">Masukkan tagihan sebelum pajak jika Anda lebih suka memberi tip pada makanan alih-alih pada pajak.</p>
+        </section>
+      </div>
+
+      <section class="panel sticky prose" aria-labelledby="formula-h">
+        <h2 id="formula-h">Rumusnya, secara jelas</h2>
+        <ul style="font-size:.92rem">
+          <li><b>Margin %</b> = (harga − biaya) ÷ harga × 100</li>
+          <li><b>Markup %</b> = (harga − biaya) ÷ biaya × 100</li>
+          <li><b>Harga untuk margin</b> = biaya ÷ (1 − margin)</li>
+          <li><b>Setelah diskon</b> = harga × (1 − diskon)</li>
+          <li><b>Pajak yang dihapus</b> = kotor ÷ (1 + tarif)</li>
+        </ul>
+        <div class="callout" style="font-size:.88rem">
+          <b>Cek cepat kewajaran</b><br>
+          <span>Markup 50% adalah margin 33%. Markup 100% adalah margin 50%. Jika seseorang menjanjikan "keuntungan 50%" dan maksudnya adalah markup, Anda diberi tahu tentang 33% dari harga.</span>
+        </div>
+        <p class="tiny">Angka-angka ini adalah perhitungan aritmetika murni: tidak ada aturan pajak, biaya, atau konversi mata uang yang diterapkan.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="mc-tips">
+    <h2 id="mc-tips">Menentukan harga toko kecil tanpa spreadsheet</h2>
+    <p>Tiga angka menentukan apakah sebuah toko bertahan: berapa biaya barang yang sampai di tangan Anda, berapa harga jualnya, dan berapa banyak yang Anda jual. Kalkulator ini menjawab dua hal pertama dalam sekejap; yang ketiga adalah tugas Anda di kasir.</p>
+    <ul>
+      <li><b>Biaya adalah biaya sampai di tempat.</b> Harga beli ditambah pengiriman, bea cukai, dan kemasan apa pun yang Anda tambahkan. Biaya pengiriman 10% di atas margin 20% memangkas separuhnya.</li>
+      <li><b>Tentukan margin, bukan markup.</b> Margin dibandingkan dengan uang yang masuk, sehingga dapat dijumlahkan: 30% + 10% + 5% overhead menyisakan 55% dari harga untuk hal lainnya.</li>
+      <li><b>Diskon berasal dari keuntungan, bukan pendapatan.</b> Diskon 15% pada margin 30% memotong separuh keuntungan Anda. Periksa margin sebelum Anda mencetak tanda obral.</li>
+      <li><b>Ketahui posisi PPN Anda.</b> Jika harga sudah termasuk PPN, jumlah kotor bukanlah pendapatan Anda, melainkan jumlah bersih. Menghapus 12% dari 1.120 memberikan 1.000, bukan 985,60.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="mc-faq">
+    <h2 id="mc-faq">Pertanyaan kalkulator</h2>
+    <details><summary>Apa perbedaan antara margin dan markup?</summary><p>Margin membandingkan keuntungan dengan harga jual: (harga − biaya) ÷ harga. Markup membandingkan keuntungan yang sama dengan biaya: (harga − biaya) ÷ biaya. Membeli dengan harga 80 dan menjual dengan harga 100 adalah margin 20% tetapi markup 25%, itulah sebabnya kedua angka tersebut tidak pernah cocok.</p></details>
+    <details><summary>Jika saya ingin margin 30%, berapa harga yang harus saya tetapkan?</summary><p>Bagi biaya dengan 1 dikurangi margin, jadi biaya ÷ 0,7. Biaya 70 memerlukan harga 100 untuk margin 30%. Menambahkan 30% ke biaya hanya akan menghasilkan margin 23%.</p></details>
+    <details><summary>Bagaimana cara mengeluarkan PPN dari harga yang sudah termasuk PPN?</summary><p>Bagi dengan 1 ditambah tarif. Pada PPN 20%, 120 ÷ 1,2 = 100 bersih dan 20 PPN. Mengurangi 20% dari 120 secara keliru akan menghasilkan 96.</p></details>
+    <details><summary>Apakah dua diskon 20% sama dengan potongan 40%?</summary><p>Tidak. Diskon kedua berlaku untuk harga yang sudah didiskon, sehingga dua diskon 20% berjumlah potongan 36% secara total (0,8 × 0,8 = 0,64), bukan 40%.</p></details>
+    <details><summary>Haruskah tip dihitung sebelum atau sesudah pajak?</summary><p>Keduanya dapat diterima, tetapi memberi tip pada jumlah sebelum pajak adalah kebiasaan yang lebih adil jika pajak tinggi. Kalkulator ini menghitung tip pada tagihan yang Anda masukkan, jadi masukkan angka sebelum pajak jika itu yang Anda sukai.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="mc-more">
+    <h2 id="mc-more">Alat gratis lainnya</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Pembuat Invoice</h3>
+        <p>Ubah harga yang baru saja Anda hitung menjadi invoice yang dapat Anda cetak.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Kompresor Gambar</h3>
+        <p>Kecilkan foto produk sebelum Anda mengunggahnya secara online.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Alat web kecil. Tidak pernah ada yang diunggah.</p>
+      </div>
+      <div>
+        <h4>Alat</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Kompresor Gambar</a></li>
+          <li><a href="../invoice-maker.html">Pembuat Invoice</a></li>
+          <li><a href="../margin-discount-calculator.html">Kalkulator Margin &amp; Diskon</a></li>
+          <li><a href="../qr-code-generator.html">Pembuat Kode QR</a></li>
+          <li><a href="../loan-calculator.html">Kalkulator Pinjaman</a></li>
+          <li><a href="../cement-calculator.html">Kalkulator Semen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Proyek</h4>
+        <ul>
+          <li><a href="../about.html">Tentang</a></li>
+          <li><a href="../privacy.html">Privasi</a></li>
+          <li><a href="../disclaimer.html">Penyangkalan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Setiap berkas tetap berada di perangkat Anda. Tanpa kuki, tanpa analitik, tanpa akun.</span></div>
+  </div>
+</footer>
+</body>
+</html>

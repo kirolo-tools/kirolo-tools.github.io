@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalkulator Semen, Pasir &amp; Kerikil — Sak per m³ | Kitolo</title>
+<meta name="description" content="Hitung berapa banyak sak semen yang dibutuhkan oleh pelat beton, kolom, atau plesteran, ditambah pasir, kerikil, dan air. Enam perbandingan campuran nominal, sak 50, 40, atau 25 kg.">
+<link rel="canonical" href="https://kirolo-tools.github.io/id/cement-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Kalkulator Semen, Pasir &amp; Kerikil">
+<meta property="og:description" content="Sak semen, meter kubik pasir dan kerikil, liter air — dihitung dari ukuran pekerjaan dan perbandingan campuran di proyek.">
+<meta property="og:url" content="https://kirolo-tools.github.io/id/cement-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kalkulator Semen, Pasir &amp; Kerikil">
+<meta name="twitter:description" content="Berapa banyak sak untuk pengecoran ini? Sak, pasir, kerikil, dan air, dihitung langsung di ponsel Anda.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.qty{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.qty caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.qty th{text-align:right;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-3);font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line-2);line-height:1.25;vertical-align:bottom}
+.qty td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.qty th:first-child,.qty td:first-child{text-align:left;color:var(--ink);font-weight:600}
+.qty tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tool-shell>.panel{min-width:0}
+.unitsec{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.unitsec label{font-size:.8rem;color:var(--ink-3)}
+.unitsec select{width:auto;min-width:120px}
+[data-unit]{color:var(--ink-3);font-weight:500}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 7px}.qty{font-size:.79rem}.qty th,.qty td{padding-left:3px;padding-right:3px}}
+</style>
+<script>window.KL_LOCALE="id";</script>
+<script>window.KL_CURRENCY="IDR";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/id.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/cement.js" defer></script>
+<script src="../assets/js/cement-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Semen, Pasir, dan Kerikil","url":"https://kirolo-tools.github.io/id/cement-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Apa pun (browser)","browserRequirements":"Memerlukan JavaScript","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Sak semen untuk pelat beton, pondasi telapak, kolom, plesteran, atau volume yang sudah diketahui","Pasir, kerikil, dan air untuk pekerjaan yang sama","Enam perbandingan campuran nominal dari M5 hingga M25 ditambah perbandingan campuran kustom","Sak 50 kg, 40 kg, dan 25 kg","Menerima satuan kaki, inci, dan kaki persegi","Daftar pesanan untuk disalin ke toko"],"description":"Berapa banyak sak semen yang dibutuhkan suatu pekerjaan, beserta pasir, kerikil, dan air yang harus dipesan, dari volume pekerjaan dan perbandingan campuran.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/id/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Berapa banyak sak 50 kg semen yang ada dalam satu meter kubik beton?","acceptedAnswer":{"@type":"Answer","text":"Hal itu bergantung pada perbandingan campuran. Pada perbandingan 1 : 1.5 : 3 (M20), satu meter kubik beton jadi membutuhkan 403 kg semen, yaitu 8,06 sak 50 kg, jadi beli 9 sak. Campuran yang lebih kurus menggunakan lebih sedikit: 1 : 3 : 6 (M10) membutuhkan 222 kg, sekitar 5 sak. Satu meter kubik mortar untuk plesteran atau pekerjaan bata menggunakan jauh lebih sedikit semen daripada satu meter kubik beton."}},{"@type":"Question","name":"Mengapa satu meter kubik membutuhkan 1,54 meter kubik bahan kering?","acceptedAnswer":{"@type":"Answer","text":"Semen, pasir, dan kerikil lepas dipenuhi oleh rongga udara. Pencampuran dengan air dan pemadatan menutup rongga-rongga tersebut, sehingga beton jadi memakan lebih sedikit ruang daripada tumpukan kering yang terpisah. Praktik di proyek menggunakan 1,54 untuk beton dan 1,33 untuk mortar semen-pasir; kalkulator ini menampilkan dan menggunakan faktor yang sesuai dengan pekerjaan tersebut."}},{"@type":"Question","name":"Apakah sak 40 kg mengubah hasilnya?","acceptedAnswer":{"@type":"Answer","text":"Berat semen tetap sama; hanya jumlah saknya yang berubah. 403 kg adalah 9 sak 50 kg, 11 sak 40 kg, atau 17 sak 25 kg. Ubah ukuran sak pada halaman dan jumlahnya akan menyesuaikan, karena sak dibeli secara utuh."}},{"@type":"Question","name":"Berapa banyak air yang masuk ke dalam campuran?","acceptedAnswer":{"@type":"Answer","text":"Faktor air semen sekitar 0,5 berdasarkan berat adalah titik awal yang biasa: 403 kg semen dengan kira-kira 200 liter. Sebagian besar standar membatasi M20 pada 30 liter per sak 50 kg, yaitu perbandingan 0,6. Air ekstra membuat campuran lebih mudah disebar dan secara nyata menjadi lebih lemah, jadi tambahkan air ke dalam mesin pengaduk, bukan ke tumpukan bahan."}},{"@type":"Question","name":"Berapa banyak sak untuk pelat beton ukuran 10 ft kali 10 ft, dengan ketebalan 4 inci?","acceptedAnswer":{"@type":"Answer","text":"Pelat beton tersebut adalah 0,94 meter kubik beton. Pada M20, pelat tersebut membutuhkan 381 kg semen, jadi 8 sak 50 kg, dengan sekitar 0,40 meter kubik pasir dan 0,79 meter kubik kerikil sebelum cadangan ditambahkan."}},{"@type":"Question","name":"Haruskah saya memesan cadangan untuk bahan yang terbuang?","acceptedAnswer":{"@type":"Answer","text":"Ya. Lima persen mencakup bahan yang tumpah, sub-dasar yang tidak rata, dan mortar yang tertinggal di dalam mesin pengaduk; sepuluh persen lebih aman untuk pengadukan manual, tanah yang kasar, atau pelat beton besar yang dicor dalam beberapa tahap. Sak dijual utuh, sehingga jumlah sak sudah dibulatkan ke sak berikutnya."}},{"@type":"Question","name":"Apakah perbandingan campuran nominal sudah cukup untuk pelat beton struktural?","acceptedAnswer":{"@type":"Answer","text":"Perbandingan campuran nominal hingga M20 diterima untuk pekerjaan biasa oleh banyak standar. Balok, kolom, dan apa pun yang dirancang oleh insinyur harus mengikuti perbandingan campuran desain pada gambar kerja, yang ditentukan melalui pengujian alih-alih perbandingan volume. Halaman ini melakukan perhitungan aritmetika, bukan rekayasa: periksa gambar kerja sebelum Anda mengecor."}},{"@type":"Question","name":"Apakah ukuran saya dikirim ke mana pun?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Kalkulator ini berjalan di dalam tab browser ini, tidak membuat permintaan jaringan, dan tidak menyimpan apa pun. Tutup tab tersebut dan angka-angkanya akan hilang."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cara menghitung seberapa banyak semen yang dibutuhkan suatu pekerjaan","description":"Masukkan ukuran pekerjaan dan perbandingan campuran, lalu baca jumlah sak, pasir, dan kerikil yang harus dipesan.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Setiap browser modern"}],"step":[{"@type":"HowToStep","position":1,"name":"Pilih pekerjaan","text":"Pilih pelat beton, kolom, plesteran, atau volume yang sudah Anda ketahui, dan masukkan ukurannya dalam meter atau kaki.","url":"https://kirolo-tools.github.io/id/cement-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Atur campuran dan ukuran sak","text":"Pilih perbandingan campuran yang sesuai dengan kebutuhan pekerjaan dan sak yang dijual oleh toko langganan Anda, lalu tambahkan persentase cadangan untuk mengantisipasi bahan terbuang.","url":"https://kirolo-tools.github.io/id/cement-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Salin daftar pesanan","text":"Hitung sak semen, pasir, dan kerikil, lalu salin daftar pesanan tersebut dan kirimkan ke toko bangunan atau tukang bangunan.","url":"https://kirolo-tools.github.io/id/cement-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/id/"},{"@type":"ListItem","position":2,"name":"Kalkulator Semen, Pasir & Kerikil","item":"https://kirolo-tools.github.io/id/cement-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Beranda Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Utama">
+      <a href="../index.html#tools">Alat</a>
+      <a href="../daily-puzzle.html">Harian</a>
+      <a href="../about.html">Tentang</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../cement-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/cement-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/cement-calculator.html" hreflang="pt" lang="pt">PT</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Alat</a> / <span>Kalkulator Semen</span></p>
+    <h1>Kalkulator Semen, Pasir &amp; Kerikil</h1>
+    <p>Pelat beton, kolom, dan plesteran semuanya adalah volume, dan perbandingan campuran menentukan berapa banyak semen, pasir, dan kerikil yang dibutuhkan setiap meter kubik. Masukkan ukuran pekerjaan dan perbandingan campuran yang digunakan di proyek Anda, dan Anda akan mendapatkan jumlah sak yang harus dipesan sebelum truk meninggalkan gudang.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="cc-job-h">
+        <h2 id="cc-job-h">Pekerjaan</h2>
+        <div class="unitsec">
+          <label for="ccUnit">Panjang dalam</label>
+          <select id="ccUnit">
+            <option value="m">Meter, milimeter</option>
+            <option value="ft">Kaki, inci</option>
+          </select>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Jenis pekerjaan">
+          <button role="tab" id="tab-cc-slab" aria-controls="panel-cc-slab" aria-selected="true">Pelat beton</button>
+          <button role="tab" id="tab-cc-column" aria-controls="panel-cc-column" aria-selected="false" tabindex="-1">Kolom</button>
+          <button role="tab" id="tab-cc-plaster" aria-controls="panel-cc-plaster" aria-selected="false" tabindex="-1">Plesteran</button>
+          <button role="tab" id="tab-cc-volume" aria-controls="panel-cc-volume" aria-selected="false" tabindex="-1">Volume</button>
+        </div>
+
+        <section id="panel-cc-slab" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-slab">
+          <div class="row">
+            <div class="field">
+              <label for="ccLen">Panjang <span data-unit="len">m</span></label>
+              <input type="number" id="ccLen" inputmode="decimal" min="0" step="any" value="4">
+            </div>
+            <div class="field">
+              <label for="ccWid">Lebar <span data-unit="len">m</span></label>
+              <input type="number" id="ccWid" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ccDepth">Ketebalan <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccDepth" inputmode="decimal" min="0" step="any" value="100">
+            <div class="hint">Pelat beton rumah biasanya berukuran 100 hingga 150 mm. Pondasi telapak lebih tebal dan lebih lebar daripada dinding yang ditopangnya.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-column" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-column" hidden>
+          <div class="field">
+            <label for="ccShape">Bentuk</label>
+            <select id="ccShape">
+              <option value="square">Persegi atau persegi panjang</option>
+              <option value="round">Bundar</option>
+            </select>
+          </div>
+          <div id="ccRoundWrap" hidden>
+            <div class="field">
+              <label for="ccDia">Diameter <span data-unit="len">m</span></label>
+              <input type="number" id="ccDia" inputmode="decimal" min="0" step="any" value="0.3">
+            </div>
+          </div>
+          <div id="ccSquareWrap">
+            <div class="row">
+              <div class="field">
+                <label for="ccWidth">Lebar <span data-unit="len">m</span></label>
+                <input type="number" id="ccWidth" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+              <div class="field">
+                <label for="ccDepth2">Kedalaman <span data-unit="len">m</span></label>
+                <input type="number" id="ccDepth2" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ccHeight">Tinggi <span data-unit="len">m</span></label>
+              <input type="number" id="ccHeight" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+            <div class="field">
+              <label for="ccCount">Berapa banyak</label>
+              <input type="number" id="ccCount" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+          <p class="tiny">Ukur ukuran jadi kolom, bukan cetakannya. Hitung setiap kolom dengan ukuran tersebut dan jalankan ulang halaman ini untuk ukuran yang berbeda.</p>
+        </section>
+
+        <section id="panel-cc-plaster" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-plaster" hidden>
+          <div class="field">
+            <label for="ccArea">Luas dinding atau plafon <span data-unit="area">m²</span></label>
+            <input type="number" id="ccArea" inputmode="decimal" min="0" step="any" value="20">
+            <div class="hint">Panjang × tinggi. Ruangan berukuran 4 m kali 3 m dengan tinggi dinding 2,7 m memiliki luas dinding sekitar 38 m², belum dikurangi pintu dan jendela.</div>
+          </div>
+          <div class="field">
+            <label for="ccPlasterThick">Ketebalan plesteran <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccPlasterThick" inputmode="decimal" min="0" step="any" value="12">
+            <div class="hint">12 mm adalah lapisan biasa pada pasangan bata ringan atau batako. Plafon dan dinding yang tidak rata membutuhkan lebih banyak, dan pekerjaan dua lapis lebih tebal daripada salah satu lapis saja.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-volume" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-volume" hidden>
+          <div class="field">
+            <label for="ccVol">Volume beton <span data-unit="vol">m³</span></label>
+            <input type="number" id="ccVol" inputmode="decimal" min="0" step="any" value="1">
+            <div class="hint">Gunakan ini jika gambar kerja sudah memberikan volume, atau jika Anda telah menjumlahkan beberapa pengecoran dan menginginkan satu daftar pesanan.</div>
+          </div>
+        </section>
+
+        <div class="field">
+          <label for="ccMix">Campuran</label>
+          <select id="ccMix"></select>
+          <div class="hint" id="ccMixHint"></div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ccBag">Ukuran sak</label>
+            <select id="ccBag">
+              <option value="50">50 kg</option>
+              <option value="40">40 kg</option>
+              <option value="25">25 kg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ccWaste">Cadangan untuk sisa material (%)</label>
+            <input type="number" id="ccWaste" inputmode="numeric" min="0" max="30" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="field" id="ccCustomWrap" hidden>
+          <span class="label">Perbandingan campuran Anda, berdasarkan volume</span>
+          <div class="row" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <input type="number" id="ccR1" inputmode="decimal" min="0" step="any" value="1" aria-label="Bagian semen">
+            <input type="number" id="ccR2" inputmode="decimal" min="0" step="any" value="2" aria-label="Bagian pasir">
+            <input type="number" id="ccR3" inputmode="decimal" min="0" step="any" value="4" aria-label="Bagian kerikil">
+          </div>
+        </div>
+
+        <details>
+          <summary>Faktor kering dan air</summary>
+          <div class="row" style="margin-top:10px">
+            <div class="field">
+              <label for="ccDry">Faktor kering</label>
+              <input type="number" id="ccDry" inputmode="decimal" min="1" max="2" step="any" value="1.54">
+              <div class="hint">1,54 untuk beton, 1,33 untuk mortar. Beberapa proyek menggunakan 1,52 atau 1,57; ubah jika pemasok Anda menyebutkan angka lain.</div>
+            </div>
+          </div>
+          <p class="tiny">Air ditampilkan pada perbandingan 0,5 kg per kg semen. Campuran yang lebih kering lebih kuat dan lebih sulit dikerjakan; campuran yang lebih basah lebih lemah dan susutnya lebih besar.</p>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="cc-res-h">
+        <h2 id="cc-res-h">Pesanan</h2>
+        <div class="result">
+          <span class="tiny">Sak semen yang harus dibeli</span>
+          <div class="bignum" id="ccBags">—</div>
+          <div class="line"><span>Dibulatkan ke atas, termasuk cadangan</span><b id="ccBagKgNote">50 kg</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Semen</div><div class="v" id="ccCement">—</div></div>
+          <div class="stat"><div class="k">Pasir</div><div class="v" id="ccSand">—</div></div>
+          <div class="stat" id="ccAggStat"><div class="k">Kerikil</div><div class="v" id="ccAgg">—</div></div>
+          <div class="stat"><div class="k">Air</div><div class="v" id="ccWater">—</div></div>
+        </div>
+        <p class="tiny" id="ccVolNote" style="margin-top:12px"></p>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="ccCopy" type="button">Salin daftar pesanan</button>
+        </div>
+        <p class="tiny" id="ccStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+        <p class="tiny" style="margin-top:14px">Pasir dan kerikil adalah volume lepas, sehingga pemasok yang menjual per ton memerlukan berat jenis dari stockyard mereka sendiri: pasir kering kira-kira 1.600 kg per m³, kerikil 1.500 kg per m³.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="cc-how">
+    <h2 id="cc-how">Cara angka-angka dihitung</h2>
+    <p>Perhitungan ini melalui tiga langkah, semuanya ditampilkan di sini agar Anda dapat memeriksanya terhadap angka dari pemasok Anda. Volume pekerjaan adalah beton jadi di tempat. Material kering adalah volume tersebut dikalikan 1,54, karena pasir, semen, dan kerikil lepas mengandung udara yang dikeluarkan oleh air dan pemadatan. Porsi semen dari material kering adalah satu bagian dari total, dan semen berbobot sekitar 1.440 kg per meter kubik dalam kondisi lepas.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Volume kering</b> = volume jadi × 1,54 untuk beton, × 1,33 untuk mortar</li>
+      <li><b>Semen</b> = volume kering × 1 ÷ (bagian semen + pasir + kerikil) × 1.440 kg</li>
+      <li><b>Sak</b> = berat semen ÷ ukuran sak, dibulatkan ke atas ke sak utuh berikutnya</li>
+    </ul>
+    <p>Ambil pelat beton ukuran 4 m kali 3 m dengan ketebalan 100 mm. Itu adalah 1,2 m³ beton. Pada mutu M20, yaitu campuran 1:1.5:3, volume keringnya adalah 1,85 m³, porsi semen adalah 0,34 m³, dan beratnya 484 kg: sepuluh sak 50 kg. Pengecoran yang sama membutuhkan 0,50 m³ pasir dan 1,01 m³ kerikil, itulah sebabnya pelat beton sebagian besar merupakan pesanan pasir dan kerikil dengan beberapa sak semen di atasnya.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Dari mana angka-angka tersebut berasal</b><br>
+      <span>1,54 dan 1,33 adalah faktor di proyek, bukan tetapan alam: faktor ini mengikuti rongga pada material lepas, yang sedikit berbeda bergantung pada gradasi dan kelembapan. 1.440 kg/m³ adalah berat jenis curah lepas biasa untuk semen Portland, sehingga sak 50 kg berukuran sekitar 0,0347 m³. Angka terbitan untuk satu meter kubik M20 berkisar antara 7,3 hingga 8,1 sak 50 kg tergantung pada metodenya, itulah sebabnya halaman ini memungkinkan Anda mengubah faktor kering dan menampilkan berat semen di sebelah jumlah sak.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-tables">
+    <h2 id="cc-tables">Sak semen per meter kubik</h2>
+    <p>Satu meter kubik beton jadi, sebelum cadangan ditambahkan. Jumlah sak dibulatkan ke atas, karena sak dibeli secara utuh.</p>
+    <div class="tablewrap">
+      <table class="qty" id="ccTable">
+        <caption>Semen dan sak untuk satu meter kubik dari setiap campuran nominal</caption>
+        <thead>
+          <tr>
+            <th scope="col">Mutu</th>
+            <th scope="col">Campuran</th>
+            <th scope="col">Semen</th>
+            <th scope="col">Sak 50 kg</th>
+            <th scope="col">Sak 40 kg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>1 : 5 : 10</td><td>139 kg</td><td>3</td><td>4</td></tr>
+          <tr><td>M7.5</td><td>1 : 4 : 8</td><td>171 kg</td><td>4</td><td>5</td></tr>
+          <tr><td>M10</td><td>1 : 3 : 6</td><td>222 kg</td><td>5</td><td>6</td></tr>
+          <tr><td>M15</td><td>1 : 2 : 4</td><td>317 kg</td><td>7</td><td>8</td></tr>
+          <tr><td>M20</td><td>1 : 1.5 : 3</td><td>403 kg</td><td>9</td><td>11</td></tr>
+          <tr><td>M25</td><td>1 : 1 : 2</td><td>554 kg</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tablewrap" style="margin-top:14px">
+      <table class="qty" id="ccSandTable">
+        <caption>Pasir dan kerikil untuk satu meter kubik dari campuran yang sama</caption>
+        <thead>
+          <tr>
+            <th scope="col">Mutu</th>
+            <th scope="col">Pasir (m³)</th>
+            <th scope="col">Kerikil (m³)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>0,48</td><td>0,96</td></tr>
+          <tr><td>M7.5</td><td>0,47</td><td>0,95</td></tr>
+          <tr><td>M10</td><td>0,46</td><td>0,92</td></tr>
+          <tr><td>M15</td><td>0,44</td><td>0,88</td></tr>
+          <tr><td>M20</td><td>0,42</td><td>0,84</td></tr>
+          <tr><td>M25</td><td>0,39</td><td>0,77</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny">Bekerja pada 1.440 kg per meter kubik semen lepas dan faktor kering 1,54. Untuk plesteran dan pasangan bata, tabel yang sama tidak berlaku: gunakan tab Plesteran, tempat campuran mortar tidak memiliki kerikil dan faktor keringnya adalah 1,33.</p>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-order">
+    <h2 id="cc-order">Sebelum Anda memesan</h2>
+    <ul>
+      <li><b>Ukur cetakan beton (bekisting), bukan gambarnya.</b> Cetakan yang panjangnya berakhir 4,2 m alih-alih 4,0 m memerlukan beton 5% lebih banyak.</li>
+      <li><b>Pesan sak sebagai sak utuh.</b> Jumlah pada halaman ini sudah dibulatkan ke atas, jadi jangan membulatkannya lagi di toko yang berujung pada kelebihan palet yang tidak dapat Anda gunakan.</li>
+      <li><b>Periksa berat sak di tempat Anda membeli.</b> 50 kg adalah standar di sebagian besar Asia dan Afrika, 40 kg di Filipina, 25 kg di banyak toko perangkat keras kecil. Berat semen tetap sama untuk kedua cara tersebut.</li>
+      <li><b>Pasir dan kerikil dijual berdasarkan volume atau berat.</b> Muatan satu truk bak terbuka jarang sekali sesuai dengan meter kubik yang diklaim oleh pengemudi, jadi sepakati ukurannya sebelum ditumpahkan.</li>
+      <li><b>Semen segar dapat bertahan selama sekitar tiga bulan.</b> Semen dapat bertahan jika disimpan di atas tanah dan terlindung dari hujan; di sudut yang lembap, semen akan mengeras dan kehilangan kekuatannya. Beli untuk pengecoran ini, bukan untuk seluruh rumah.</li>
+      <li><b>Jangan menambahkan air untuk memperbanyak campuran.</b> Campuran yang lebih basah lebih mudah disebar dan menghasilkan kekuatan yang lebih rendah. Jika campurannya kaku, tambahkan air sedikit demi sedikit dan perhitungkan terhadap air di dalam tabel.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="cc-faq">
+    <h2 id="cc-faq">Pertanyaan tentang semen</h2>
+    <details><summary>Berapa banyak sak 50 kg semen yang ada dalam satu meter kubik beton?</summary><p>Hal itu bergantung pada perbandingan campuran. Pada perbandingan 1 : 1.5 : 3 (M20), satu meter kubik beton jadi membutuhkan 403 kg semen, yaitu 8,06 sak 50 kg, jadi beli 9 sak. Campuran yang lebih kurus menggunakan lebih sedikit: 1 : 3 : 6 (M10) membutuhkan 222 kg, sekitar 5 sak. Satu meter kubik mortar untuk plesteran atau pekerjaan bata menggunakan jauh lebih sedikit semen daripada satu meter kubik beton.</p></details>
+    <details><summary>Mengapa satu meter kubik membutuhkan 1,54 meter kubik bahan kering?</summary><p>Semen, pasir, dan kerikil lepas dipenuhi oleh rongga udara. Pencampuran dengan air dan pemadatan menutup rongga-rongga tersebut, sehingga beton jadi memakan lebih sedikit ruang daripada tumpukan kering yang terpisah. Praktik di proyek menggunakan 1,54 untuk beton dan 1,33 untuk mortar semen-pasir; kalkulator ini menampilkan dan menggunakan faktor yang sesuai dengan pekerjaan tersebut.</p></details>
+    <details><summary>Apakah sak 40 kg mengubah hasilnya?</summary><p>Berat semen tetap sama; hanya jumlah saknya yang berubah. 403 kg adalah 9 sak 50 kg, 11 sak 40 kg, atau 17 sak 25 kg. Ubah ukuran sak pada halaman dan jumlahnya akan menyesuaikan, karena sak dibeli secara utuh.</p></details>
+    <details><summary>Berapa banyak air yang masuk ke dalam campuran?</summary><p>Faktor air semen sekitar 0,5 berdasarkan berat adalah titik awal yang biasa: 403 kg semen dengan kira-kira 200 liter. Sebagian besar standar membatasi M20 pada 30 liter per sak 50 kg, yaitu perbandingan 0,6. Air ekstra membuat campuran lebih mudah disebar dan secara nyata menjadi lebih lemah, jadi tambahkan air ke dalam mesin pengaduk, bukan ke tumpukan bahan.</p></details>
+    <details><summary>Berapa banyak sak untuk pelat beton ukuran 10 ft kali 10 ft, dengan ketebalan 4 inci?</summary><p>Pelat beton tersebut adalah 0,94 meter kubik beton. Pada M20, pelat tersebut membutuhkan 381 kg semen, jadi 8 sak 50 kg, dengan sekitar 0,40 meter kubik pasir dan 0,79 meter kubik kerikil sebelum cadangan ditambahkan.</p></details>
+    <details><summary>Haruskah saya memesan cadangan untuk bahan yang terbuang?</summary><p>Ya. Lima persen mencakup bahan yang tumpah, sub-dasar yang tidak rata, dan mortar yang tertinggal di dalam mesin pengaduk; sepuluh persen lebih aman untuk pengadukan manual, tanah yang kasar, atau pelat beton besar yang dicor dalam beberapa tahap. Sak dijual utuh, sehingga jumlah sak sudah dibulatkan ke sak berikutnya.</p></details>
+    <details><summary>Apakah perbandingan campuran nominal sudah cukup untuk pelat beton struktural?</summary><p>Perbandingan campuran nominal hingga M20 diterima untuk pekerjaan biasa oleh banyak standar. Balok, kolom, dan apa pun yang dirancang oleh insinyur harus mengikuti perbandingan campuran desain pada gambar kerja, yang ditentukan melalui pengujian alih-alih perbandingan volume. Halaman ini melakukan perhitungan aritmetika, bukan rekayasa: periksa gambar kerja sebelum Anda mengecor.</p></details>
+    <details><summary>Apakah ukuran saya dikirim ke mana pun?</summary><p>Tidak. Kalkulator ini berjalan di dalam tab browser ini, tidak membuat permintaan jaringan, dan tidak menyimpan apa pun. Tutup tab tersebut dan angka-angkanya akan hilang.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="cc-more">
+    <h2 id="cc-more">Alat gratis lainnya</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Kalkulator Margin &amp; Diskon</h3>
+        <p>Periksa berapa biaya bahan Anda dan apa yang tersisa dari diskon 10%.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Pembuat Invoice</h3>
+        <p>Masukkan sak, pasir, dan upah tukang bangunan pada satu invoice yang dapat dicetak oleh pelanggan.</p>
+        <span class="go">Buka alat →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Alat web kecil. Tidak pernah ada yang diunggah.</p>
+      </div>
+      <div>
+        <h4>Alat</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Kompresor Gambar</a></li>
+          <li><a href="../invoice-maker.html">Pembuat Invoice</a></li>
+          <li><a href="../margin-discount-calculator.html">Kalkulator Margin &amp; Diskon</a></li>
+          <li><a href="../loan-calculator.html">Kalkulator Pinjaman</a></li>
+          <li><a href="../qr-code-generator.html">Pembuat Kode QR</a></li>
+          <li><a href="../cement-calculator.html">Kalkulator Semen</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Proyek</h4>
+        <ul>
+          <li><a href="../about.html">Tentang</a></li>
+          <li><a href="../privacy.html">Privasi</a></li>
+          <li><a href="../disclaimer.html">Penyangkalan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Setiap berkas tetap berada di perangkat Anda. Tanpa kuki, tanpa analitik, tanpa akun.</span></div>
+  </div>
+</footer>
+</body>
+</html>
