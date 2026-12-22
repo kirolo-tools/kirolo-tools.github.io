@@ -34,9 +34,10 @@
       html += '<div class="board-row">';
       html += '<span class="rowlab" aria-hidden="true">' + (r + 1) + "</span>";
       for (var c = 0; c < N; c++) {
+        var cellLabel = t("dg.cell", "Row {r}, column {c}, {n}")
+          .replace("{r}", r + 1).replace("{c}", COLUMNS.charAt(c)).replace("{n}", puzzle.grid[r][c]);
         html += '<button type="button" class="cell" data-r="' + r + '" data-c="' + c + '"' +
-          ' aria-pressed="false" aria-label="Row ' + (r + 1) + ", column " + COLUMNS.charAt(c) +
-          ", " + puzzle.grid[r][c] + '">' + puzzle.grid[r][c] + "</button>";
+          ' aria-pressed="false" aria-label="' + cellLabel + '">' + puzzle.grid[r][c] + "</button>";
       }
       html += "</div>";
     }

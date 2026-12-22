@@ -29,6 +29,7 @@
   "cc.mix.custom": "Relación personalizada",
   "cc.volnote": "Volumen húmedo {w} m³ · material seco {d} m³ (factor seco {f})",
   "cc.volzero": "Introduce el tamaño de la obra para ver el pedido.",
+  "dg.cell": "Fila {r}, columna {c}, {n}",
   "dg.check1": "Queda {n} comprobación",
   "dg.checks": "Quedan {n} comprobaciones",
   "dg.nochecks": "Sin comprobaciones",

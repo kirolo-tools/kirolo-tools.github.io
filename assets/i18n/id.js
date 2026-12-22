@@ -29,6 +29,7 @@
   "cc.mix.custom": "Perbandingan campuran kustom",
   "cc.volnote": "Volume basah {w} m³ · bahan kering {d} m³ (faktor kering {f})",
   "cc.volzero": "Masukkan ukuran pekerjaan untuk melihat daftar pesanan.",
+  "dg.cell": "Baris {r}, kolom {c}, {n}",
   "dg.check1": "{n} cek tersisa",
   "dg.checks": "{n} cek tersisa",
   "dg.nochecks": "Tidak ada cek tersisa",

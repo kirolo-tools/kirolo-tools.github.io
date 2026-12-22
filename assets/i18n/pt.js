@@ -29,6 +29,7 @@
   "cc.mix.custom": "Traço personalizado",
   "cc.volnote": "Volume molhado {w} m³ · material seco {d} m³ (fator de volume seco {f})",
   "cc.volzero": "Insira o tamanho da obra para ver a lista de compra.",
+  "dg.cell": "Linha {r}, coluna {c}, {n}",
   "dg.check1": "{n} conferência restante",
   "dg.checks": "{n} conferências restantes",
   "dg.nochecks": "Nenhuma conferência restante",
