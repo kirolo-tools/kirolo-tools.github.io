@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Máy tính xi măng, cát và đá dăm — Số bao cho mỗi m³ | Kitolo</title>
+<meta name="description" content="Tính số bao xi măng mà một sàn bê tông, cột hoặc lớp vữa trát cần, cộng với cát, đá dăm và nước. Sáu tỷ lệ trộn định mức, bao 50, 40 hoặc 25 kg.">
+<link rel="canonical" href="https://kirolo-tools.github.io/vi/cement-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Máy tính xi măng, cát &amp; đá dăm">
+<meta property="og:description" content="Số bao xi măng, mét khối cát và đá dăm, lít nước — được tính toán từ kích thước công việc và tỷ lệ trộn tại công trường.">
+<meta property="og:url" content="https://kirolo-tools.github.io/vi/cement-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Máy tính xi măng, cát &amp; đá dăm">
+<meta name="twitter:description" content="Cần bao nhiêu bao cho mẻ đổ này? Số bao, cát, đá dăm và nước được tính toán ngay trên điện thoại của bạn.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.qty{width:100%;border-collapse:collapse;font-size:.84rem;font-variant-numeric:tabular-nums}
+.qty caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.qty th{text-align:right;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-3);font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line-2);line-height:1.25;vertical-align:bottom}
+.qty td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.qty th:first-child,.qty td:first-child{text-align:left;color:var(--ink);font-weight:600}
+.qty tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tool-shell>.panel{min-width:0}
+.unitsec{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.unitsec label{font-size:.8rem;color:var(--ink-3)}
+.unitsec select{width:auto;min-width:120px}
+[data-unit]{color:var(--ink-3);font-weight:500}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 7px}.qty{font-size:.79rem}.qty th,.qty td{padding-left:3px;padding-right:3px}}
+</style>
+<script>window.KL_LOCALE="vi";</script>
+<script>window.KL_CURRENCY="VND";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/vi.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/cement.js" defer></script>
+<script src="../assets/js/cement-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Công cụ tính Xi măng, Cát và Đá dăm","url":"https://kirolo-tools.github.io/vi/cement-calculator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Bất kỳ (trình duyệt web)","browserRequirements":"Yêu cầu JavaScript","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Số bao xi măng cho sàn bê tông, móng, cột, lớp vữa trát hoặc theo thể tích đã biết","Cát, đá dăm và nước cho cùng công việc đó","Sáu tỷ lệ trộn định mức từ M5 đến M25 cộng với tỷ lệ tùy chỉnh","Các loại bao 50 kg, 40 kg và 25 kg","Chấp nhận đơn vị feet, inch và foot vuông","Danh sách đặt hàng để sao chép ra cửa hàng"],"description":"Số lượng bao xi măng mà công việc cần, cùng với cát, đá dăm và nước cần đặt hàng, tính từ thể tích công việc và tỷ lệ trộn.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/vi/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Có bao nhiêu bao xi măng 50 kg trong một mét khối bê tông?","acceptedAnswer":{"@type":"Answer","text":"Tùy thuộc vào tỷ lệ trộn. Ở tỷ lệ 1 : 1.5 : 3 (M20), một mét khối bê tông hoàn thiện tốn 403 kg xi măng, tức là 8,06 bao loại 50 kg, vì vậy hãy mua 9 bao. Tỷ lệ gầy hơn dùng ít hơn: 1 : 3 : 6 (M10) tốn 222 kg, khoảng 5 bao. Một mét khối vữa để trát hoặc xây dùng ít xi măng hơn rất nhiều so với một mét khối bê tông."}},{"@type":"Question","name":"Tại sao một mét khối lại cần 1,54 mét khối vật liệu khô?","acceptedAnswer":{"@type":"Answer","text":"Xi măng, cát và đá dăm rời chứa nhiều khoảng trống không khí. Trộn với nước và đầm chặt sẽ lấp đầy các khoảng trống đó, do đó bê tông hoàn thiện chiếm ít không gian hơn các đống khô riêng lẻ. Thực tế công trường dùng hệ số khô 1,54 cho bê tông và 1,33 cho vữa xi măng-cát; công cụ hiển thị và sử dụng hệ số phù hợp với công việc."}},{"@type":"Question","name":"Các bao 40 kg có làm thay đổi kết quả không?","acceptedAnswer":{"@type":"Answer","text":"Trọng lượng xi măng vẫn giữ nguyên; chỉ số lượng bao thay đổi. 403 kg tương đương 9 bao 50 kg, 11 bao 40 kg hoặc 17 bao 25 kg. Thay đổi kích thước bao trên trang và số lượng sẽ tự động theo, vì bao được mua theo số nguyên."}},{"@type":"Question","name":"Có bao nhiêu nước vào hỗn hợp?","acceptedAnswer":{"@type":"Answer","text":"Tỷ lệ nước/xi măng khoảng 0,5 theo trọng lượng là điểm bắt đầu thông thường: 403 kg xi măng với khoảng 200 lít nước. Nhiều tiêu chuẩn giới hạn M20 ở mức 30 lít cho mỗi bao 50 kg, tương ứng tỷ lệ 0,6. Thêm nước làm hỗn hợp dễ dàn hơn và yếu hơn thấy rõ, vì vậy hãy thêm vào máy trộn, không thêm vào đống vật liệu."}},{"@type":"Question","name":"Cần bao nhiêu bao cho một sàn bê tông kích thước 10 ft nhân 10 ft, dày 4 inch?","acceptedAnswer":{"@type":"Answer","text":"Sàn đó là 0,94 mét khối bê tông. Ở mác M20, sàn cần 381 kg xi măng, tức là 8 bao loại 50 kg, với khoảng 0,40 mét khối cát và 0,79 mét khối đá dăm trước khi tính hao hụt dự phòng."}},{"@type":"Question","name":"Tôi có nên đặt hàng dư ra để bù hao hụt không?","acceptedAnswer":{"@type":"Answer","text":"Có. Năm phần trăm bù cho rơi vãi, nền phụ không đều và vữa dính lại trong máy trộn; mười phần trăm an toàn hơn khi trộn tay, nền gồ ghề hoặc sàn lớn đổ thành nhiều mẻ. Các bao được bán nguyên vẹn nên số lượng bao đã được làm tròn lên bao tiếp theo."}},{"@type":"Question","name":"Tỷ lệ trộn định mức có đủ tốt cho sàn kết cấu không?","acceptedAnswer":{"@type":"Answer","text":"Các tỷ lệ trộn định mức lên đến M20 được chấp nhận cho công việc thông thường trong nhiều tiêu chuẩn. Dầm, cột và bất kỳ cấu trúc nào kỹ sư đã thiết kế nên tuân theo tỷ lệ thiết kế trên bản vẽ, được xác định bằng thử nghiệm thay vì tỷ lệ thể tích. Trang này thực hiện tính toán số học, không phải thiết kế kỹ thuật: hãy kiểm tra bản vẽ trước khi đổ."}},{"@type":"Question","name":"Các thông số đo đạc của tôi có bị gửi đi đâu không?","acceptedAnswer":{"@type":"Answer","text":"Không. Công cụ tính toán chạy bên trong tab trình duyệt này, không gửi yêu cầu mạng và không lưu trữ gì. Đóng tab lại là các số liệu sẽ biến mất."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cách tính lượng xi măng cần thiết cho công việc","description":"Nhập kích thước công việc và tỷ lệ trộn, sau đó đọc số lượng bao xi măng, cát và đá dăm cần đặt hàng.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Bất kỳ trình duyệt web hiện đại nào"}],"step":[{"@type":"HowToStep","position":1,"name":"Chọn công việc","text":"Chọn sàn bê tông, cột, lớp vữa trát hoặc thể tích bạn đã biết, và nhập kích thước theo mét hoặc feet.","url":"https://kirolo-tools.github.io/vi/cement-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Thiết lập tỷ lệ trộn và kích thước bao","text":"Chọn tỷ lệ trộn mà công việc yêu cầu và loại bao do nhà cung cấp bán, sau đó thêm phần trăm hao hụt dự phòng.","url":"https://kirolo-tools.github.io/vi/cement-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Sao chép danh sách đặt hàng","text":"Xem số bao xi măng, lượng cát và đá dăm, sau đó sao chép danh sách đặt hàng và gửi cho cửa hàng hoặc thợ xây.","url":"https://kirolo-tools.github.io/vi/cement-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/vi/"},{"@type":"ListItem","position":2,"name":"Máy tính xi măng, cát & đá dăm","item":"https://kirolo-tools.github.io/vi/cement-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Trang chủ Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Chính">
+      <a href="../index.html#tools">Công cụ</a>
+      <a href="../daily-puzzle.html">Hằng ngày</a>
+      <a href="../about.html">Giới thiệu</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../cement-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/cement-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/cement-calculator.html" hreflang="pt" lang="pt">PT</a><a class="lang-link" href="../id/cement-calculator.html" hreflang="id" lang="id">ID</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Công cụ</a> / <span>Máy tính xi măng</span></p>
+    <h1>Máy tính xi măng, cát &amp; đá dăm</h1>
+    <p>Sàn bê tông, cột và lớp vữa trát đều là các thể tích, và tỷ lệ trộn quyết định mỗi mét khối cần bao nhiêu xi măng, cát và đá dăm. Nhập kích thước công việc và tỷ lệ trộn được sử dụng tại công trường của bạn, bạn sẽ biết số bao cần đặt hàng trước khi xe rời bãi.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="cc-job-h">
+        <h2 id="cc-job-h">Hạng mục công việc</h2>
+        <div class="unitsec">
+          <label for="ccUnit">Đơn vị chiều dài</label>
+          <select id="ccUnit">
+            <option value="m">Mét, milimét</option>
+            <option value="ft">Feet, inch</option>
+          </select>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Loại công việc">
+          <button role="tab" id="tab-cc-slab" aria-controls="panel-cc-slab" aria-selected="true">Sàn bê tông</button>
+          <button role="tab" id="tab-cc-column" aria-controls="panel-cc-column" aria-selected="false" tabindex="-1">Cột</button>
+          <button role="tab" id="tab-cc-plaster" aria-controls="panel-cc-plaster" aria-selected="false" tabindex="-1">Trát</button>
+          <button role="tab" id="tab-cc-volume" aria-controls="panel-cc-volume" aria-selected="false" tabindex="-1">Thể tích</button>
+        </div>
+
+        <section id="panel-cc-slab" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-slab">
+          <div class="row">
+            <div class="field">
+              <label for="ccLen">Chiều dài <span data-unit="len">m</span></label>
+              <input type="number" id="ccLen" inputmode="decimal" min="0" step="any" value="4">
+            </div>
+            <div class="field">
+              <label for="ccWid">Chiều rộng <span data-unit="len">m</span></label>
+              <input type="number" id="ccWid" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ccDepth">Độ dày <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccDepth" inputmode="decimal" min="0" step="any" value="100">
+            <div class="hint">Sàn bê tông nhà thường dày từ 100 đến 150 mm. Móng dày và rộng hơn tường mà nó đỡ.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-column" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-column" hidden>
+          <div class="field">
+            <label for="ccShape">Hình dạng</label>
+            <select id="ccShape">
+              <option value="square">Vuông hoặc chữ nhật</option>
+              <option value="round">Tròn</option>
+            </select>
+          </div>
+          <div id="ccRoundWrap" hidden>
+            <div class="field">
+              <label for="ccDia">Đường kính <span data-unit="len">m</span></label>
+              <input type="number" id="ccDia" inputmode="decimal" min="0" step="any" value="0.3">
+            </div>
+          </div>
+          <div id="ccSquareWrap">
+            <div class="row">
+              <div class="field">
+                <label for="ccWidth">Chiều rộng <span data-unit="len">m</span></label>
+                <input type="number" id="ccWidth" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+              <div class="field">
+                <label for="ccDepth2">Chiều sâu <span data-unit="len">m</span></label>
+                <input type="number" id="ccDepth2" inputmode="decimal" min="0" step="any" value="0.3">
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="ccHeight">Chiều cao <span data-unit="len">m</span></label>
+              <input type="number" id="ccHeight" inputmode="decimal" min="0" step="any" value="3">
+            </div>
+            <div class="field">
+              <label for="ccCount">Số lượng</label>
+              <input type="number" id="ccCount" inputmode="numeric" min="1" step="1" value="1">
+            </div>
+          </div>
+          <p class="tiny">Đo kích thước thực tế của cột, không tính ván khuôn. Đếm mọi cột có cùng kích thước đó và chạy lại trang này cho kích thước khác.</p>
+        </section>
+
+        <section id="panel-cc-plaster" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-plaster" hidden>
+          <div class="field">
+            <label for="ccArea">Diện tích tường hoặc trần <span data-unit="area">m²</span></label>
+            <input type="number" id="ccArea" inputmode="decimal" min="0" step="any" value="20">
+            <div class="hint">Chiều dài × chiều cao. Một phòng 4 m nhân 3 m với tường cao 2,7 m có khoảng 38 m² tường, trước khi trừ cửa đi và cửa sổ.</div>
+          </div>
+          <div class="field">
+            <label for="ccPlasterThick">Độ dày lớp vữa trát <span data-unit="thick">mm</span></label>
+            <input type="number" id="ccPlasterThick" inputmode="decimal" min="0" step="any" value="12">
+            <div class="hint">12 mm là lớp trát thông thường trên tường gạch block. Trần và tường không đều tốn nhiều hơn, và việc trát hai lớp sẽ dày hơn bất kỳ lớp đơn nào.</div>
+          </div>
+        </section>
+
+        <section id="panel-cc-volume" class="tabpanel" role="tabpanel" aria-labelledby="tab-cc-volume" hidden>
+          <div class="field">
+            <label for="ccVol">Thể tích bê tông <span data-unit="vol">m³</span></label>
+            <input type="number" id="ccVol" inputmode="decimal" min="0" step="any" value="1">
+            <div class="hint">Dùng giá trị này khi bản vẽ đã có sẵn thể tích, hoặc khi bạn đã cộng nhiều lần đổ và muốn một đơn hàng duy nhất.</div>
+          </div>
+        </section>
+
+        <div class="field">
+          <label for="ccMix">Tỷ lệ trộn</label>
+          <select id="ccMix"></select>
+          <div class="hint" id="ccMixHint"></div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="ccBag">Kích thước bao</label>
+            <select id="ccBag">
+              <option value="50">50 kg</option>
+              <option value="40">40 kg</option>
+              <option value="25">25 kg</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ccWaste">Hao hụt dự phòng (%)</label>
+            <input type="number" id="ccWaste" inputmode="numeric" min="0" max="30" step="1" value="5">
+          </div>
+        </div>
+
+        <div class="field" id="ccCustomWrap" hidden>
+          <span class="label">Tỷ lệ trộn theo thể tích của bạn</span>
+          <div class="row" style="grid-template-columns:1fr 1fr 1fr;gap:8px">
+            <input type="number" id="ccR1" inputmode="decimal" min="0" step="any" value="1" aria-label="Phần xi măng">
+            <input type="number" id="ccR2" inputmode="decimal" min="0" step="any" value="2" aria-label="Phần cát">
+            <input type="number" id="ccR3" inputmode="decimal" min="0" step="any" value="4" aria-label="Phần đá dăm">
+          </div>
+        </div>
+
+        <details>
+          <summary>Hệ số khô và nước</summary>
+          <div class="row" style="margin-top:10px">
+            <div class="field">
+              <label for="ccDry">Hệ số khô</label>
+              <input type="number" id="ccDry" inputmode="decimal" min="1" max="2" step="any" value="1.54">
+              <div class="hint">1,54 cho bê tông, 1,33 cho vữa. Một số công trường dùng 1,52 hoặc 1,57; hãy thay đổi nếu nhà cung cấp của bạn báo con số khác.</div>
+            </div>
+          </div>
+          <p class="tiny">Nước được hiển thị ở tỷ lệ 0,5 kg trên mỗi kg xi măng. Hỗn hợp khô hơn thì cứng hơn và khó thi công hơn; hỗn hợp ướt hơn thì yếu hơn và co ngót nhiều hơn.</p>
+        </details>
+      </section>
+
+      <section class="panel" aria-labelledby="cc-res-h">
+        <h2 id="cc-res-h">Đơn hàng</h2>
+        <div class="result">
+          <span class="tiny">Số bao xi măng cần mua</span>
+          <div class="bignum" id="ccBags">—</div>
+          <div class="line"><span>Đã làm tròn lên, bao gồm dự phòng</span><b id="ccBagKgNote">50 kg</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Xi măng</div><div class="v" id="ccCement">—</div></div>
+          <div class="stat"><div class="k">Cát</div><div class="v" id="ccSand">—</div></div>
+          <div class="stat" id="ccAggStat"><div class="k">Đá dăm</div><div class="v" id="ccAgg">—</div></div>
+          <div class="stat"><div class="k">Nước</div><div class="v" id="ccWater">—</div></div>
+        </div>
+        <p class="tiny" id="ccVolNote" style="margin-top:12px"></p>
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="ccCopy" type="button">Sao chép danh sách đặt hàng</button>
+        </div>
+        <p class="tiny" id="ccStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+        <p class="tiny" style="margin-top:14px">Cát và đá dăm là thể tích rời, vì vậy nhà cung cấp bán theo tấn cần tỷ trọng từ bãi của họ: cát khô khoảng 1.600 kg trên m³, đá dăm 1.500 kg trên m³.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="cc-how">
+    <h2 id="cc-how">Cách tính toán các con số</h2>
+    <p>Phần tính toán gồm ba bước, tất cả đều hiển thị ở đây để bạn có thể đối chiếu với số liệu của nhà cung cấp. Thể tích công việc là bê tông hoàn thiện tại chỗ. Vật liệu khô là thể tích đó nhân với 1,54, bởi vì cát, xi măng và đá dăm rời chứa không khí mà nước và đầm nén ép ra. Phần xi măng trong vật liệu khô là một phần trong tổng số, và xi măng nặng khoảng 1.440 kg trên một mét khối rời.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Thể tích khô</b> = thể tích hoàn thiện × 1,54 cho bê tông, × 1,33 cho vữa</li>
+      <li><b>Xi măng</b> = thể tích khô × 1 ÷ (phần xi măng + phần cát + phần đá dăm) × 1.440 kg</li>
+      <li><b>Bao</b> = trọng lượng xi măng ÷ kích thước bao, làm tròn lên đến bao nguyên tiếp theo</li>
+    </ul>
+    <p>Lấy một sàn 4 m nhân 3 m dày 100 mm. Đó là 1,2 m³ bê tông. Ở mác M20, tức là tỷ lệ trộn 1 : 1.5 : 3, thể tích khô là 1,85 m³, phần xi măng là 0,34 m³, và nặng 484 kg: mười bao 50 kg. Cùng mẻ đổ đó cần 0,50 m³ cát và 1,01 m³ đá dăm, đó là lý do sàn bê tông chủ yếu là đơn hàng cát đá kèm theo một vài bao xi măng.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Nguồn gốc các con số</b><br>
+      <span>1,54 và 1,33 là hệ số công trường, không phải hằng số tự nhiên: chúng tuân theo độ rỗng trong vật liệu rời, thay đổi một chút theo thành phần hạt và độ ẩm. 1.440 kg/m³ là khối lượng thể tích rời thông thường của xi măng Portland, nên bao 50 kg xấp xỉ 0,0347 m³. Các số liệu đã công bố cho một mét khối M20 dao động từ 7,3 đến 8,1 bao 50 kg tùy thuộc vào phương pháp, đó là lý do trang này cho phép bạn thay đổi hệ số khô và hiển thị trọng lượng xi măng bên cạnh số lượng bao.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-tables">
+    <h2 id="cc-tables">Số bao xi măng trên một mét khối</h2>
+    <p>Một mét khối bê tông hoàn thiện, trước khi cộng phần dự phòng. Số lượng bao được làm tròn lên, vì bao được mua nguyên vẹn.</p>
+    <div class="tablewrap">
+      <table class="qty" id="ccTable">
+        <caption>Xi măng và số bao cho một mét khối của từng tỷ lệ trộn danh định</caption>
+        <thead>
+          <tr>
+            <th scope="col">Cấp độ</th>
+            <th scope="col">Tỷ lệ trộn</th>
+            <th scope="col">Xi măng</th>
+            <th scope="col">Bao 50 kg</th>
+            <th scope="col">Bao 40 kg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>1 : 5 : 10</td><td>139 kg</td><td>3</td><td>4</td></tr>
+          <tr><td>M7.5</td><td>1 : 4 : 8</td><td>171 kg</td><td>4</td><td>5</td></tr>
+          <tr><td>M10</td><td>1 : 3 : 6</td><td>222 kg</td><td>5</td><td>6</td></tr>
+          <tr><td>M15</td><td>1 : 2 : 4</td><td>317 kg</td><td>7</td><td>8</td></tr>
+          <tr><td>M20</td><td>1 : 1.5 : 3</td><td>403 kg</td><td>9</td><td>11</td></tr>
+          <tr><td>M25</td><td>1 : 1 : 2</td><td>554 kg</td><td>12</td><td>14</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tablewrap" style="margin-top:14px">
+      <table class="qty" id="ccSandTable">
+        <caption>Cát và đá dăm cho một mét khối của cùng các tỷ lệ trộn</caption>
+        <thead>
+          <tr>
+            <th scope="col">Cấp độ</th>
+            <th scope="col">Cát (m³)</th>
+            <th scope="col">Đá dăm (m³)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>M5</td><td>0,48</td><td>0,96</td></tr>
+          <tr><td>M7.5</td><td>0,47</td><td>0,95</td></tr>
+          <tr><td>M10</td><td>0,46</td><td>0,92</td></tr>
+          <tr><td>M15</td><td>0,44</td><td>0,88</td></tr>
+          <tr><td>M20</td><td>0,42</td><td>0,84</td></tr>
+          <tr><td>M25</td><td>0,39</td><td>0,77</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny">Tính toán ở mức 1.440 kg trên một mét khối xi măng rời và hệ số khô 1,54. Đối với vữa trát và tường gạch block, bảng này không áp dụng: hãy dùng tab Vữa, nơi hỗn hợp vữa không có đá dăm và hệ số khô là 1,33.</p>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="cc-order">
+    <h2 id="cc-order">Trước khi bạn đặt hàng</h2>
+    <ul>
+      <li><b>Đo ván khuôn, không đo bản vẽ.</b> Ván khuôn cuối cùng dài 4,2 m thay vì 4,0 m sẽ tốn thêm 5% bê tông.</li>
+      <li><b>Đặt mua bao nguyên.</b> Số lượng trên trang này đã được làm tròn lên, vì vậy đừng làm tròn lại tại cửa hàng để rồi mang về một pallet không dùng đến.</li>
+      <li><b>Kiểm tra trọng lượng bao tại nơi mua.</b> 50 kg là tiêu chuẩn ở phần lớn Châu Á và Châu Phi, 40 kg ở Philippines, 25 kg ở nhiều cửa hàng kim khí nhỏ. Khối lượng xi măng cần dùng thì không đổi dù chọn loại bao nào.</li>
+      <li><b>Cát và đá dăm được bán theo thể tích hoặc theo trọng lượng.</b> Một xe ben chở hiếm khi đủ số mét khối như tài xế báo, vì vậy hãy thỏa thuận cách đo trước khi đổ.</li>
+      <li><b>Xi măng giữ được độ tươi trong khoảng ba tháng.</b> Bảo quản trên mặt đất và tránh mưa thì xi măng dùng được; ở góc ẩm ướt, xi măng sẽ bị đông cứng và mất cường độ. Hãy mua đủ cho lần đổ này, không mua cho cả nhà.</li>
+      <li><b>Không thêm nước để làm loãng hỗn hợp.</b> Hỗn hợp lỏng hơn sẽ dễ dàn hơn nhưng ra thành phẩm yếu hơn. Nếu hỗn hợp bị cứng, hãy thêm nước từng lượng nhỏ và tính lượng đó vào bảng nước.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="cc-faq">
+    <h2 id="cc-faq">Câu hỏi về xi măng</h2>
+    <details><summary>Có bao nhiêu bao xi măng 50 kg trong một mét khối bê tông?</summary><p>Tùy thuộc vào tỷ lệ trộn. Ở tỷ lệ 1 : 1.5 : 3 (M20), một mét khối bê tông hoàn thiện tốn 403 kg xi măng, tức là 8,06 bao loại 50 kg, vì vậy hãy mua 9 bao. Tỷ lệ gầy hơn dùng ít hơn: 1 : 3 : 6 (M10) tốn 222 kg, khoảng 5 bao. Một mét khối vữa để trát hoặc xây dùng ít xi măng hơn rất nhiều so với một mét khối bê tông.</p></details>
+    <details><summary>Tại sao một mét khối lại cần 1,54 mét khối vật liệu khô?</summary><p>Xi măng, cát và đá dăm rời chứa nhiều khoảng trống không khí. Trộn với nước và đầm chặt sẽ lấp đầy các khoảng trống đó, do đó bê tông hoàn thiện chiếm ít không gian hơn các đống khô riêng lẻ. Thực tế công trường dùng hệ số khô 1,54 cho bê tông và 1,33 cho vữa xi măng-cát; công cụ hiển thị và sử dụng hệ số phù hợp với công việc.</p></details>
+    <details><summary>Các bao 40 kg có làm thay đổi kết quả không?</summary><p>Trọng lượng xi măng vẫn giữ nguyên; chỉ số lượng bao thay đổi. 403 kg tương đương 9 bao 50 kg, 11 bao 40 kg hoặc 17 bao 25 kg. Thay đổi kích thước bao trên trang và số lượng sẽ tự động theo, vì bao được mua theo số nguyên.</p></details>
+    <details><summary>Có bao nhiêu nước vào hỗn hợp?</summary><p>Tỷ lệ nước/xi măng khoảng 0,5 theo trọng lượng là điểm bắt đầu thông thường: 403 kg xi măng với khoảng 200 lít nước. Nhiều tiêu chuẩn giới hạn M20 ở mức 30 lít cho mỗi bao 50 kg, tương ứng tỷ lệ 0,6. Thêm nước làm hỗn hợp dễ dàn hơn và yếu hơn thấy rõ, vì vậy hãy thêm vào máy trộn, không thêm vào đống vật liệu.</p></details>
+    <details><summary>Cần bao nhiêu bao cho một sàn bê tông kích thước 10 ft nhân 10 ft, dày 4 inch?</summary><p>Sàn đó là 0,94 mét khối bê tông. Ở mác M20, sàn cần 381 kg xi măng, tức là 8 bao loại 50 kg, với khoảng 0,40 mét khối cát và 0,79 mét khối đá dăm trước khi tính hao hụt dự phòng.</p></details>
+    <details><summary>Tôi có nên đặt hàng dư ra để bù hao hụt không?</summary><p>Có. Năm phần trăm bù cho rơi vãi, nền phụ không đều và vữa dính lại trong máy trộn; mười phần trăm an toàn hơn khi trộn tay, nền gồ ghề hoặc sàn lớn đổ thành nhiều mẻ. Các bao được bán nguyên vẹn nên số lượng bao đã được làm tròn lên bao tiếp theo.</p></details>
+    <details><summary>Tỷ lệ trộn định mức có đủ tốt cho sàn kết cấu không?</summary><p>Các tỷ lệ trộn định mức lên đến M20 được chấp nhận cho công việc thông thường trong nhiều tiêu chuẩn. Dầm, cột và bất kỳ cấu trúc nào kỹ sư đã thiết kế nên tuân theo tỷ lệ thiết kế trên bản vẽ, được xác định bằng thử nghiệm thay vì tỷ lệ thể tích. Trang này thực hiện tính toán số học, không phải thiết kế kỹ thuật: hãy kiểm tra bản vẽ trước khi đổ.</p></details>
+    <details><summary>Các thông số đo đạc của tôi có bị gửi đi đâu không?</summary><p>Không. Công cụ tính toán chạy bên trong tab trình duyệt này, không gửi yêu cầu mạng và không lưu trữ gì. Đóng tab lại là các số liệu sẽ biến mất.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="cc-more">
+    <h2 id="cc-more">Các công cụ miễn phí khác</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Máy tính biên lợi nhuận &amp; chiết khấu</h3>
+        <p>Kiểm tra chi phí vật liệu của bạn và số tiền còn lại sau khi áp dụng chiết khấu 10%.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Trình tạo hóa đơn</h3>
+        <p>Đưa các bao vật liệu, cát và nhân công vào một hóa đơn để khách hàng có thể in.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Công cụ trình duyệt nhỏ gọn. Không bao giờ tải lên bất cứ thứ gì.</p>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Công cụ nén ảnh</a></li>
+          <li><a href="../invoice-maker.html">Trình tạo hóa đơn</a></li>
+          <li><a href="../margin-discount-calculator.html">Máy tính biên lợi nhuận &amp; chiết khấu</a></li>
+          <li><a href="../loan-calculator.html">Máy tính khoản vay</a></li>
+          <li><a href="../qr-code-generator.html">Trình tạo mã QR</a></li>
+          <li><a href="../cement-calculator.html">Máy tính xi măng</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trang</h4>
+        <ul>
+          <li><a href="../about.html">Giới thiệu</a></li>
+          <li><a href="../privacy.html">Quyền riêng tư</a></li>
+          <li><a href="../disclaimer.html">Miễn trừ trách nhiệm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Mọi tệp vẫn ở trên thiết bị của bạn. Không cookie, không phân tích, không tài khoản.</span></div>
+  </div>
+</footer>
+</body>
+</html>

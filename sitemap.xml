@@ -2,486 +2,662 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kirolo-tools.github.io/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/image-compressor.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/image-compressor.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/image-compressor.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/image-compressor.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/image-compressor.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.81</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/image-compressor.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/image-compressor.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/image-compressor.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/invoice-maker.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/invoice-maker.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/invoice-maker.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/invoice-maker.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/invoice-maker.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.81</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/invoice-maker.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/invoice-maker.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/invoice-maker.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/margin-discount-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/margin-discount-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/margin-discount-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/margin-discount-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/margin-discount-calculator.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.81</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/qr-code-generator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/qr-code-generator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/qr-code-generator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/qr-code-generator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/qr-code-generator.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.81</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/loan-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/loan-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/loan-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/loan-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.81</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/loan-calculator.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.81</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/cement-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/cement-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/cement-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/cement-calculator.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/cement-calculator.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.72</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/cement-calculator.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/cement-calculator.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/cement-calculator.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/daily-puzzle.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/daily-puzzle.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/daily-puzzle.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/daily-puzzle.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.72</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/daily-puzzle.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.72</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/daily-puzzle.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/daily-puzzle.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/daily-puzzle.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/about.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.40</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/about.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/about.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/about.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/about.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/about.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/about.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/about.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/about.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/about.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/about.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/about.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/about.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.36</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/about.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/about.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/about.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.40</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.36</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.36</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/privacy.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/disclaimer.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/disclaimer.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/es/disclaimer.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.27</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/disclaimer.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/pt/disclaimer.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.27</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/disclaimer.html"/>
   </url>
   <url>
     <loc>https://kirolo-tools.github.io/id/disclaimer.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.27</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/disclaimer.html"/>
+  </url>
+  <url>
+    <loc>https://kirolo-tools.github.io/vi/disclaimer.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.27</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/disclaimer.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/disclaimer.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/disclaimer.html"/>
   </url>
 </urlset>

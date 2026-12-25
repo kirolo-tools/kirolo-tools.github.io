@@ -80,9 +80,10 @@ hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
 .lang{margin-left:2px}
 @media(max-width:419px){.lang.single{display:none}}
 @media(max-width:460px){
-  .site-header .wrap{gap:4px}
+  .site-header .wrap{gap:4px;flex-wrap:wrap;padding-top:4px;padding-bottom:4px;row-gap:0}
   .nav{gap:0}
   .nav a{padding:7px 5px;font-size:.82rem}
+  .lang{display:flex;flex-wrap:wrap;gap:4px;margin-left:auto}
   .lang-link{padding:5px 8px;font-size:.72rem}
 }
 .lang-link{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:6px 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);text-decoration:none}

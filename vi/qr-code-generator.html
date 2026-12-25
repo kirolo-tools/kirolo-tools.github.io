@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trình tạo mã QR miễn phí — Liên kết, Wi-Fi, Thẻ liên hệ &amp; Đỗ xe | Kitolo</title>
+<meta name="description" content="Tạo mã QR cho liên kết, mạng Wi-Fi, thẻ liên hệ hoặc biển báo đỗ xe gọi điện thoại của bạn. Miễn phí, xử lý trực tiếp trong trình duyệt của bạn — PNG, SVG hoặc in.">
+<link rel="canonical" href="https://kirolo-tools.github.io/vi/qr-code-generator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/qr-code-generator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/qr-code-generator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/qr-code-generator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/qr-code-generator.html">
+<link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/qr-code-generator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/qr-code-generator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Trình tạo mã QR miễn phí — Liên kết, Wi-Fi, Liên hệ &amp; Đỗ xe">
+<meta property="og:description" content="Nhập liên kết, tên Wi-Fi, thông tin chi tiết của bạn hoặc số điện thoại và tải xuống mã dưới dạng PNG hoặc SVG, hoặc in thẻ đỗ xe cho ô tô của bạn. Không tài khoản, không hình mờ, không hết hạn.">
+<meta property="og:url" content="https://kirolo-tools.github.io/vi/qr-code-generator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trình tạo mã QR miễn phí — Liên kết, Wi-Fi, Liên hệ &amp; Đỗ xe">
+<meta name="twitter:description" content="Mã QR cho liên kết, mạng Wi-Fi, thẻ liên hệ của bạn hoặc biển báo đỗ xe, được tạo trong trình duyệt trong một giây.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.tabs{flex-wrap:wrap}
+.tabs button{flex:1 1 auto}
+.tool-shell>.panel{min-width:0}
+.park-wrap{margin-top:12px}
+#qrStage[hidden],#qrCardActions[hidden],#qrCardWrap[hidden]{display:none}
+.park-card{background:#fff;color:#111;border:2px solid #111;border-radius:16px;padding:16px 14px 18px;max-width:300px;margin:8px auto 0;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.park-card-qr{width:220px;max-width:100%;margin:0 auto}
+.park-card-qr svg{display:block;width:100%;height:auto}
+.park-card-msg{font-size:1.22rem;font-weight:800;line-height:1.3;letter-spacing:-.01em;text-align:center;margin:10px 0 0;color:#111;word-break:break-word;overflow-wrap:anywhere}
+#qrPrintArea{display:none}
+@media(max-width:430px){.tabs button{font-size:.78rem;padding:8px 6px}}
+@media print{
+  body.printing-card .site-header,body.printing-card main,body.printing-card .site-footer{display:none!important}
+  body.printing-card #qrPrintArea{display:block!important}
+  #qrPrintArea .park-card{width:156mm;max-width:none;margin:0 auto;padding:9mm 8mm 11mm;border:2.4mm solid #111;border-radius:12mm;box-shadow:none;background:#fff;color:#111;page-break-inside:avoid}
+  #qrPrintArea .park-card-qr{width:112mm}
+  #qrPrintArea .park-card-msg{font-size:27pt;margin-top:7mm}
+}
+</style>
+<script>window.KL_LOCALE="vi";</script>
+<script>window.KL_CURRENCY="VND";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/vi.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/qr.js" defer></script>
+<script src="../assets/js/qr-generator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Trình tạo mã QR","url":"https://kirolo-tools.github.io/vi/qr-code-generator.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Bất kỳ (trình duyệt web)","browserRequirements":"Yêu cầu JavaScript","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Mã QR cho liên kết và văn bản thuần","Mã đăng nhập Wi-Fi","Thẻ liên hệ (vCard)","Thẻ điện thoại và đỗ xe để gọi cho bạn (tel:)","Thẻ đỗ xe có thể in với thông điệp biển báo","Bốn mức sửa lỗi","Tải xuống PNG và SVG","Mã được tạo ngoại tuyến trong trình duyệt"],"description":"Trình tạo mã QR miễn phí cho liên kết, mạng Wi-Fi, thẻ liên hệ và biển báo đỗ xe điện thoại. Mã được vẽ trên thiết bị của chính người truy cập và có thể tải xuống dưới dạng PNG hoặc SVG hoặc in thành thẻ đỗ xe.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/vi/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cách tạo mã QR hoạt động tốt","description":"Biến liên kết, mạng Wi-Fi, thông tin liên hệ hoặc số điện thoại của bạn thành mã QR và tải xuống để in.","totalTime":"PT1M","tool":[{"@type":"HowToTool","name":"Bất kỳ trình duyệt web hiện đại nào"}],"step":[{"@type":"HowToStep","position":1,"name":"Chọn nội dung mã mang theo","text":"Chọn liên kết hoặc văn bản thuần, mạng Wi-Fi, thẻ liên hệ hoặc đỗ xe điện thoại, sau đó nhập thông tin chi tiết.","url":"https://kirolo-tools.github.io/vi/qr-code-generator.html"},{"@type":"HowToStep","position":2,"name":"Đặt mức sửa lỗi","text":"Mức Trung bình phù hợp với hầu hết việc in ấn. Chọn mức Cao khi mã sẽ nhỏ, bẩn hoặc bị che khuất một phần.","url":"https://kirolo-tools.github.io/vi/qr-code-generator.html"},{"@type":"HowToStep","position":3,"name":"Tải xuống và in","text":"Lưu tệp PNG cho màn hình hoặc áp phích, hoặc tệp SVG khi máy in cần tệp vector. Giữ biên trắng xung quanh mã.","url":"https://kirolo-tools.github.io/vi/qr-code-generator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mã QR tạo ra ở đây có hết hạn không?","acceptedAnswer":{"@type":"Answer","text":"Không. Văn bản được mã hóa ngay trong ma trận mã, không có chuyển hướng và không có máy chủ ở giữa, vì vậy mã không bao giờ hết hạn. Nó chỉ ngừng hoạt động nếu liên kết đằng sau nó ngừng hoạt động."}},{"@type":"Question","name":"Bao nhiêu văn bản vừa vặn trong một mã QR?","acceptedAnswer":{"@type":"Answer","text":"Khoảng 2.300 ký tự văn bản thông thường ở mức lỗi trung bình, hoặc khoảng 1.200 ở mức cao nhất — ít hơn nếu văn bản có nhiều dấu hoặc ký hiệu. Nhiều văn bản hơn làm cho mã dày đặc hơn, do đó các ô vuông nhỏ hơn và bạn phải in lớn hơn hoặc rút gọn liên kết."}},{"@type":"Question","name":"Tôi có nên luôn chọn mức sửa lỗi cao nhất không?","acceptedAnswer":{"@type":"Answer","text":"Không. Mức sửa lỗi cao giúp mã quét được ngay cả khi bị trầy xước, ánh sáng kém và có logo nhỏ, nhưng nó bổ sung dữ liệu sửa lỗi và làm cho ma trận mã dày hơn, khiến các ô vuông nhỏ hơn. Mức Trung bình là lựa chọn thông thường; chỉ chuyển sang mức Cao khi mã được in đủ lớn để giữ cho các ô vuông đó rõ nét."}},{"@type":"Question","name":"Có ai theo dõi xem ai quét mã của tôi không?","acceptedAnswer":{"@type":"Answer","text":"Không với trình tạo này. Mã tĩnh không có dịch vụ rút gọn và không có chuyển hướng, vì vậy lượt quét đi thẳng đến văn bản hoặc liên kết. Đếm số lượt quét là tính năng của các dịch vụ mã QR động, và các dịch vụ đó cần máy chủ."}},{"@type":"Question","name":"Có an toàn không khi đưa mật khẩu Wi-Fi vào mã QR?","acceptedAnswer":{"@type":"Answer","text":"Nó công khai tương tự như mã đó. Bất kỳ ai nhìn thấy và quét nó đều tham gia mà không cần gõ gì — chính xác là những gì khách muốn, và không phải là những gì bạn muốn trên một mạng có các thiết bị và máy in của riêng mình. Hãy để khách dùng một mạng riêng, và đổi mật khẩu nếu một miếng dán bị mất."}},{"@type":"Question","name":"Tôi nên in mã này kích thước bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Ít nhất là hình vuông 2 cm đối với điện thoại để gần, từ 3 cm trở lên đối với miếng dán đọc từ khoảng cách một sải tay, và lớn hơn nữa đối với cửa kính hoặc áp phích. Hãy thử in một bản bằng hai chiếc điện thoại khác nhau ở khoảng cách mà mọi người thực sự sẽ đứng."}},{"@type":"Question","name":"Mã QR có thể gọi điện thoại được không?","acceptedAnswer":{"@type":"Answer","text":"Có. Một mã điện thoại hoặc đỗ xe chứa liên kết tel:, vì vậy camera hoặc máy quét mở trình quay số với số điện thoại sẵn sàng gọi; người gọi vẫn bấm gọi. Nó chỉ chứa số điện thoại và không có tên, vì vậy mã ngắn và dễ đọc từ cửa sổ xe ô tô."}},{"@type":"Question","name":"Làm thế nào để tôi làm biển báo đỗ xe có mã QR?","acceptedAnswer":{"@type":"Answer","text":"Mở tab Điện thoại / Đỗ xe, nhập số điện thoại của bạn và thay đổi thông điệp biển báo nếu bạn muốn dùng từ ngữ của riêng mình. Thẻ hiển thị mã ở phía trên thông điệp. Tải xuống dưới dạng PNG hoặc in ra, và để trên bảng điều khiển phía sau kính chắn gió nơi người qua đường có thể quét dễ dàng."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/vi/"},{"@type":"ListItem","position":2,"name":"Trình tạo mã QR","item":"https://kirolo-tools.github.io/vi/qr-code-generator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Trang chủ Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Chính">
+      <a href="../index.html#tools">Công cụ</a>
+      <a href="../daily-puzzle.html">Hằng ngày</a>
+      <a href="../about.html">Giới thiệu</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../qr-code-generator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/qr-code-generator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/qr-code-generator.html" hreflang="pt" lang="pt">PT</a><a class="lang-link" href="../id/qr-code-generator.html" hreflang="id" lang="id">ID</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Công cụ</a> / <span>Trình tạo mã QR</span></p>
+    <h1>Trình tạo mã QR</h1>
+    <p>Mã QR cho cửa hàng, Wi-Fi khách hoặc danh thiếp của bạn, được tạo ngay trên điện thoại trong tay bạn. Tải xuống dưới dạng PNG để in biển hiệu hoặc SVG giữ độ sắc nét ở mọi kích thước.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Nội dung mã nên chứa">
+          <button role="tab" id="tab-qr-text" aria-controls="panel-qr-text" aria-selected="true" data-qr-tab="text">Liên kết hoặc văn bản</button>
+          <button role="tab" id="tab-qr-wifi" aria-controls="panel-qr-wifi" aria-selected="false" tabindex="-1" data-qr-tab="wifi">Wi-Fi</button>
+          <button role="tab" id="tab-qr-contact" aria-controls="panel-qr-contact" aria-selected="false" tabindex="-1" data-qr-tab="contact">Thẻ liên hệ</button>
+          <button role="tab" id="tab-qr-phone" aria-controls="panel-qr-phone" aria-selected="false" tabindex="-1" data-qr-tab="phone">Điện thoại / Đỗ xe</button>
+        </div>
+
+        <section id="panel-qr-text" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-text" data-qr-panel="text">
+          <div class="field">
+            <label for="qrText">Mã này nên hiển thị nội dung gì?</label>
+            <textarea id="qrText" rows="3" spellcheck="false" placeholder="https://your-shop.example">https://kirolo-tools.github.io/qr-code-generator.html</textarea>
+            <p class="hint">Một địa chỉ web, số điện thoại, địa chỉ hoặc tin nhắn ngắn. Mọi camera điện thoại đều đọc được — không cần ứng dụng.</p>
+          </div>
+        </section>
+
+        <section id="panel-qr-wifi" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-wifi" data-qr-panel="wifi" hidden>
+          <div class="field">
+            <label for="qrSsid">Tên mạng (SSID)</label>
+            <input type="text" id="qrSsid" autocomplete="off" spellcheck="false" placeholder="Casa Verde Guest">
+          </div>
+          <div class="field">
+            <label for="qrPass">Mật khẩu</label>
+            <input type="text" id="qrPass" autocomplete="off" spellcheck="false" placeholder="mã bạn đưa cho khách">
+            <p class="hint">Để trống nếu mạng không có mật khẩu.</p>
+          </div>
+          <div class="field">
+            <label for="qrSec">Bảo mật</label>
+            <select id="qrSec">
+              <option value="WPA">WPA / WPA2 / WPA3</option>
+              <option value="WEP">WEP (bộ định tuyến rất cũ)</option>
+              <option value="nopass">Mở, không có mật khẩu</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="label">Loại mạng</span>
+            <label class="check"><input type="checkbox" id="qrHidden" aria-label="Mạng ẩn"> <span>Mạng ẩn</span></label>
+          </div>
+          <p class="tiny">Bất kỳ ai nhìn thấy mã đều có thể kết nối mà không cần nhập gì. Hãy dùng mạng khách thay vì mạng chứa các thiết bị của riêng bạn.</p>
+        </section>
+
+        <section id="panel-qr-contact" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-contact" data-qr-panel="contact" hidden>
+          <div class="field">
+            <label for="qrName">Họ tên</label>
+            <input type="text" id="qrName" autocomplete="off" placeholder="Ana Reyes">
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="qrOrg">Doanh nghiệp <span class="tiny">(tùy chọn)</span></label>
+              <input type="text" id="qrOrg" autocomplete="off" placeholder="Sửa chữa Casa Verde">
+            </div>
+            <div class="field">
+              <label for="qrPhone">Điện thoại</label>
+              <input type="tel" id="qrPhone" autocomplete="off" placeholder="+63 917 123 4567">
+            </div>
+          </div>
+          <div class="field">
+            <label for="qrEmail">Email <span class="tiny">(tùy chọn)</span></label>
+            <input type="email" id="qrEmail" autocomplete="off" placeholder="Tùy chọn">
+          </div>
+          <p class="tiny">Được lưu dưới dạng vCard: quét mã sẽ có tùy chọn thêm liên hệ mà không cần gõ lại.</p>
+        </section>
+
+        <section id="panel-qr-phone" class="tabpanel" role="tabpanel" aria-labelledby="tab-qr-phone" data-qr-panel="phone" hidden>
+          <div class="field">
+            <label for="qrTel">Số điện thoại</label>
+            <input type="tel" id="qrTel" autocomplete="off" inputmode="tel" spellcheck="false" placeholder="+1 555 0199">
+            <p class="hint">Quét mã sẽ mở trình gọi điện với số này sẵn sàng gọi. Dấu cách bị loại bỏ; các chữ số, dấu gạch ngang và dấu + ở đầu được giữ nguyên trong mã. Hãy thêm mã quốc gia nếu khách có thể đến từ nước ngoài.</p>
+          </div>
+          <div class="field">
+            <label for="qrPhoneMsg">Thông điệp biển báo</label>
+            <input type="text" id="qrPhoneMsg" autocomplete="off" maxlength="80" placeholder="Đỗ xe tạm thời — Quét để gọi">
+            <p class="hint">In bằng chữ lớn bên dưới mã trên thẻ. Thay đổi theo bất kỳ nội dung gì bạn muốn người đọc nhìn thấy.</p>
+          </div>
+          <p class="tiny">Mã chỉ chứa số điện thoại của bạn và bất kỳ ai quét mã đều có thể gọi cho bạn. Hãy đỗ xe ở nơi dễ nhìn thấy thẻ.</p>
+        </section>
+
+        <div class="row" style="margin-top:16px">
+          <div class="field">
+            <label for="qrEc">Mức sửa lỗi</label>
+            <select id="qrEc">
+              <option value="L">Thấp (7%)</option>
+              <option value="M" selected>Trung bình (15%)</option>
+              <option value="Q">Mức Q (25%)</option>
+              <option value="H">Cao (30%)</option>
+            </select>
+            <p class="hint">Mức cao hơn chịu được vết xước và ánh sáng kém, nhưng để lại ít không gian hơn cho văn bản.</p>
+          </div>
+          <div class="field">
+            <label for="qrSize">Kích thước tải xuống</label>
+            <select id="qrSize">
+              <option value="256">256 px</option>
+              <option value="512" selected>512 px</option>
+              <option value="1024">1024 px</option>
+            </select>
+            <p class="hint">Chỉ ảnh hưởng đến bản tải xuống; cấu trúc mã không đổi.</p>
+          </div>
+        </div>
+        <p class="status" id="qrStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <section class="panel" aria-labelledby="qr-preview-h">
+        <h2 id="qr-preview-h">Mã của bạn</h2>
+        <div class="qr-stage is-empty" id="qrStage">
+          <p class="tiny" id="qrEmpty">Nhập liên kết, tên mạng hoặc thông tin chi tiết của bạn, và mã sẽ xuất hiện ở đây.</p>
+          <div class="qr-preview" id="qrPreview" hidden></div>
+        </div>
+        <div class="park-wrap" id="qrCardWrap" hidden>
+          <p class="tiny">Thẻ đỗ xe — đây là nội dung được tải xuống và in ra.</p>
+          <div class="park-card" id="qrCard"></div>
+        </div>
+        <p class="tiny" id="qrMeta"></p>
+        <p class="tiny" id="qrNote"></p>
+        <div class="btn-row" id="qrCardActions" hidden>
+          <button class="btn btn-primary" type="button" id="qrDlCard" disabled>Tải xuống thẻ PNG</button>
+          <button class="btn btn-ghost" type="button" id="qrPrintCard" disabled>In thẻ đỗ xe</button>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="qrDlPng" disabled>Tải xuống PNG</button>
+          <button class="btn btn-ghost" type="button" id="qrDlSvg" disabled>Tải xuống SVG</button>
+        </div>
+        <p class="tiny" style="margin-top:12px">Được vẽ trong tab này: không có nội dung bạn nhập nào được gửi đi bất cứ đâu hoặc được lưu lại. Không có dịch vụ rút gọn nào đằng sau mã, vì vậy mã không bao giờ hết hạn và không ai đếm số lần quét.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="qr-print-h">
+    <h2 id="qr-print-h">In sao cho máy thực sự quét được</h2>
+    <p>Mã QR trông có vẻ ổn trên màn hình nhưng có thể thất bại trên nhãn dán: quá nhỏ, quá bóng, hoặc quá sát mép nhãn. Đây là những yếu tố quyết định liệu lần quét đầu tiên có thành công hay không.</p>
+    <ul class="prose-list">
+      <li><b>Kích thước theo khoảng cách.</b> Điện thoại giữ cách xa 20 cm đọc được mã 2 cm. Từ khoảng cách một sải tay, hãy dùng 3 cm; trên cửa sổ cửa hàng hoặc áp phích, hãy làm lớn hơn — khoảng 1 cm mã cho mỗi 10 cm khoảng cách nhìn.</li>
+      <li><b>Giữ viền trắng.</b> Vùng trống là một phần của mã. Hãy để ít nhất bốn mô-đun nền trơn, và không bao giờ in mã sát mép có màu.</li>
+      <li><b>Tối trên nền sáng, bề mặt mờ.</b> Đen trên nền trắng là an toàn nhất. Lớp phủ bóng và kính sau cửa sổ phản chiếu đèn flash điện thoại và làm máy quét bối rối.</li>
+      <li><b>Rút gọn trước khi in.</b> Ít ký tự hơn tạo ra các ô vuông lớn hơn. Nếu mã trông có vẻ chật chội, hãy cắt bớt các tham số thừa khỏi liên kết thay vì in nó với kích thước gấp đôi.</li>
+      <li><b>Kiểm tra thực tế.</b> In một bản và quét bằng hai điện thoại khác nhau ở khoảng cách mọi người sẽ đứng. Bài kiểm tra đó tiết kiệm được cả hộp nhãn dán không dùng được.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section" aria-labelledby="qr-uses-h">
+    <h2 id="qr-uses-h">Những gì mọi người đưa vào mã</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Wi-Fi khách không cần đánh vần</h3>
+        <p>Một tấm thẻ trên quầy hoặc trong căn hộ cho thuê: khách quét, điện thoại đề nghị kết nối, không ai phải đọc to mật khẩu 14 ký tự ba lần.</p>
+      </div>
+      <div class="card">
+        <h3>Bảng giá trên mỗi bàn</h3>
+        <p>Một mã trỏ đến thực đơn, bảng món hằng ngày hoặc danh mục. Khi giá thay đổi, bạn chỉnh sửa trang, không phải bản in.</p>
+      </div>
+      <div class="card">
+        <h3>Danh thiếp tự nhập</h3>
+        <p>Tên, cửa hàng và số điện thoại trong một lần quét, được lưu thẳng vào danh bạ của khách hàng. Hữu ích trên xe tải, sạp hàng chợ hoặc hóa đơn.</p>
+      </div>
+      <div class="card">
+        <h3>Thanh toán, gọi điện hoặc nhắn tin trong một bước</h3>
+        <p>Liên kết thanh toán, trò chuyện WhatsApp hoặc số điện thoại trên biên nhận: khách hàng càng ít phải gõ, họ càng thường xuyên hoàn tất thao tác.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="qr-faq-h">
+    <h2 id="qr-faq-h">Câu hỏi về mã QR</h2>
+    <details><summary>Mã QR tạo ra ở đây có hết hạn không?</summary><p>Không. Văn bản được mã hóa ngay trong ma trận mã, không có chuyển hướng và không có máy chủ ở giữa, vì vậy mã không bao giờ hết hạn. Nó chỉ ngừng hoạt động nếu liên kết đằng sau nó ngừng hoạt động.</p></details>
+    <details><summary>Bao nhiêu văn bản vừa vặn trong một mã QR?</summary><p>Khoảng 2.300 ký tự văn bản thông thường ở mức lỗi trung bình, hoặc khoảng 1.200 ở mức cao nhất — ít hơn nếu văn bản có nhiều dấu hoặc ký hiệu. Nhiều văn bản hơn làm cho mã dày đặc hơn, do đó các ô vuông nhỏ hơn và bạn phải in lớn hơn hoặc rút gọn liên kết.</p></details>
+    <details><summary>Tôi có nên luôn chọn mức sửa lỗi cao nhất không?</summary><p>Không. Mức sửa lỗi cao giúp mã quét được ngay cả khi bị trầy xước, ánh sáng kém và có logo nhỏ, nhưng nó bổ sung dữ liệu sửa lỗi và làm cho ma trận mã dày hơn, khiến các ô vuông nhỏ hơn. Mức Trung bình là lựa chọn thông thường; chỉ chuyển sang mức Cao khi mã được in đủ lớn để giữ cho các ô vuông đó rõ nét.</p></details>
+    <details><summary>Có ai theo dõi xem ai quét mã của tôi không?</summary><p>Không với trình tạo này. Mã tĩnh không có dịch vụ rút gọn và không có chuyển hướng, vì vậy lượt quét đi thẳng đến văn bản hoặc liên kết. Đếm số lượt quét là tính năng của các dịch vụ mã QR động, và các dịch vụ đó cần máy chủ.</p></details>
+    <details><summary>Có an toàn không khi đưa mật khẩu Wi-Fi vào mã QR?</summary><p>Nó công khai tương tự như mã đó. Bất kỳ ai nhìn thấy và quét nó đều tham gia mà không cần gõ gì — chính xác là những gì khách muốn, và không phải là những gì bạn muốn trên một mạng có các thiết bị và máy in của riêng mình. Hãy để khách dùng một mạng riêng, và đổi mật khẩu nếu một miếng dán bị mất.</p></details>
+    <details><summary>Tôi nên in mã này kích thước bao nhiêu?</summary><p>Ít nhất là hình vuông 2 cm đối với điện thoại để gần, từ 3 cm trở lên đối với miếng dán đọc từ khoảng cách một sải tay, và lớn hơn nữa đối với cửa kính hoặc áp phích. Hãy thử in một bản bằng hai chiếc điện thoại khác nhau ở khoảng cách mà mọi người thực sự sẽ đứng.</p></details>
+    <details><summary>Mã QR có thể gọi điện thoại được không?</summary><p>Có. Một mã điện thoại hoặc đỗ xe chứa liên kết tel:, vì vậy camera hoặc máy quét mở trình quay số với số điện thoại sẵn sàng gọi; người gọi vẫn bấm gọi. Nó chỉ chứa số điện thoại và không có tên, vì vậy mã ngắn và dễ đọc từ cửa sổ xe ô tô.</p></details>
+    <details><summary>Làm thế nào để tôi làm biển báo đỗ xe có mã QR?</summary><p>Mở tab Điện thoại / Đỗ xe, nhập số điện thoại của bạn và thay đổi thông điệp biển báo nếu bạn muốn dùng từ ngữ của riêng mình. Thẻ hiển thị mã ở phía trên thông điệp. Tải xuống dưới dạng PNG hoặc in ra, và để trên bảng điều khiển phía sau kính chắn gió nơi người qua đường có thể quét dễ dàng.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="qr-more-h">
+    <h2 id="qr-more-h">Các công cụ miễn phí khác</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Trình tạo hóa đơn</h3>
+        <p>Đặt mã quét để thanh toán bên cạnh tổng tiền trên hóa đơn của bạn.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Công cụ nén ảnh</h3>
+        <p>Thu nhỏ ảnh trước khi bạn đăng biển báo lên mạng.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Công cụ trình duyệt nhỏ gọn. Không bao giờ tải lên bất cứ thứ gì.</p>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Công cụ nén ảnh</a></li>
+          <li><a href="../invoice-maker.html">Trình tạo hóa đơn</a></li>
+          <li><a href="../margin-discount-calculator.html">Máy tính biên lợi nhuận &amp; chiết khấu</a></li>
+          <li><a href="../qr-code-generator.html">Trình tạo mã QR</a></li>
+          <li><a href="../loan-calculator.html">Máy tính khoản vay</a></li>
+          <li><a href="../cement-calculator.html">Máy tính xi măng</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trang</h4>
+        <ul>
+          <li><a href="../about.html">Giới thiệu</a></li>
+          <li><a href="../privacy.html">Quyền riêng tư</a></li>
+          <li><a href="../disclaimer.html">Miễn trừ trách nhiệm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Mọi tệp vẫn ở trên thiết bị của bạn. Không cookie, không phân tích, không tài khoản.</span></div>
+  </div>
+</footer>
+<div id="qrPrintArea" aria-hidden="true"></div>
+</body>
+</html>

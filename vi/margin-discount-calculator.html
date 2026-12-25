@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Máy tính biên lợi nhuận, tỷ lệ cộng thêm, chiết khấu, thuế GTGT &amp; tiền tip | Kitolo</title>
+<meta name="description" content="Tính biên lợi nhuận và tỷ lệ cộng thêm (markup) từ giá vốn và giá bán, giá sau khi giảm giá, thuế GTGT cả hai chiều, hoặc chia hóa đơn kèm tiền tip. Miễn phí và tức thì trong trình duyệt.">
+<link rel="canonical" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/margin-discount-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/margin-discount-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/margin-discount-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/margin-discount-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/margin-discount-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Công cụ tính Biên lợi nhuận, Tỷ lệ cộng thêm, Giảm giá, Thuế GTGT &amp; Tip">
+<meta property="og:description" content="Nhập giá vốn và giá bán, nhận lại biên lợi nhuận và tỷ lệ cộng thêm (markup). Giảm giá, thuế GTGT hai chiều, chia tiền tip. Tức thì và miễn phí.">
+<meta property="og:url" content="https://kirolo-tools.github.io/vi/margin-discount-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Công cụ tính Biên lợi nhuận, Tỷ lệ cộng thêm, Giảm giá, Thuế GTGT &amp; Tip">
+<meta name="twitter:description" content="Biên lợi nhuận, tỷ lệ cộng thêm (markup), giảm giá, thuế GTGT và tiền tip — tức thì, ngay trong trình duyệt.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-calc.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<script>window.KL_LOCALE="vi";</script>
+<script>window.KL_CURRENCY="VND";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/vi.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/margin.js" defer></script>
+<script src="../assets/js/margin-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Công cụ tính Biên lợi nhuận, Giảm giá, Thuế GTGT & Tip","url":"https://kirolo-tools.github.io/vi/margin-discount-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Bất kỳ (trình duyệt web)","browserRequirements":"Yêu cầu JavaScript","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Biên lợi nhuận và tỷ lệ cộng thêm từ giá vốn và giá bán","Giá cần thiết cho mục tiêu biên lợi nhuận","Giảm giá đơn và giảm giá kép","Thuế GTGT cộng thêm hoặc loại bỏ","Tiền tip và chia hóa đơn"],"description":"Công cụ tính cho cửa hàng về biên lợi nhuận, tỷ lệ cộng thêm, giảm giá, thuế GTGT và tiền tip. Hoạt động trong trình duyệt không cần tài khoản.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/vi/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sự khác biệt giữa biên lợi nhuận và tỷ lệ cộng thêm (markup) là gì?","acceptedAnswer":{"@type":"Answer","text":"Biên lợi nhuận so sánh lợi nhuận với giá bán: (giá − giá vốn) ÷ giá. Tỷ lệ cộng thêm (markup) so sánh chính lợi nhuận đó với giá vốn: (giá − giá vốn) ÷ giá vốn. Mua giá 80 và bán giá 100 là biên lợi nhuận 20% nhưng tỷ lệ cộng thêm (markup) là 25%, đó là lý do hai con số này không bao giờ khớp nhau."}},{"@type":"Question","name":"Nếu tôi muốn biên lợi nhuận 30%, tôi nên định giá bao nhiêu?","acceptedAnswer":{"@type":"Answer","text":"Chia giá vốn cho 1 trừ đi biên lợi nhuận, tức là giá vốn ÷ 0,7. Giá vốn 70 cần giá bán 100 để đạt biên lợi nhuận 30%. Cộng thêm 30% vào giá vốn sẽ chỉ cho ra biên lợi nhuận 23%."}},{"@type":"Question","name":"Làm thế nào để tách thuế GTGT ra khỏi mức giá đã gồm thuế?","acceptedAnswer":{"@type":"Answer","text":"Chia cho 1 cộng với thuế suất. Với thuế GTGT 20%, 120 ÷ 1,2 = 100 giá ròng và 20 thuế GTGT. Trừ đi 20% từ 120 sẽ tính sai thành 96."}},{"@type":"Question","name":"Hai lần giảm giá 20% có bằng giảm 40% không?","acceptedAnswer":{"@type":"Answer","text":"Không. Lần giảm giá thứ hai áp dụng trên mức giá đã giảm, nên hai lần giảm 20% tổng cộng là giảm 36% (0,8 × 0,8 = 0,64), không phải 40%."}},{"@type":"Question","name":"Tiền tip nên được tính trước hay sau thuế?","acceptedAnswer":{"@type":"Answer","text":"Cách nào cũng được chấp nhận, nhưng tính tip trên số tiền trước thuế là phong tục công bằng hơn ở nơi thuế cao. Công cụ tính này tính tip trên hóa đơn bạn nhập, vì vậy hãy nhập số tiền trước thuế nếu đó là điều bạn thích."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/vi/"},{"@type":"ListItem","position":2,"name":"Máy tính biên lợi nhuận & chiết khấu","item":"https://kirolo-tools.github.io/vi/margin-discount-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Trang chủ Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Chính">
+      <a href="../index.html#tools">Công cụ</a>
+      <a href="../daily-puzzle.html">Hằng ngày</a>
+      <a href="../about.html">Giới thiệu</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../margin-discount-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/margin-discount-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/margin-discount-calculator.html" hreflang="pt" lang="pt">PT</a><a class="lang-link" href="../id/margin-discount-calculator.html" hreflang="id" lang="id">ID</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Công cụ</a> / <span>Máy tính biên lợi nhuận &amp; chiết khấu</span></p>
+    <h1>Máy tính biên lợi nhuận, chiết khấu &amp; thuế GTGT</h1>
+    <p>Bốn phép tính mà cửa hàng thực hiện mỗi ngày: giá bán mang lại cho bạn bao nhiêu, một đợt giảm giá thực sự tốn kém thế nào, thuế ảnh hưởng ra sao và mỗi người cần trả bao nhiêu khi chia hóa đơn ăn uống.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <div class="panel">
+        <div class="tabs" role="tablist" aria-label="Loại công cụ tính">
+          <button role="tab" id="tab-margin" aria-controls="panel-margin" aria-selected="true">Biên lợi nhuận</button>
+          <button role="tab" id="tab-discount" aria-controls="panel-discount" aria-selected="false" tabindex="-1">Chiết khấu</button>
+          <button role="tab" id="tab-vat" aria-controls="panel-vat" aria-selected="false" tabindex="-1">Thuế GTGT / thuế</button>
+          <button role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1">Tiền tip</button>
+        </div>
+
+        <section id="panel-margin" class="tabpanel" role="tabpanel" aria-labelledby="tab-margin">
+          <h2>Mức giá này mang lại lợi nhuận bao nhiêu?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="mCost">Giá vốn mỗi đơn vị của bạn</label>
+              <input type="number" id="mCost" inputmode="decimal" min="0" step="any" value="80">
+            </div>
+            <div class="field">
+              <label for="mPrice">Giá bán của bạn</label>
+              <input type="number" id="mPrice" inputmode="decimal" min="0" step="any" value="100">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Lợi nhuận mỗi đơn vị</span><b id="mProfit">20</b></div>
+            <div class="line"><span>Biên lợi nhuận</span><b id="mMargin">20.00%</b></div>
+            <div class="line"><span>Tỷ lệ cộng thêm (markup)</span><b id="mMarkup">25.00%</b></div>
+            <div class="line total"><span>Lợi nhuận trên 10 đơn vị</span><b id="mTen">200</b></div>
+          </div>
+          <p class="tiny">Biên lợi nhuận là lợi nhuận chia cho giá bán; tỷ lệ cộng thêm (markup) là chính lợi nhuận đó chia cho giá vốn. Chúng không bao giờ trùng nhau, và đó là nơi các sai lầm về giá bắt đầu.</p>
+
+          <h3 style="margin-top:20px">Giá cho một biên lợi nhuận mục tiêu</h3>
+          <div class="row">
+            <div class="field">
+              <label for="mTarget">Biên lợi nhuận mong muốn %</label>
+              <input type="number" id="mTarget" inputmode="decimal" min="0" max="99" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="mFixed">Chi phí cố định hằng tháng <span class="tiny">(tùy chọn)</span></label>
+              <input type="number" id="mFixed" inputmode="decimal" min="0" step="any" value="0" placeholder="tiền thuê, điện, lương">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Bán với giá</span><b id="mTargetPrice">–</b></div>
+            <div class="line"><span>Lợi nhuận mỗi đơn vị</span><b id="mTargetProfit">–</b></div>
+            <div class="line" id="mBreakRow" style="display:none"><span>Số lượng đơn vị để bù đắp chi phí cố định</span><b id="mBreak">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-discount" class="tabpanel" role="tabpanel" aria-labelledby="tab-discount" hidden>
+          <h2>Mức giảm giá để lại bao nhiêu?</h2>
+          <div class="row">
+            <div class="field">
+              <label for="dPrice">Giá gốc</label>
+              <input type="number" id="dPrice" inputmode="decimal" min="0" step="any" value="250">
+            </div>
+            <div class="field">
+              <label for="dPct">Chiết khấu %</label>
+              <input type="number" id="dPct" inputmode="decimal" min="0" max="100" step="any" value="15">
+            </div>
+          </div>
+          <div class="field">
+            <label for="dPct2">Chiết khấu lần hai % <span class="tiny">(tùy chọn, áp dụng sau lần đầu)</span></label>
+            <input type="number" id="dPct2" inputmode="decimal" min="0" max="100" step="any" value="0">
+          </div>
+          <div class="result">
+            <div class="line"><span>Bạn tiết kiệm được</span><b id="dSave">37,50</b></div>
+            <div class="line"><span>Tổng chiết khấu</span><b id="dOff">15.00%</b></div>
+            <div class="line total"><span>Khách hàng thanh toán</span><b id="dFinal">212,50</b></div>
+          </div>
+          <p class="tiny">Hai mức giảm giá 20% tương đương với giảm 36%, chứ không phải 40%: mức thứ hai được tính trên cái giá đã giảm từ lần trước.</p>
+
+          <h3 style="margin-top:20px">Tính ngược lại</h3>
+          <div class="row">
+            <div class="field">
+              <label for="rFinal">Giá đã trả</label>
+              <input type="number" id="rFinal" inputmode="decimal" min="0" step="any" value="85">
+            </div>
+            <div class="field">
+              <label for="rPct">Chiết khấu đã áp dụng %</label>
+              <input type="number" id="rPct" inputmode="decimal" min="0" max="99" step="any" value="15">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Giá gốc là</span><b id="rOrig">–</b></div>
+          </div>
+        </section>
+
+        <section id="panel-vat" class="tabpanel" role="tabpanel" aria-labelledby="tab-vat" hidden>
+          <h2>Thêm hoặc bớt thuế GTGT</h2>
+          <div class="field">
+            <label for="vMode">Theo chiều nào?</label>
+            <select id="vMode">
+              <option value="add">Thêm thuế vào giá chưa thuế (giá chưa thuế → giá gồm thuế)</option>
+              <option value="remove">Tách thuế ra khỏi giá đã gồm thuế (giá gồm thuế → giá chưa thuế)</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="vAmount" id="vAmountLabel">Số tiền trước thuế</label>
+              <input type="number" id="vAmount" inputmode="decimal" min="0" step="any" value="1000">
+            </div>
+            <div class="field">
+              <label for="vRate">Thuế suất %</label>
+              <input type="number" id="vRate" inputmode="decimal" min="0" step="any" value="12">
+            </div>
+          </div>
+          <div class="result">
+            <div class="line"><span>Giá trước thuế</span><b id="vNet">–</b></div>
+            <div class="line"><span>Thuế</span><b id="vTax">–</b></div>
+            <div class="line total"><span>Giá gồm thuế</span><b id="vGross">–</b></div>
+          </div>
+          <p class="tiny">Để bỏ thuế, hãy chia cho 1 cộng với thuế suất. Với mức thuế GTGT 20%, 120 trở thành 100 chưa thuế — chứ không phải 96.</p>
+        </section>
+
+        <section id="panel-tip" class="tabpanel" role="tabpanel" aria-labelledby="tab-tip" hidden>
+          <h2 id="tip">Chia hóa đơn</h2>
+          <div class="row">
+            <div class="field">
+              <label for="tBill">Tổng tiền hóa đơn</label>
+              <input type="number" id="tBill" inputmode="decimal" min="0" step="any" value="1200">
+            </div>
+            <div class="field">
+              <label for="tPct">Tiền tip %</label>
+              <input type="number" id="tPct" inputmode="decimal" min="0" step="any" value="10">
+            </div>
+          </div>
+          <div class="field">
+            <label for="tPeople">Có bao nhiêu người?</label>
+            <input type="number" id="tPeople" inputmode="numeric" min="1" step="1" value="4">
+          </div>
+          <div class="result">
+            <div class="line"><span>Tiền tip</span><b id="tTip">–</b></div>
+            <div class="line"><span>Tổng tiền cần trả</span><b id="tTotal">–</b></div>
+            <div class="line total"><span>Mỗi người</span><b id="tEach">–</b></div>
+          </div>
+          <p class="tiny">Nhập tổng hóa đơn trước thuế nếu bạn muốn tính tiền tip dựa trên tiền đồ ăn thay vì dựa trên tiền thuế.</p>
+        </section>
+      </div>
+
+      <section class="panel sticky prose" aria-labelledby="formula-h">
+        <h2 id="formula-h">Các công thức, rõ ràng</h2>
+        <ul style="font-size:.92rem">
+          <li><b>Biên lợi nhuận %</b> = (giá bán − giá vốn) ÷ giá bán × 100</li>
+          <li><b>Tỷ lệ cộng thêm (markup) %</b> = (giá bán − giá vốn) ÷ giá vốn × 100</li>
+          <li><b>Giá bán theo biên lợi nhuận</b> = giá vốn ÷ (1 − biên lợi nhuận)</li>
+          <li><b>Sau khi giảm giá</b> = giá bán × (1 − giảm giá)</li>
+          <li><b>Thuế cần loại bỏ</b> = tổng tiền ÷ (1 + thuế suất)</li>
+        </ul>
+        <div class="callout" style="font-size:.88rem">
+          <b>Kiểm tra nhanh</b><br>
+          <span>Tỷ lệ cộng thêm 50% tương đương biên lợi nhuận 33%. Tỷ lệ cộng thêm 100% tương đương biên lợi nhuận 50%. Nếu ai đó hứa hẹn “lợi nhuận 50%” nhưng thực chất là tỷ lệ cộng thêm, thì bạn đang được nói về 33% của giá bán.</span>
+        </div>
+        <p class="tiny">Các con số chỉ mang tính toán học — không áp dụng quy định thuế, phí hay quy đổi tiền tệ.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="mc-tips">
+    <h2 id="mc-tips">Định giá cho một cửa hàng nhỏ mà không cần bảng tính</h2>
+    <p>Ba con số quyết định một cửa hàng có sống sót hay không: giá vốn của một mặt hàng tính đến cửa hàng, giá bán ra và số lượng bạn bán được. Công cụ tính giải quyết hai con số đầu tiên trong chớp mắt; con số thứ ba là việc của bạn ở quầy thu ngân.</p>
+    <ul>
+      <li><b>Giá vốn là giá đã bao gồm chi phí mang về.</b> Giá mua cộng với phí giao hàng, hải quan và bất kỳ bao bì nào bạn thêm vào. Phí giao hàng 10% cộng thêm vào biên lợi nhuận 20% sẽ ngốn mất một nửa.</li>
+      <li><b>Quyết định biên lợi nhuận, không phải tỷ lệ cộng thêm (markup).</b> Biên lợi nhuận so sánh với dòng tiền thu vào, nên chúng cộng dồn: 30% + 10% + 5% chi phí chung để lại 55% giá bán cho mọi thứ khác.</li>
+      <li><b>Giảm giá trích từ lợi nhuận, không phải doanh thu.</b> Giảm giá 15% trên biên lợi nhuận 30% sẽ cắt đôi lợi nhuận của bạn. Hãy kiểm tra biên lợi nhuận trước khi bạn in bảng giảm giá.</li>
+      <li><b>Nắm rõ tình hình thuế GTGT của bạn.</b> Nếu giá đã gồm thuế GTGT, tổng tiền không phải doanh thu của bạn; giá ròng mới là doanh thu. Loại bỏ 12% khỏi 1.120 cho ra 1.000, không phải 985,60.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="mc-faq">
+    <h2 id="mc-faq">Câu hỏi về công cụ tính</h2>
+    <details><summary>Sự khác biệt giữa biên lợi nhuận và tỷ lệ cộng thêm (markup) là gì?</summary><p>Biên lợi nhuận so sánh lợi nhuận với giá bán: (giá − giá vốn) ÷ giá. Tỷ lệ cộng thêm (markup) so sánh chính lợi nhuận đó với giá vốn: (giá − giá vốn) ÷ giá vốn. Mua giá 80 và bán giá 100 là biên lợi nhuận 20% nhưng tỷ lệ cộng thêm (markup) là 25%, đó là lý do hai con số này không bao giờ khớp nhau.</p></details>
+    <details><summary>Nếu tôi muốn biên lợi nhuận 30%, tôi nên định giá bao nhiêu?</summary><p>Chia giá vốn cho 1 trừ đi biên lợi nhuận, tức là giá vốn ÷ 0,7. Giá vốn 70 cần giá bán 100 để đạt biên lợi nhuận 30%. Cộng thêm 30% vào giá vốn sẽ chỉ cho ra biên lợi nhuận 23%.</p></details>
+    <details><summary>Làm thế nào để tách thuế GTGT ra khỏi mức giá đã gồm thuế?</summary><p>Chia cho 1 cộng với thuế suất. Với thuế GTGT 20%, 120 ÷ 1,2 = 100 giá ròng và 20 thuế GTGT. Trừ đi 20% từ 120 sẽ tính sai thành 96.</p></details>
+    <details><summary>Hai lần giảm giá 20% có bằng giảm 40% không?</summary><p>Không. Lần giảm giá thứ hai áp dụng trên mức giá đã giảm, nên hai lần giảm 20% tổng cộng là giảm 36% (0,8 × 0,8 = 0,64), không phải 40%.</p></details>
+    <details><summary>Tiền tip nên được tính trước hay sau thuế?</summary><p>Cách nào cũng được chấp nhận, nhưng tính tip trên số tiền trước thuế là phong tục công bằng hơn ở nơi thuế cao. Công cụ tính này tính tip trên hóa đơn bạn nhập, vì vậy hãy nhập số tiền trước thuế nếu đó là điều bạn thích.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="mc-more">
+    <h2 id="mc-more">Các công cụ miễn phí khác</h2>
+    <div class="grid two">
+      <a class="card" href="../invoice-maker.html">
+        <h3>Trình tạo hóa đơn</h3>
+        <p>Biến mức giá bạn vừa tính thành hóa đơn có thể in ra.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+      <a class="card" href="../image-compressor.html">
+        <h3>Công cụ nén ảnh</h3>
+        <p>Nén ảnh sản phẩm trước khi đưa lên mạng.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Công cụ trình duyệt nhỏ gọn. Không bao giờ tải lên bất cứ thứ gì.</p>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Công cụ nén ảnh</a></li>
+          <li><a href="../invoice-maker.html">Trình tạo hóa đơn</a></li>
+          <li><a href="../margin-discount-calculator.html">Máy tính biên lợi nhuận &amp; chiết khấu</a></li>
+          <li><a href="../qr-code-generator.html">Trình tạo mã QR</a></li>
+          <li><a href="../loan-calculator.html">Máy tính khoản vay</a></li>
+          <li><a href="../cement-calculator.html">Máy tính xi măng</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trang</h4>
+        <ul>
+          <li><a href="../about.html">Giới thiệu</a></li>
+          <li><a href="../privacy.html">Quyền riêng tư</a></li>
+          <li><a href="../disclaimer.html">Miễn trừ trách nhiệm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Mọi tệp vẫn ở trên thiết bị của bạn. Không cookie, không phân tích, không tài khoản.</span></div>
+  </div>
+</footer>
+</body>
+</html>

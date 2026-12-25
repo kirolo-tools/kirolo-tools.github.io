@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Công cụ tính khoản vay và trả góp — Số tiền trả hằng tháng &amp; Lãi suất thực tế | Kitolo</title>
+<meta name="description" content="Xem chi phí thực tế của khoản vay: số tiền trả hằng tháng, tổng tiền lãi, lịch trả nợ đầy đủ và lãi suất thực tế năm sau khi tính các khoản phí hoặc lãi suất phẳng.">
+<link rel="canonical" href="https://kirolo-tools.github.io/vi/loan-calculator.html">
+<link rel="alternate" hreflang="en" href="https://kirolo-tools.github.io/loan-calculator.html">
+<link rel="alternate" hreflang="es" href="https://kirolo-tools.github.io/es/loan-calculator.html">
+<link rel="alternate" hreflang="pt" href="https://kirolo-tools.github.io/pt/loan-calculator.html">
+<link rel="alternate" hreflang="id" href="https://kirolo-tools.github.io/id/loan-calculator.html">
+<link rel="alternate" hreflang="vi" href="https://kirolo-tools.github.io/vi/loan-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://kirolo-tools.github.io/loan-calculator.html">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#101318" media="(prefers-color-scheme:dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kitolo">
+<meta property="og:title" content="Máy tính khoản vay &amp; trả góp">
+<meta property="og:description" content="Số tiền trả hằng tháng, tổng tiền lãi và lãi suất thực tế năm sau khi tính phí — dành cho bất kỳ khoản vay lãi suất cố định hoặc kế hoạch trả góp nào.">
+<meta property="og:url" content="https://kirolo-tools.github.io/vi/loan-calculator.html">
+<meta property="og:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Máy tính khoản vay &amp; trả góp">
+<meta name="twitter:description" content="Số tiền trả hằng tháng, tổng tiền lãi và lãi suất thực tế năm, được tính toán ngay trên trình duyệt của bạn.">
+<meta name="twitter:image" content="https://kirolo-tools.github.io/assets/img/og-default.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+.sched{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+.sched caption{text-align:left;font-size:.78rem;color:var(--ink-3);padding-bottom:8px}
+.sched th{text-align:right;font-size:.71rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);font-weight:700;padding:6px 5px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.sched td{text-align:right;padding:6px 5px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+.sched th:first-child,.sched td:first-child{text-align:left}
+.sched tr:last-child td{border-bottom:0}
+.sched td b{color:var(--ink);font-weight:600}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.tablewrap.scroll{max-height:360px;overflow-y:auto}
+.tool-shell>.panel{min-width:0}
+@media(max-width:430px){.tabs button{font-size:.79rem;padding:8px 9px}}
+</style>
+<script>window.KL_LOCALE="vi";</script>
+<script>window.KL_CURRENCY="VND";</script>
+<script src="../assets/js/i18n.js" defer></script>
+<script src="../assets/i18n/vi.js" defer></script>
+<script src="../assets/js/common.js" defer></script>
+<script src="../assets/js/lib/currency.js" defer></script>
+<script src="../assets/js/lib/loan.js" defer></script>
+<script src="../assets/js/loan-calculator.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Máy tính khoản vay và trả góp","url":"https://kirolo-tools.github.io/vi/loan-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Bất kỳ (trình duyệt web)","browserRequirements":"Yêu cầu JavaScript","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Số tiền trả hằng tháng cho khoản vay trả đều hằng tháng hoặc lãi suất phẳng","Tổng tiền lãi, phí và tổng số tiền đã trả","Lịch trả nợ theo năm và theo kỳ thanh toán","Lãi suất thực tế năm sau khi đã tính các khoản phí","Khoản trả thêm hằng tháng và số tiền lãi tiết kiệm được"],"description":"Tính số tiền trả hằng tháng và tổng tiền lãi cho khoản vay hoặc kế hoạch trả góp, đồng thời xem các khoản phí hoặc lãi suất phẳng tác động thế nào đến chi phí thực tế hằng năm.","publisher":{"@type":"Organization","name":"Kitolo","url":"https://kirolo-tools.github.io/vi/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Số tiền trả hằng tháng được tính như thế nào?","acceptedAnswer":{"@type":"Answer","text":"Đối với khoản vay trả đều hằng tháng, số tiền trả được cố định sao cho số dư về bằng không vào tháng cuối cùng. Mỗi tháng bên cho vay tính lãi trên số dư còn nợ và phần còn lại của khoản thanh toán làm giảm dư nợ, đó là lý do các kỳ đầu chủ yếu là trả lãi và các kỳ sau chủ yếu là trả gốc. Công thức là số tiền × lãi suất tháng ÷ (1 − (1 + lãi suất tháng) lũy thừa trừ số tháng)."}},{"@type":"Question","name":"Sự khác biệt giữa lãi suất phẳng và trả đều hằng tháng là gì?","acceptedAnswer":{"@type":"Answer","text":"Khoản vay lãi suất phẳng tính lãi trên toàn bộ số tiền trong suốt kỳ hạn, ngay cả khi bạn đã trả dần, sau đó cộng tổng số tiền lãi chia đều vào các kỳ trả. Khoản vay trả đều hằng tháng chỉ tính lãi trên số dư nợ còn lại. Ở cùng một mức lãi suất danh nghĩa, khoản vay lãi suất phẳng tốn kém hơn nhiều: lãi suất phẳng 12% một năm trong hai năm thực tế tương đương khoảng 24% một năm."}},{"@type":"Question","name":"Tại sao lãi suất thực tế năm lại cao hơn mức lãi suất tôi được báo?","acceptedAnswer":{"@type":"Answer","text":"Có hai lý do. Phí thu ngay từ đầu nghĩa là bạn nhận được ít hơn số tiền bị tính lãi, và lãi suất phẳng tính lãi trên số tiền bạn đã trả lại. Con số trên trang này bao gồm cả hai yếu tố và tính gộp chi phí hằng tháng trong một năm, nhờ đó bạn có thể so sánh với bất kỳ ưu đãi nào khác."}},{"@type":"Question","name":"Kỳ hạn dài hơn có làm cho khoản vay rẻ hơn không?","acceptedAnswer":{"@type":"Answer","text":"Không — kỳ hạn dài làm cho số tiền trả hằng tháng nhỏ hơn nhưng khoản vay trở nên đắt hơn. Khoản vay 100.000 với lãi suất 12% một năm có chi phí 4.707 mỗi tháng trong hai năm và tổng tiền lãi là 12.976. Trong năm năm, số tiền trả giảm xuống còn 2.224, nhưng tiền lãi tăng lên 33.467. Hãy chọn kỳ hạn ngắn nhất mà bạn vẫn có thể trả thoải mái."}},{"@type":"Question","name":"Chuyện gì xảy ra nếu tôi trả thêm một ít mỗi tháng?","acceptedAnswer":{"@type":"Answer","text":"Mỗi khoản trả thêm sẽ được trừ trực tiếp vào dư nợ, do đó tiền lãi tính cho tháng tiếp theo cũng sẽ nhỏ hơn. Đối với khoản vay ba năm, việc cộng thêm 10% vào số tiền trả thường giúp hoàn tất khoản vay sớm hơn vài tháng. Hãy kiểm tra điều khoản trả trước hạn trước: một số bên cho vay tính phí, hoặc giữ lại tiền lãi đã được lập hóa đơn."}},{"@type":"Question","name":"Công cụ này có dùng được cho vay mua nhà, vay mua ô tô hoặc vay tín chấp không?","acceptedAnswer":{"@type":"Answer","text":"Có, cho bất kỳ khoản vay nào có lãi suất cố định và kỳ hạn cố định mà bạn trả góp bằng các khoản bằng nhau. Công cụ này không tính toán lãi suất thả nổi, thời gian chỉ trả lãi, kỳ thanh toán gốc lớn cuối kỳ hoặc thời gian miễn trả nợ; những trường hợp đó cần lịch trả nợ riêng của bên cho vay."}},{"@type":"Question","name":"Thông tin khoản vay của tôi có bị gửi đi đâu không?","acceptedAnswer":{"@type":"Answer","text":"Không. Công cụ tính toán chạy hoàn toàn trong tab trình duyệt của bạn và không có thông tin nào bạn nhập được lưu trữ. Đóng tab lại là thông tin sẽ biến mất."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Cách tính số tiền trả khoản vay","description":"Nhập số tiền, lãi suất và kỳ hạn để xem số tiền trả hằng tháng và tổng chi phí vay mượn.","totalTime":"PT2M","tool":[{"@type":"HowToTool","name":"Bất kỳ trình duyệt web hiện đại nào"}],"step":[{"@type":"HowToStep","position":1,"name":"Nhập thông tin đề nghị","text":"Nhập số tiền vay, lãi suất hằng năm và kỳ hạn, đồng thời cho biết lãi suất được tính trên dư nợ còn lại hay tính phẳng.","url":"https://kirolo-tools.github.io/vi/loan-calculator.html#main"},{"@type":"HowToStep","position":2,"name":"Thêm các khoản phí","text":"Bao gồm phí sắp xếp hoặc phí xử lý và mọi khoản phí hằng tháng, để lãi suất thực tế năm phản ánh đúng số tiền bạn thực sự nhận được và trả lại.","url":"https://kirolo-tools.github.io/vi/loan-calculator.html#main"},{"@type":"HowToStep","position":3,"name":"Xem lịch trả nợ","text":"Kiểm tra lịch trả nợ theo từng kỳ, sau đó thử nhập thêm số tiền trả hằng tháng để xem tiết kiệm được bao nhiêu tháng và bao nhiêu tiền lãi.","url":"https://kirolo-tools.github.io/vi/loan-calculator.html#main"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kitolo","item":"https://kirolo-tools.github.io/vi/"},{"@type":"ListItem","position":2,"name":"Máy tính khoản vay & trả góp","item":"https://kirolo-tools.github.io/vi/loan-calculator.html"}]}</script>
+</head>
+<body>
+<a class="sr-only" href="#main">Chuyển đến nội dung</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Trang chủ Kitolo">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+      <span>Kitolo</span>
+    </a>
+    <nav class="nav" aria-label="Chính">
+      <a href="../index.html#tools">Công cụ</a>
+      <a href="../daily-puzzle.html">Hằng ngày</a>
+      <a href="../about.html">Giới thiệu</a>
+    </nav>
+    <div class="lang"><a class="lang-link" href="../loan-calculator.html" hreflang="en" lang="en">EN</a><a class="lang-link" href="../es/loan-calculator.html" hreflang="es" lang="es">ES</a><a class="lang-link" href="../pt/loan-calculator.html" hreflang="pt" lang="pt">PT</a><a class="lang-link" href="../id/loan-calculator.html" hreflang="id" lang="id">ID</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap tool-head">
+    <p class="tiny"><a href="../index.html">Công cụ</a> / <span>Máy tính khoản vay</span></p>
+    <h1>Máy tính khoản vay &amp; trả góp</h1>
+    <p>Cho dù được gọi là khoản vay ngân hàng, vay theo lương hay trả góp xe máy, ba số liệu sẽ quyết định đó có phải là một giao dịch tốt hay không: số tiền bạn phải trả mỗi tháng, tổng số tiền lãi bạn phải trả, và chi phí thực tế của khoản vay trong một năm là bao nhiêu.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tool-shell split">
+      <section class="panel" aria-labelledby="lc-form-h">
+        <h2 id="lc-form-h">Khoản vay của bạn</h2>
+        <div class="row">
+          <div class="field">
+            <label for="lcAmount">Số tiền vay</label>
+            <input type="number" id="lcAmount" inputmode="decimal" min="0" step="any" value="100000">
+          </div>
+          <div class="field">
+            <label for="lcCurrency">Đơn vị tiền tệ</label>
+            <select id="lcCurrency"></select>
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcRate">Lãi suất (% một năm)</label>
+            <input type="number" id="lcRate" inputmode="decimal" min="0" step="any" value="12">
+          </div>
+          <div class="field">
+            <span class="label">Kỳ hạn</span>
+            <div class="row" style="grid-template-columns:1fr 1.6fr;gap:8px">
+              <input type="number" id="lcTerm" inputmode="numeric" min="1" step="1" value="2" aria-label="Thời gian kỳ hạn">
+              <select id="lcUnit" aria-label="Đơn vị kỳ hạn">
+                <option value="y">Năm</option>
+                <option value="m">Tháng</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="lcType">Cách tính lãi suất</label>
+          <select id="lcType">
+            <option value="reducing">Trả đều hằng tháng (phổ biến nhất)</option>
+            <option value="flat">Lãi suất phẳng (vay xe, theo lương)</option>
+          </select>
+          <div class="hint" id="lcTypeHint">Lãi được tính trên số dư nợ chưa trả, do đó phần lãi trong mỗi lần trả sẽ giảm dần khi bạn thanh toán.</div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="lcFee">Phí trả trước <span class="tiny">(tùy chọn)</span></label>
+            <input type="number" id="lcFee" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Phí sắp xếp, xử lý hoặc bảo hiểm, được trừ trước khi tiền đến tay bạn.</div>
+          </div>
+          <div class="field">
+            <label for="lcFeeM">Phí hằng tháng <span class="tiny">(tùy chọn)</span></label>
+            <input type="number" id="lcFeeM" inputmode="decimal" min="0" step="any" value="0">
+            <div class="hint">Phí dịch vụ hoặc quản lý được cộng vào mỗi lần thanh toán.</div>
+          </div>
+        </div>
+
+        <div class="result">
+          <span class="tiny">Bạn trả mỗi tháng</span>
+          <div class="bignum" id="lcPay">—</div>
+          <div class="line"><span>Trong</span><b id="lcPayTerm">—</b></div>
+          <div class="line"><span>Mỗi tháng gồm phí</span><b id="lcPayAll">—</b></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="k">Tổng tiền lãi</div><div class="v" id="lcInterest">—</div></div>
+          <div class="stat"><div class="k">Phí</div><div class="v" id="lcFees">—</div></div>
+          <div class="stat"><div class="k">Tổng số tiền bạn trả</div><div class="v" id="lcTotal">—</div></div>
+          <div class="stat good"><div class="k">Lãi suất thực tế năm</div><div class="v" id="lcReal">—</div></div>
+        </div>
+        <p class="tiny">Lãi suất thực tế năm bao gồm tiền lãi, mọi khoản phí và cách thức trả nợ, được quy đổi thành một con số hằng năm. Đối với khoản vay trả đều hằng tháng, mức này cao hơn một chút so với lãi suất niêm yết; đối với khoản vay lãi suất phẳng, mức này thường cao gấp đôi.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="lc-view-h">
+        <h2 id="lc-view-h" class="sr-only">Lịch trả nợ</h2>
+        <div class="tabs" role="tablist" aria-label="Xem lịch trả nợ">
+          <button role="tab" id="tab-lc-year" aria-controls="panel-lc-year" aria-selected="true">Theo năm</button>
+          <button role="tab" id="tab-lc-all" aria-controls="panel-lc-all" aria-selected="false" tabindex="-1">Mỗi lần thanh toán</button>
+          <button role="tab" id="tab-lc-early" aria-controls="panel-lc-early" aria-selected="false" tabindex="-1">Trả trước hạn</button>
+        </div>
+
+        <section id="panel-lc-year" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-year">
+          <div class="tablewrap">
+            <table class="sched" id="lcYearTable">
+              <caption>Các khoản thanh toán, tiền lãi và số dư còn lại sau mỗi năm vay</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Năm</th>
+                  <th scope="col">Đã trả</th>
+                  <th scope="col">Lãi</th>
+                  <th scope="col">Dư nợ</th>
+                </tr>
+              </thead>
+              <tbody id="lcYearBody"></tbody>
+            </table>
+          </div>
+          <p class="tiny" id="lcYearNote"></p>
+          <p class="note" id="lcInsight" style="margin-top:12px"></p>
+        </section>
+
+        <section id="panel-lc-all" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-all" hidden>
+          <p class="tiny">Mỗi lần thanh toán theo thứ tự, kèm theo tiền lãi và số dư còn lại sau đó.</p>
+          <div class="tablewrap scroll">
+            <table class="sched">
+              <caption class="sr-only">Mọi khoản thanh toán của khoản vay</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Không.</th>
+                  <th scope="col">Thanh toán</th>
+                  <th scope="col">Lãi</th>
+                  <th scope="col">Dư nợ</th>
+                </tr>
+              </thead>
+              <tbody id="lcAllBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="panel-lc-early" class="tabpanel" role="tabpanel" aria-labelledby="tab-lc-early" hidden>
+          <p class="tiny">Mọi khoản tiền trả thêm sẽ được trừ thẳng vào số dư nợ, qua đó cũng làm giảm tiền lãi tính từ thời điểm đó trở đi. Hãy xem khoản vay kết thúc sớm hơn bao lâu.</p>
+          <div class="field">
+            <label for="lcExtra">Trả thêm mỗi tháng</label>
+            <input type="number" id="lcExtra" inputmode="decimal" min="0" step="any" value="0">
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k">Trả hết trong</div><div class="v" id="lcEarlyTerm">—</div></div>
+            <div class="stat"><div class="k">Tháng sớm hơn</div><div class="v" id="lcEarlyMonths">—</div></div>
+            <div class="stat good"><div class="k">Lãi tiết kiệm được</div><div class="v" id="lcEarlySave">—</div></div>
+          </div>
+          <p class="tiny">Hãy lưu ý quy định về trả trước hạn: một số bên cho vay thu phí, hoặc giữ lại tiền lãi đã tính, điều này có thể làm mất đi khoản tiền tiết kiệm.</p>
+          <p class="tiny" id="lcEarlyFlat" hidden>Khoản vay lãi suất phẳng tính lãi trên toàn bộ số tiền cho cả kỳ hạn, vì vậy trả nhanh hơn chỉ có lợi nếu hợp đồng của bạn hoàn lại phần lãi chưa sử dụng.</p>
+        </section>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap section prose" aria-labelledby="lc-how">
+    <h2 id="lc-how">Cách tính số tiền thanh toán</h2>
+    <p>Đối với khoản vay trả đều hằng tháng, số tiền thanh toán được cố định ở mức đưa số dư về bằng không vào tháng cuối cùng. Bên cho vay tính lãi trên số dư theo lãi suất tháng; phần còn lại dùng để giảm vốn gốc. Các kỳ đầu chủ yếu là trả lãi, các kỳ sau chủ yếu là trả vốn gốc — tỷ lệ này bạn có thể theo dõi trong lịch trả nợ ở trên.</p>
+    <ul style="font-size:.92rem">
+      <li><b>Lãi suất tháng</b> = lãi suất năm ÷ 12</li>
+      <li><b>Thanh toán</b> = số tiền × lãi suất tháng ÷ (1 − (1 + lãi suất tháng)<sup>−n</sup>), trong đó n là số tháng</li>
+      <li><b>Lãi trong tháng này</b> = số dư đầu tháng × lãi suất tháng</li>
+    </ul>
+    <p>Khoản vay lãi suất phẳng đơn giản hơn nhưng đắt đỏ hơn. Bên cho vay lấy lãi suất năm, áp dụng cho toàn bộ số tiền trong suốt kỳ hạn, cộng vào vốn gốc và chia cho số kỳ thanh toán. Bạn tiếp tục trả lãi cho số tiền đã hoàn trả, đó là lý do mức 12% một năm phẳng trong hai năm thực tế lên gần tới 24% một năm.</p>
+    <div class="callout" style="font-size:.9rem">
+      <b>Ví dụ minh họa</b><br>
+      <span>100.000 với lãi suất 12% một năm trong hai năm: 4.707 mỗi tháng, 12.976 tiền lãi, tổng cộng trả 112.976. Khoản vay tương tự trong năm năm: 2.224 mỗi tháng, nhưng 33.467 tiền lãi và tổng cộng trả 133.466.</span>
+    </div>
+  </section>
+
+  <section class="wrap section prose" aria-labelledby="lc-check">
+    <h2 id="lc-check">Năm điều cần kiểm tra trước khi ký</h2>
+    <ul>
+      <li><b>Mức lãi suất nào được niêm yết?</b> “1,2% một tháng” trên dư nợ trả đều, “12% một năm phẳng” và “15% APR” có thể cùng mô tả một khoản vay theo ba cách khác nhau. Hãy hỏi lãi suất thực tế năm.</li>
+      <li><b>Cộng dồn mọi khoản phí.</b> Phí xử lý, bảo hiểm, công chứng, tem và phí quản lý hằng tháng đều đẩy chi phí vượt lên trên mức công bố. Hãy nhập các khoản này vào trên đây và quan sát sự thay đổi của lãi suất thực tế.</li>
+      <li><b>So sánh chi phí, không phải số tiền trả hằng tháng.</b> Kỳ hạn dài hơn luôn làm giảm số tiền hằng tháng và tăng tổng số tiền phải trả. Nếu số tiền trả phù hợp chỉ vì kỳ hạn kéo dài, khoản vay đang lớn hơn ngân sách.</li>
+      <li><b>Hỏi về việc trả trước hạn.</b> Một số hợp đồng tính phí phạt hoặc không hoàn lại tiền lãi. Điều đó quyết định việc trả dư sau này có đáng hay không.</li>
+      <li><b>Lưu ý ngày đến hạn và phí chậm trả.</b> Một kỳ trả chậm thường tốn kém hơn một tháng tiền lãi, và một số bên cho vay cộng khoản này vào số dư nợ.</li>
+    </ul>
+  </section>
+
+  <section class="wrap section faq" aria-labelledby="lc-faq">
+    <h2 id="lc-faq">Câu hỏi về khoản vay</h2>
+    <details><summary>Số tiền trả hằng tháng được tính như thế nào?</summary><p>Đối với khoản vay trả đều hằng tháng, số tiền trả được cố định sao cho số dư về bằng không vào tháng cuối cùng. Mỗi tháng bên cho vay tính lãi trên số dư còn nợ và phần còn lại của khoản thanh toán làm giảm dư nợ, đó là lý do các kỳ đầu chủ yếu là trả lãi và các kỳ sau chủ yếu là trả gốc. Công thức là số tiền × lãi suất tháng ÷ (1 − (1 + lãi suất tháng) lũy thừa trừ số tháng).</p></details>
+    <details><summary>Sự khác biệt giữa lãi suất phẳng và trả đều hằng tháng là gì?</summary><p>Khoản vay lãi suất phẳng tính lãi trên toàn bộ số tiền trong suốt kỳ hạn, ngay cả khi bạn đã trả dần, sau đó cộng tổng số tiền lãi chia đều vào các kỳ trả. Khoản vay trả đều hằng tháng chỉ tính lãi trên số dư nợ còn lại. Ở cùng một mức lãi suất danh nghĩa, khoản vay lãi suất phẳng tốn kém hơn nhiều: lãi suất phẳng 12% một năm trong hai năm thực tế tương đương khoảng 24% một năm.</p></details>
+    <details><summary>Tại sao lãi suất thực tế năm lại cao hơn mức lãi suất tôi được báo?</summary><p>Có hai lý do. Phí thu ngay từ đầu nghĩa là bạn nhận được ít hơn số tiền bị tính lãi, và lãi suất phẳng tính lãi trên số tiền bạn đã trả lại. Con số trên trang này bao gồm cả hai yếu tố và tính gộp chi phí hằng tháng trong một năm, nhờ đó bạn có thể so sánh với bất kỳ ưu đãi nào khác.</p></details>
+    <details><summary>Kỳ hạn dài hơn có làm cho khoản vay rẻ hơn không?</summary><p>Không — kỳ hạn dài làm cho số tiền trả hằng tháng nhỏ hơn nhưng khoản vay trở nên đắt hơn. Khoản vay 100.000 với lãi suất 12% một năm có chi phí 4.707 mỗi tháng trong hai năm và tổng tiền lãi là 12.976. Trong năm năm, số tiền trả giảm xuống còn 2.224, nhưng tiền lãi tăng lên 33.467. Hãy chọn kỳ hạn ngắn nhất mà bạn vẫn có thể trả thoải mái.</p></details>
+    <details><summary>Chuyện gì xảy ra nếu tôi trả thêm một ít mỗi tháng?</summary><p>Mỗi khoản trả thêm sẽ được trừ trực tiếp vào dư nợ, do đó tiền lãi tính cho tháng tiếp theo cũng sẽ nhỏ hơn. Đối với khoản vay ba năm, việc cộng thêm 10% vào số tiền trả thường giúp hoàn tất khoản vay sớm hơn vài tháng. Hãy kiểm tra điều khoản trả trước hạn trước: một số bên cho vay tính phí, hoặc giữ lại tiền lãi đã được lập hóa đơn.</p></details>
+    <details><summary>Công cụ này có dùng được cho vay mua nhà, vay mua ô tô hoặc vay tín chấp không?</summary><p>Có, cho bất kỳ khoản vay nào có lãi suất cố định và kỳ hạn cố định mà bạn trả góp bằng các khoản bằng nhau. Công cụ này không tính toán lãi suất thả nổi, thời gian chỉ trả lãi, kỳ thanh toán gốc lớn cuối kỳ hoặc thời gian miễn trả nợ; những trường hợp đó cần lịch trả nợ riêng của bên cho vay.</p></details>
+    <details><summary>Thông tin khoản vay của tôi có bị gửi đi đâu không?</summary><p>Không. Công cụ tính toán chạy hoàn toàn trong tab trình duyệt của bạn và không có thông tin nào bạn nhập được lưu trữ. Đóng tab lại là thông tin sẽ biến mất.</p></details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="lc-more">
+    <h2 id="lc-more">Các công cụ miễn phí khác</h2>
+    <div class="grid two">
+      <a class="card" href="../margin-discount-calculator.html">
+        <h3>Máy tính biên lợi nhuận &amp; chiết khấu</h3>
+        <p>Tính biên lợi nhuận của một mức giá, số tiền sau khi chiết khấu và thuế bổ sung.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+      <a class="card" href="../invoice-maker.html">
+        <h3>Trình tạo hóa đơn</h3>
+        <p>Đặt ngày thanh toán đã thỏa thuận trên hóa đơn để khách hàng có thể in.</p>
+        <span class="go">Mở công cụ →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1557e0"/><path d="M9.5 20.5V13a4 4 0 0 1 4-4h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.8" cy="20.5" r="2.6" fill="#fff"/></svg>
+          <span>Kitolo</span>
+        </a>
+        <p class="tiny" style="margin-top:10px">Công cụ trình duyệt nhỏ gọn. Không bao giờ tải lên bất cứ thứ gì.</p>
+      </div>
+      <div>
+        <h4>Công cụ</h4>
+        <ul>
+          <li><a href="../image-compressor.html">Công cụ nén ảnh</a></li>
+          <li><a href="../invoice-maker.html">Trình tạo hóa đơn</a></li>
+          <li><a href="../margin-discount-calculator.html">Máy tính biên lợi nhuận &amp; chiết khấu</a></li>
+          <li><a href="../loan-calculator.html">Máy tính khoản vay</a></li>
+          <li><a href="../cement-calculator.html">Máy tính xi măng</a></li>
+          <li><a href="../qr-code-generator.html">Trình tạo mã QR</a></li>
+          <li><a href="../daily-puzzle.html">Daily Grid</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trang</h4>
+        <ul>
+          <li><a href="../about.html">Giới thiệu</a></li>
+          <li><a href="../privacy.html">Quyền riêng tư</a></li>
+          <li><a href="../disclaimer.html">Miễn trừ trách nhiệm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© <span id="year">2026</span> Kitolo · <span>Mọi tệp vẫn ở trên thiết bị của bạn. Không cookie, không phân tích, không tài khoản.</span></div>
+  </div>
+</footer>
+</body>
+</html>
